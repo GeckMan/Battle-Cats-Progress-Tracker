@@ -244,7 +244,12 @@ end
 ---Main invokable function.
 ---@param frame any
 function p.put(frame)
-	local args = frame.args
+	local args = {}
+	for k, v in pairs(frame.args) do
+		args[k] = mw.text.trim(v)
+		-- for some reason this silently fails if we don't copy the table
+	end
+
 	local parent_args = frame:getParent().args
 
 	local bucket_name = mw.text.trim(args[1] or '')

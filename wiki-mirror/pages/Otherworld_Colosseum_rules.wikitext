@@ -206,7 +206,7 @@ To deal with that we can add parameters like $1. In the case of Uber Clearance, 
 |desc_en = 【Half-Off+: Special】<br>Special Unit deploy costs are halved,<br>with deploy cooldowns shortened by 30%!<br>Plus, two units will be deployed at once!
 |name_jp = 超半額セット EX
 |desc_jp = 【超半額セット EX】<br>EXの生産コストが50％OFFになり<br>生産スピードが30％OFFになります<br>加えて、生産時の出現数が2体になります
-|info = [[:Category:Special Cats|Special Cats]] have their cooldown shortened by 30%. Spawning one will spawn another instantly.
+|info = [[:Category:Special Cats|Special Cats]] have their costs and cooldown reduced by 50% and 30% respectively. Spawning one will spawn another instantly. Special Cats with [[Conjure]] will also be deployed twice and conjuring their spirit will summon a spirit for each of them.
 }}
 
 ===Rarity Draft: Duo===

@@ -1,15 +1,30 @@
-'''Restriction Stages''' are a type of level introduced in the [[Version 5.7 Update]]. As their name suggests, these stages contain '''restrictions''' (also known as '''Battle Restrictions''') which limit the [[Cat Units]] that can be used or reduce the Cat Deploy Limit. When viewing a Restriction Stage on the map, the word "<font color="d48ed0">Conditions</font>" will appear under the level name and there will be a magenta "Conditions" button that can be tapped on to see the restrictions.
+'''Restriction Stages''' are a type of rule introduced in the [[Version 5.7 Update]]. As their name suggests, these stages contain '''restrictions''' (also known as '''Battle Restrictions''') which limit the [[Cat Units]] that can be used or reduce the Cat Deploy Limit. When viewing a Restriction Stage on the map, the word "{{Color|#FE72FE|'''Restrictions'''}}" will appear under the level name and there will be a magenta button with the word "'''Conditions'''" can be tapped on to see what restriction is applied to the stage.
 
-Cats that don't meet a stage's restriction can still be included in a player's lineup and activate [[Cat Combo]]s, but their icons will have a red tint and trying to deploy them will cause the text "<font color="EED202">This unit cannot be deployed!</font>" to appear on screen.
+Cats that don't meet a stage's restriction can still be included in a player's lineup and activate [[Cat Combo]]s, but their icons will have a red tint and trying to deploy them will cause the message "{{Color|#FFFF00|'''This unit cannot be deployed!'''}}" to appear on screen.
 
-There are 5 different types of restrictions:
-*'''Rarity Restrictions''' only allow Cats of certain rarities.
-*'''Max # of Deployable Cats''' changes the Cat Deploy Limit.
-*'''Cat Deploy Cost''' makes you unable to spawn Cats above or below a certain cost.
-*'''Deploy from Row 1 only''' prevents spawning of any Cats in Row 2.
-*'''Unit Restrictions''' either prevent spawning of specific Cats or only allow specific cats.
+==Regular Restrictions==
+*'''Rarity: Only''' - Only allow Cats of certain rarities.
+*'''Max # of Deployable Cats''' - Changes the Cat Deploy Limit.
+*'''Deploy from Row only''' - Prevents spawning of any Cats in a certain row.
+*'''Cat Deploy Cost''' - Makes the player unable to spawn Cats above or below a certain cost.
+*'''Unit Restriction''' - Either prevents spawning of specific Cats or only allow specific cats.
 
 For a list of all Restriction stages, see the [[:Category:Restriction Stages|Restriction Stages]] category.
+
+==Road to Unification==
+Introduced in [[Nyanko Daisensou|BCJP]]'s [[Anniversary/12th Year|12th Anniversary]] during [[Version 14.0 Update|Version 14.0]] and [[Version 14.4 Update|Version 14.4]] for [[The Battle Cats|BCEN]], features a wallet-like rule that changes it to [[War Funds]].
+[[File:Tenkatouitsu 2025 half img01 en.png|500px|center|link=Road to Unification]]
+:''Main article: [[Road to Unification]].''
+
+==Otherworld Colosseum==
+Introduced in [[Version 13.5 Update|Version 13.5]], features a set of stages with a cycling ruleset.
+[[File:Eve l 162 en.png|500px|center|link=Otherworld Colosseum]]
+:''Main article: [[Otherworld Colosseum]].''
+
+==Prison Break Story==
+Introduced in [[Version 16.0 Update|Version 16.0]] during the [[Anniversary/14th Year|14th Anniversary]], features a rougelike ruleset.
+[[File:Eve l 281 4 nyanko images D0hE1tI7zBIv5OAwA4HZ.png|500px|center|link=Prison Break Story]]
+:''Main article: [[Prison Break Story]].''
 
 ==Gallery==
 <gallery>

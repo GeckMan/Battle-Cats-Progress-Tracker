@@ -40,9 +40,9 @@ For a list of enemies with Area Attack, see [[:Category:Area Attack Enemies|here
 ===Multi-Hit===
 :''This ability was added in [[Nyanko Daisensou|BCJP]] 6.0 and is not shown in the filter.''
 
-This ability lets units perform up to two additional hits during their foreswing. The amount of damage dealt for each hit and when they occur vary among units.
+This ability lets units perform up to two additional hits during their foreswing. Each attack may carry their own attributes, including coverage, damage and any abilities.
 
-Since the additional hits are all part of the same animation, being knocked back before the final hit can be executed will force the unit to start over from the first hit. Some units have abilities that activate only on certain hits of their attack, such as [[Crazed Moneko (Special Cat)|Crazed Moneko]], who deals 3 attacks in one cycle and only does a [[Critical Hit]] on her last hit.
+Since the additional hits are all part of the same animation, being knocked back before the final hit can be executed will force the unit to start over from the first hit.
 
 For multi-hit attackers, the bonus damage from Attack Up [[Talent Orbs|Orbs]] is divided using the same formula as the multi-hit. For example, [[Nobiluga (Uber Rare Cat)|Mystican Pasalan]] has an initial attack stat (i.e. the value at level 1 with no [[Treasure]]s or [[Talents]]) of 2,400, with a multi-hit attack that deals 50% damage on the first hit and 50% on the second hit; the result is that an Attack Up S Orb (initial attack stat x5) would add 6,000 damage to the first hit and 6,000 to the second hit for a total of 12,000 extra damage.
 
@@ -51,11 +51,11 @@ For a full list of Cats with "Multi-Hit", see [[:Category:Multi-Hit Cats|here]].
 For a full list of enemies with "Multi-Hit", see [[:Category:Multi-Hit Enemies|here]].
 
 ===Long Distance===
-Can either be a '''Single Attack''' or '''Area Attack''', units with this ability have a set area that damages enemies within when attacking. They have a minimum effective range in the positives and cannot harm any enemies closer to them, but they may hit further than their standing range too, making them much more effective at clearing the way. For example, [[Nerd Cat (Super Rare Cat)|Nerd Cat]] stands at 1,200 range but may hit enemies up to 1,500 range away.
+Often abbreviated as '''LD''', it can either be a '''Single Attack''' or '''Area Attack.''' Units with this ability have a set area that damages enemies within when attacking. They have a minimum effective range in the positives and cannot harm any enemies closer to them, but they may hit further than their standing range too, making them much more effective at clearing the way. For example, [[Nerd Cat (Super Rare Cat)|Nerd Cat]] stands at 1,200 range but may hit enemies up to 1,500 range away.
 
 When reaching the enemy base, Long Distance will stop at the minimum effective range rather than attack range. Therefore, when reaching the enemy base, single-target units with Long Distance will only be able to hit said base, unless an enemy is perfectly aligned with the base, in which case it strikes one of them at random.
 
-Some characters, such as [[Casaurian Ahirujo]] and [[Elder Beast Naala (Special Cat)|Naala]], have a minimum effective range of 1. While this doesn't matter much due to all units having at least 100 standing range, this also gives them a blind spot should an opposing unit clip into their hitbox, and they will stand dangerously close to the opposing side's base, leaving them open to all sorts of attacks.
+Some units, such as [[Casaurian Ahirujo]] and [[Elder Beast Naala (Special Cat)|Naala]], have a minimum effective range of 1. While this doesn't matter much due to all units having at least 100 standing range, this also gives them a blind spot should an opposing unit clip into their hurtbox, and they will stand dangerously close to the opposing side's base, leaving them open to all sorts of attacks.
 
 Note that while the ability's icon says "Long-Range", long range and Long Distance are two separate concepts, and not every character with one has the other. [[Asiluga (Uber Rare Cat)|Assassinlan Pasalan]] has a high range stat (1,250), but lacks Long Distance, while [[J.J. Jackrabbit]] has Long Distance, but a low range stat (150) and average maximum LD range (250).
 
@@ -77,13 +77,13 @@ For a list of enemies with the "Long Distance" ability, see [[:Category:Long Dis
 
 ===Omni Strike===
 :''This ability was added in [[Version 6.10 Update|Version 6.10]].''
-Also known as '''Omnistrike''' or '''Omni-Strike''', this ability is similar to Long Distance, but the minimum effective range is always negative (or 0) instead; the maximum effective range still varies based on the unit, which can give them a form of "piercing range" without a blind spot. Cat Units rarely have such a luxury, so for them Omni Strike is primarily used for hitting [[:Category:Zombie Enemies|Zombies]] that burrow past them; the caveat is that units with Omni Strike can only damage enemies behind them if a target ahead is within their attack range for them to attack.
+Also known as '''Omnistrike''', '''Omni-Strike''' or simply '''Omni''', this ability is similar to Long Distance, but the minimum effective range is always negative (or 0) instead; the maximum effective range still varies based on the unit, which can give them a form of "piercing range" without a blind spot. Cat Units rarely have such a luxury, so for them Omni Strike is primarily used for hitting [[:Category:Zombie Enemies|Zombies]] that burrow past them; the caveat is that Omni Strike does not allow the unit to detect anything behind it.
 
 All Cats and almost all enemies with Omni Strike currently use Area Attacks, except rare cases like [[Mega Baa Baa]] and [[Balrog (Enemy)]].
 
-Some units, such as [[Baby Garu (Uber Rare Cat)|Mighty Aegis Garu]] and [[Masked Okame]], have less than -320 inner range (320 is the size of a hitbox), causing them to have a blind spot within their hitbox where they cannot damage opposing units that somehow clip inside, notably Zombies, warped Cats, or very fast units clipping a knocked back opponent.
+Some units, such as [[Baby Garu (Uber Rare Cat)|Mighty Aegis Garu]] and [[Masked Okame]], have less than -320 inner range (320 is the size of a unit's hurtbox), effectively giving them a blindspot if something clips inside, notably Zombies, warped Cats, or very fast units clipping a knocked back opponent.
 
-When close to the enemy base, units with this ability will stop at their maximum effective range instead of their standing range (if a unit has a Multi-Hit attack with varying ranges, this will always be based on the hit with the least max range of all the hits). A great example of this is [[Cat God the Great (Special Cat)|Cat God the Great]], whose extremely long-ranged Omni Strikes can be used to cheese short-length stages while being safe in the back.
+When close to the enemy base, units with this ability will stop at their maximum effective range instead of their standing range (if a unit has a Multi-Hit attack with varying ranges, this will always be based on the hit with the lowest maximum range). A great example of this is [[Cat God the Great (Special Cat)|Cat God the Great]], whose extremely long-ranged Omni Strikes can be used to cheese short-length stages while being safe in the back.
 
 To better understand how this ability functions, see [[Hitbox]].
 
@@ -452,7 +452,7 @@ As of [[Version 15.0 Update|15.0]], [[Death Angel Z-Onel]] has the shortest revi
 For a list of enemies with the "Revive" ability, see [[:Category:Enemies with Revive ability|here]].
 
 ===Metal===
-Units with this ability take only 1 damage per hit. '''Toxic''' attacks, [[Critical Hit]]s and [[The Cat God (Special Cat)|The Cat God]]'s Wrath of God miracle ignore this ability.
+Units with this ability take only 1 damage per hit. '''Toxic''' attacks, Metal Killer, [[Critical Hit]]s and [[The Cat God (Special Cat)|The Cat God]]'s Wrath of God miracle ignore this ability.
 
 [[Metal Cat (Super Rare Cat)|Metal Cat]], [[Glass Cat (Rare Cat)|Glass Cat]] and the [[Ototo Corps#Iron Wall Cat|Iron Wall Cat]] are currently the only Cat Units to be Metal, while all [[:Category:Metal Enemies|Metal Enemies]] have this ability.
 
@@ -482,7 +482,7 @@ For a list of Cats with the "Zombie Killer" ability, see [[:Category:Zombie Kill
 
 ===Metal Killer===
 :''This ability was added in [[Version 13.3 Update|Version 13.3]]''
-Units with this ability will take off a set percentage of a [[:Category:Metal Enemies|Metal]] enemy's current health with every attack (similar to the [[Ototo Corps|Waterblast Cat Cannon]]) in addition to whatever damage it would have dealt normally (unless a Critical Hit also occurs, the attack itself still does only 1 damage), with successive hits leading to diminishing returns. In the case that multiple Metal Killer units hit a Metal enemy on the same frame, the effect stacks multiplicatively (Ex: 2 hits with 10% Metal Killer will deal 19% current HP). This effect is indicated by a burst of green stars.
+Units with this ability will take off a set percentage of a [[:Category:Metal Enemies|Metal]] enemy's current health with every attack (similar to the [[Ototo Corps|Waterblast Cat Cannon]]) in addition to whatever damage it would have dealt normally (unless a Critical Hit also occurs, the attack itself still does only 1 damage), with successive hits leading to diminishing returns. In the case that multiple Metal Killer units hit a Metal enemy on the same frame, the effect stacks multiplicatively (Ex: 2 hits with 10% Metal Killer will deal 19% current HP instead of 20%). This effect is indicated by a burst of green stars.
 
 Prior to [[Version 13.4 Update|Version 13.4]], Metal Killer instead stacked additively when multiple units hit a Metal enemy on the same frame, allowing a sufficiently large stack of Metal Killers to instantly eliminate it.
 
@@ -1001,7 +1001,7 @@ For a list of Cats with the "Immune to Toxic" ability, see [[:Category:Cats with
 
 ===Immune to Drain===
 :''This ability was added in [[Version 15.6 Update|Version 15.6]].''
-Cats with this ability cannot have their recharge time affected. Upon being hit by an attack that would inflict '''Drain''', cats with this ability will briefly display a blue barrier in front of them to indicate that the effect had been negated.
+Cats with this ability cannot have their recharge timer increased by Drain. Upon being hit by an attack that would inflict '''Drain''', cats with this ability will briefly display a blue barrier in front of them to indicate that the effect had been negated.
 
 {| class="article-table"
 | rowspan="2" |[[File:Zukan icon50.png|center]]
