@@ -1,0 +1,229 @@
+-- Helper module for converting portable infobox syntax to normal wikitext
+-- @source https://meta.weirdgloop.org/w/Module:InfoboxBuilder
+-- This content is licensed under CC BY-NC-SA 3.0 unported
+-- https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode.en
+local InfoboxBuilder = {}
+
+--[[
+This overrides `mw.html` because it's very convenient to just be able to use
+`mw.html`'s methods on the infobox builder itself.
+
+Overriding the builtin module is probably the most idiomatic way that you can
+convert from InfoboxBuilder to HTML while also being able to convert from HTML
+to InfoboxBuilder. (i.e. bidirectional conversion)
+--]]
+local htmlmt = getmetatable(mw.html.create())
+local htmlindex = htmlmt.__index
+local html_build_original = htmlindex._build
+-- we want to override this while still being able to reference the original
+-- function
+
+local infobox_gallery_key = '__INFOBOX_GALLERY__'
+-- so it's obvious when we're using an infobox gallery
+
+setmetatable(InfoboxBuilder, {
+	-- Constructor for a new InfoboxBuilder object.
+	__call = function(self)
+		return mw.html.create('div')
+			:addClass("infobox-root")
+			:wikitext(mw.getCurrentFrame():callParserFunction('#html', { 'InfoboxStyles2', once = 'true' }))
+		-- backlink: [[Html:InfoboxStyles2]]
+		-- convert to gadget in production (or actually is that a good idea?
+		-- would make previewing harder)
+		-- apparently fixed in 1.47
+	end,
+	__index = htmlindex,
+	__tostring = htmlmt.__tostring
+})
+
+-- Override the default html builder to ensure groups are not empty before
+-- outputting them.
+htmlindex._build = function(t, ret)
+	if t._skip then
+		return
+	end
+	return html_build_original(t, ret)
+end
+
+-- Title at top of infobox, ideally only use this once.
+htmlindex.title = function(self, value)
+	return self:tag('div'):addClass("infobox-title"):wikitext(value):done()
+end
+
+-- Header of a group.
+htmlindex.header = function(self, value)
+	return self:tag('div'):addClass("infobox-header"):wikitext(value):done()
+end
+
+-- Returns the group as a HTML element rather than the infobox itself.
+htmlindex.group = function(self)
+	local group = self:tag('div'):addClass("infobox-group")
+	group._skip = true
+	return group
+end
+
+-- Called by htmlindex.image
+local function _image(self, image, caption)
+	local original_image = image
+	if image and not image:match('gallery') and not image:match('tabber') then
+		image = image
+			:gsub('%[%[', '')
+			:gsub('%]%]', '')
+			:gsub('^File:', '')
+			:gsub('|thumb', '')
+			:gsub('|$', '')
+		local file = mw.title.new(image, 'File')
+			or error(("error converting %q to a file name"):format(original_image))
+		image = string.format('[[%s]]', file.fullText)
+	end
+
+	local container = self:tag('div'):addClass('infobox-image-container')
+	container:tag('div'):addClass('infobox-image'):wikitext(image)
+	if caption ~= nil then
+		container:tag('div'):addClass('infobox-image-caption'):wikitext(caption)
+	end
+
+	return self
+end
+
+htmlindex.image = function(self, args)
+	local image = args.image
+	local caption = args.caption
+	if (image == nil or image == '') and (caption == nil or caption == '') then
+		return self
+	end
+	if image:match('scribunto%-error') then
+		-- if this happened then it's likely that [[Template:InfoboxGallery]]
+		-- caused a script error
+		-- calling `error(image)` unfortunately would mangle the error, so
+		-- instead we hijack the rendering of the entire infobox
+		self:allDone()._build = function(_self, t)
+			-- implementation of mw.html internals is at
+			-- https://gerrit.wikimedia.org/r/plugins/gitiles/mediawiki/extensions/Scribunto/+/refs/heads/master/includes/Engines/LuaCommon/lualib/mw.html.lua
+			table.insert(t, image)
+		end
+		return self
+	end
+
+	if image and image:match(infobox_gallery_key) then
+		local images = mw.text.jsonDecode(image)
+		local tabber = self:tabber()
+		for _, gallery_image in ipairs(images) do
+			if type(gallery_image) == "table" then
+				-- type check so that it never tries to render infobox_gallery_key
+				local tab = tabber:tab(gallery_image.tabName)
+				_image(tab, gallery_image.file, caption)
+			end
+		end
+		return self
+	else
+		return _image(self, image, caption)
+	end
+end
+
+htmlindex.row = function(self, args)
+	local label = args.label
+	local value = args.value
+	if value == nil or value == '' then
+		return self
+	end
+
+	-- Don't skip any ancestors of this node
+	local t = self
+	t._skip = nil
+	while t.parent do
+		t.parent._skip = nil
+		t = t.parent
+	end
+
+	local row = self:tag('div'):addClass('infobox-row-container')
+	if label ~= nil then
+		row:tag('div'):addClass('infobox-row-label'):wikitext(label)
+	end
+
+	row:wikitext('\n'):tag('div')
+		:addClass('infobox-row-value')
+		:wikitext('\n' .. tostring(value))
+
+	return self
+end
+
+-- Paste metadata in the output because why not
+htmlindex.metadata = function(self, args)
+	local title = mw.title.getCurrentTitle()
+	args.pageName = title.text
+	args.isContentPage = title.isContentPage
+	args.wiki = mw.site.siteName
+	self:tag("pre")
+		:addClass('infobox-json noexcerpt navigation-not-searchable')
+		:css('display', 'none')
+		:wikitext(mw.text.nowiki(mw.text.jsonEncode(args)))
+
+	return self
+end
+
+local Tabber = {}
+Tabber.__index = Tabber
+setmetatable(Tabber, { __index = htmlindex })
+
+-- Create tabber object.
+htmlindex.tabber = function(self)
+	---@type any
+	local obj = mw.html.create()
+	obj.parent = self
+	setmetatable(obj, Tabber)
+	self:node(obj)
+	return obj
+end
+
+-- Overriding the mw.html default table builder.
+function Tabber:_build(ret)
+	local tabs = {}
+
+	for _, tab in ipairs(self.nodes) do
+		table.insert(tabs, tab.name .. '=' .. tostring(tab))
+	end
+
+	local tabsString = table.concat(tabs, '|-|')
+	local tabber = mw.getCurrentFrame():extensionTag('tabber', tabsString)
+
+	table.insert(ret, tabber)
+end
+
+-- Add tab with this name.
+function Tabber:tab(name)
+	local obj = self:tag('div'):addClass("infobox-tab")
+	obj.name = name
+	return obj
+end
+
+-- Called by [[Template:InfoboxGallery]]
+-- Encodes images and descriptions so that htmlindex.image works with them
+function InfoboxBuilder.infoboxGallery(frame)
+	local args = frame:getParent().args
+	local clean_args = {}
+	-- getArgs returns a metatable that doesn't work with concat, so copy it to a normal table
+	for _, value in ipairs(args) do
+		table.insert(clean_args, value)
+	end
+	local joined_args = table.concat(clean_args, '|')
+	-- build up a string looking like normal <gallery> syntax
+
+	local entries = { infobox_gallery_key }
+	for value in mw.text.gsplit(joined_args, '\n+') do
+		if value:match('|') then
+			-- file|tabName
+			local file, tabName = value:match('(.+)|(.+)')
+			table.insert(entries, { tabName = tabName, file = file })
+		elseif value:match('^%s*$') then
+			-- do nothing since it's blank
+		else
+			-- If you want to do something with images that don't have a tabName, do that here
+			-- table.insert(entries, { tabName = '???', file = value })
+			error(('%q does not contain a tab name'):format(value))
+		end
+	end
+	return mw.text.jsonEncode(entries)
+end
+
+return InfoboxBuilder

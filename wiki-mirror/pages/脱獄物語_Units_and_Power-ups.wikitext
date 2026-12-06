@@ -1,0 +1,880 @@
+===無実の監獄===
+{| class="article-table article-table-selected mw-collapsible mw-collapsed" border="0" cellpadding="1" cellspacing="1"
+|-
+! scope="col" |Unit
+! scope="col" |Power-up(s)
+|-
+|All Units
+|Level +5
+|-
+|Rare
+|{{AbilityIcon|HP Buff}} Increase health by 40-200%.
+{{AbilityIcon|Attack Buff}} Increase attack by 40-200%.<br>
+{{AbilityIcon|Cost Down}} Decrease cost by 15-75%<br>
+{{AbilityIcon|Shortened Cooldown}} Reduces recharge time by 15-75%.
+|-
+|Super Rare
+|{{AbilityIcon|HP Buff}} Increase health by 30-150%.
+{{AbilityIcon|Attack Buff}} Increase attack by 30-150%.<br>
+{{AbilityIcon|Cost Down}} Decrease cost by 15-75%<br>
+{{AbilityIcon|Shortened Cooldown}} Reduces recharge time by 15-75%.
+|-
+|Uber Rare
+|{{AbilityIcon|HP Buff}} Increase health by 20-100%.
+{{AbilityIcon|Attack Buff}} Increase attack by 20-100%.<br>
+{{AbilityIcon|Cost Down}} Decrease cost by 15-75%<br>
+{{AbilityIcon|Shortened Cooldown}} Reduces recharge time by 15-75%.
+|-
+|{{CatIcon|Holy Valkyrie Cat|size=80px}}
+|{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+|-
+|{{CatIcon|Awakened Bahamut Cat|size=80px}}
+|{{AbilityIcon|Savage Blow}} Unlock a 100% chance to Savage Blow for 200% damage.
+|-
+|{{CatIcon|Jiangshi Cat|size=80px}}
+|{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.
+{{AbilityIcon|Attack Buff}} Increase attack by 300%.
+|-
+|{{CatIcon|Chill Cat|size=80px}}
+|{{AbilityIcon|Warp}} Unlock a 50% chance to Warp Enemy Units back by 300-800 range for 30f<sub>1 second</sub>.
+|-
+|{{CatIcon|Cyborg Cat|size=80px}}
+|{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+|-
+|{{CatIcon|Maximum the Fighter|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Dread Pirate Catley|size=80px}}
+|{{AbilityIcon|HP Buff}} Increase health by 300%.
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Catellite|size=80px}}
+|{{AbilityIcon|HP Buff}} Increase health by 300%.
+|-
+|{{CatIcon|Enchantress Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.
+|-
+|{{CatIcon|Elemental Duelist Cat|size=80px}}
+|{{AbilityIcon|Attack Buff}} Increase attack by 200%.
+[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|Rodeo Cat|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+{{AbilityIcon|HP Buff}} Increase health by 300%.
+|-
+|{{CatIcon|Robocat|size=80px}}
+|{{AbilityIcon|HP Buff}} Increase health by 300%.
+{{AbilityIcon|Strong Against}} Unlock Strong Against.
+|-
+|{{CatIcon|Bellydance Cat|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|Corrupted Psychocat|size=80px}}
+|{{AbilityIcon|Slow}} Unlock an increased chance to Slow by 50%.
+|-
+|{{CatIcon|Can Can Cat|size=80px}}
+|{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+|-
+|{{CatIcon|Luxury Bath Cat|size=80px}}
+|{{AbilityIcon|Freeze}} Unlock a 50% chance to Freeze Enemy Units for 30f<sub>1 second</sub>.
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Fiend Cat|size=80px}}
+|{{AbilityIcon|Surge Attacks}} Unlock a 75% chance to perform a level 2 Surge Attack between 300-700 range.
+|-
+|{{CatIcon|Pizza Cat|size=80px}}
+|{{AbilityIcon|Surge Attacks}} Unlock a 75% chance to perform a level 2 Surge Attack between 300-700 range.
+|-
+|{{CatIcon|The Kitty of Liberty|size=80px}}
+|{{AbilityIcon|Savage Blow}} Unlock a 75% chance to Savage Blow for 200% damage.
+|-
+|{{CatIcon|Bullet Train Cat|size=80px}}
+|{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.
+|-
+|{{CatIcon|Seafarer Cat|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+|-
+|{{CatIcon|iCat|size=80px}}
+|{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 180 range.
+|-
+|{{CatIcon|Manic Eraser Cat|size=80px}}
+|{{AbilityIcon|HP Buff}} Increase health by 100%
+|-
+|{{CatIcon|Manic Dark Cat|size=80px}}
+|{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|Octopus Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+{{AbilityIcon|HP Buff}} Increase health by 200%.
+|-
+|{{CatIcon|Time Traveller Cat|size=80px}}
+|{{AbilityIcon|Warp}} Unlock a 50% chance to Warp Enemy Units back by 300-800 range for 30f<sub>1 second</sub>.
+|-
+|{{CatIcon|Ultimate Windy α|size=80px}}
+|[[File:Alientraiticon.png|30px]] Target Alien.
+{{AbilityIcon|Resistant}} Unlock Resistant.
+|-
+|{{CatIcon|Ultimate Thundia β|size=80px}}
+|{{AbilityIcon|Attack Frequency Up}} Decreases Time Between Attacks by 80%
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Divine Kuu γ|size=80px}}
+|{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.
+{{AbilityIcon|Shortened Cooldown}} Reduces recharge time by 60%.
+|-
+|{{CatIcon|Divine Kai μ|size=80px}}
+|{{AbilityIcon|HP Buff}} Increases health by 200%.
+|-
+|{{CatIcon|Divine Coppermine κ|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+{{AbilityIcon|Shortened Cooldown}} Reduces recharge time by 60%.
+|-
+|{{CatIcon|Divine Kalisa χ|size=80px}}
+|[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|Divine Twinstars Φ|size=80px}}
+|{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 350 range.
+|-
+|{{CatIcon|Divine Myrcia ξ|size=80px}}
+|{{AbilityIcon|HP Buff}} Increases health by 200%.
+{{AbilityIcon|Attack Buff}} Increases attack by 200%.
+|-
+|{{CatIcon|Divine Lilin π|size=80px}}
+|{{AbilityIcon|Shortened Cooldown}} Reduces recharge time by 60%.
+{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|Divine Terun ζ|size=80px}}
+|{{AbilityIcon|Shortened Cooldown}} Reduces recharge time by 60%.
+|-
+|{{CatIcon|Divine Pegasa ν|size=80px}}
+|{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|Raclesa, type Σ|size=80px}}
+|{{AbilityIcon|Death Strengthen}} Increases attack by 100% upon dying.
+|-
+|{{CatIcon|God-Emperor Sodom|size=80px}}
+|{{AbilityIcon|Surge Attacks}} Unlock a 75% chance to perform a level 2 Surge Attack between 390-880 range.
+{{AbilityIcon|HP Buff}} Increase health by 200%.
+|-
+|{{CatIcon|God-Emperor Megidora|size=80px}}
+|[[File:Alientraiticon.png|30px]] Target Alien.
+{{AbilityIcon|Strong Against}} Unlock Strong Against.
+|-
+|{{CatIcon|God-Emperor Vars|size=80px}}
+|{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 445 range.
+|-
+|{{CatIcon|God-Emperor Kamukura|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+|-
+|{{CatIcon|God-Emperor Raiden|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.
+|-
+|{{CatIcon|Ascendant Dioramos|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.
+|-
+|{{CatIcon|Ganglion the Unleashed|size=80px}}
+|{{AbilityIcon|Shortened Cooldown}} Reduces recharge time by 60%.
+{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 300 range.
+|-
+|{{CatIcon|God-Emperor Gladios|size=80px}}
+|{{AbilityIcon|Savage Blow}} Unlock a 75% chance to Savage Blow for 200% damage.
+{{AbilityIcon|Attack Buff}} Increase attack by 200%
+|-
+|{{CatIcon|God-Emperor Hevijak|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|God-Emperor Daliasan|size=80px}}
+|{{AbilityIcon|Surge Attacks}} Unlock a 75% chance to perform a level 2 Surge Attack between 510-1120 range.
+|-
+|{{CatIcon|Ballistic Dragon Gunduros|size=80px}}
+|{{AbilityIcon|Attack Frequency Up}} Decreases Time Between Attacks by 68%.
+|-
+|{{CatIcon|Tempest King Vornado|size=80px}}
+|{{AbilityIcon|Shortened Cooldown}} Reduces recharge time by 60%.
+|}
+
+===鉄壁の中庭===
+{| class="article-table article-table-selected mw-collapsible mw-collapsed" border="0" cellpadding="1" cellspacing="1"
+|-
+! scope="col" |Unit
+! scope="col" |Power-up(s)
+|-
+|All Units
+|Level +5
+{{AbilityIcon|Immune to Knockback}} Immune to Knockback.<br>
+{{AbilityIcon|Immune to Slow}} Immune to Slow.<br>
+{{AbilityIcon|Immune to Freeze}} Immune to Freeze.<br>
+{{AbilityIcon|Immune to Weaken}} Immune to Weaken.
+|-
+|Rare
+|{{AbilityIcon|HP Buff}} Increase health by 40-200%.
+{{AbilityIcon|Attack Buff}} Increase attack by 40-200%.
+|-
+|Super Rare
+|{{AbilityIcon|HP Buff}} Increase health by 30-150%.
+{{AbilityIcon|Attack Buff}} Increase attack by 30-150%.
+|-
+|Uber Rare
+|{{AbilityIcon|HP Buff}} Increase health by 20-100%.
+{{AbilityIcon|Attack Buff}} Increase attack by 20-100%.
+|-
+|{{CatIcon|Holy Valkyrie Cat|size=80px}}
+|{{AbilityIcon|Strong Against}} Unlock Strong Against.
+|-
+|{{CatIcon|Awakened Bahamut Cat|size=80px}}
+|{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|Sanzo Cat|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+[[File:Angeltraiticon.png|30px]] Target Angel.
+|-
+|{{CatIcon|Cameraman Cat|size=80px}}
+|{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+{{AbilityIcon|Weaken}} Unlock a 50% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Cataur|size=80px}}
+|{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Acrobat Cats|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+[[File:Angeltraiticon.png|30px]] Target Angel.
+|-
+|{{CatIcon|Ramen Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Mushroom Cat|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Cafeteria Cat|size=80px}}
+|{{AbilityIcon|Weaken}} Unlock a 50% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Gas Mask Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+|-
+|{{CatIcon|Thaumaturge Cat|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+|-
+|{{CatIcon|Rodeo Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Weaken}} Unlock a 50% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Courier Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Tathagata Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+|-
+|{{CatIcon|Ultra Delinquent Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+|-
+|{{CatIcon|Juliet the Maiko|size=80px}}
+|{{AbilityIcon|Strong Against}} Unlock Strong Against.
+{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 220 range.
+|-
+|{{CatIcon|Catophone|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Time Traveller Cat|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Pizza Cat|size=80px}}
+|{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|Neo Cutter Cat|size=80px}}
+|{{AbilityIcon|Attack Buff}} Increase attack by 300%.
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Manic Island Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Fishman Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+|-
+|{{CatIcon|Cyberpunk Cat|size=80px}}
+|{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+|-
+|{{CatIcon|Octopus Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Roe Cat|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Ice Crystal Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+|-
+|{{CatIcon|Cat Machine Mk 3|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Greater Balrog Cat|size=80px}}
+|{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 180 range.
+{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|Paladin Cat|size=80px}}
+|{{AbilityIcon|Attack Buff}} Increase attack by 300%.
+{{AbilityIcon|Savage Blow}} Unlock a 75% chance to Savage Blow for 200% damage.
+|-
+|{{CatIcon|Cats in the Stroller|size=80px}}
+|{{AbilityIcon|Strong Against}} Unlock Strong Against.
+|-
+|{{CatIcon|Joyful Nurse Cat|size=80px}}
+|{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+|-
+|{{CatIcon|Heavenly Cat Heroes|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Strong Against}} Unlock Strong Against.
+|-
+|{{CatIcon|Lasvoss Reborn|size=80px}}
+|{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+|-
+|{{CatIcon|Devil Hunter Satoru|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+[[File:Angeltraiticon.png|30px]] Target Angel.
+|-
+|{{CatIcon|Immortal Master Tengu|size=80px}}
+|{{AbilityIcon|Warp}} Unlock a 50% chance to Warp Enemy Units back by 300-800 range for 30f<sub>1 second</sub>.
+|-
+|{{CatIcon|Mecha Dynasaurus Cat|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+{{AbilityIcon|Weaken}} Unlock a 30% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Let's Go! Akane|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Immortal Yukimura|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+|-
+|{{CatIcon|Immortal Keiji|size=80px}}
+|{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Phantasmal Nobunaga|size=80px}}
+|{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 410 range.
+|-
+|{{CatIcon|Immortal Masamune|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Strong Against}} Unlock Strong Against.
+|-
+|{{CatIcon|Immortal Shingen|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Weaken}} Unlock a 75% chance to Weaken Enemy Units to 50% for 120f<sub>4 second</sub>.
+|-
+|{{CatIcon|Hellrider Kenshin|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Immortal Shingen|size=80px}}
+|{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 450 range.
+[[File:Angeltraiticon.png|30px]] Target Angel.
+|-
+|{{CatIcon|Cleansing Flame Kaihime|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+|-
+|{{CatIcon|Immortal Amakusa|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Immortal Hanzo|size=80px}}
+|{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.
+|-
+|{{CatIcon|Immortal Mitsuhide|size=80px}}
+|{{AbilityIcon|Freeze}} Unlock a 50% chance to Freeze Enemy Units for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Wargod Kotaro|size=80px}}
+|{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+{{AbilityIcon|Resistant}} Unlock Resistant.
+|}
+
+===逃がさずの森===
+{| class="article-table article-table-selected mw-collapsible mw-collapsed" border="0" cellpadding="1" cellspacing="1"
+|-
+! scope="col" |Unit
+! scope="col" |Power-up(s)
+|-
+|All Units
+|Level +5
+{{AbilityIcon|Resist Surge}} Reduces surge damage by 20-100%.
+|-
+|Rare
+|{{AbilityIcon|HP Buff}} Increase health by 40-200%.
+{{AbilityIcon|Attack Buff}} Increase attack by 40-200%.<br>
+{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.<br>
+{{AbilityIcon|Zombie Killer}} Zombie Killer.
+|-
+|Super Rare
+|{{AbilityIcon|HP Buff}} Increase health by 30-150%.
+{{AbilityIcon|Attack Buff}} Increase attack by 30-150%.<br>
+{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.<br>
+{{AbilityIcon|Zombie Killer}} Zombie Killer.
+|-
+|Uber Rare
+|{{AbilityIcon|HP Buff}} Increase health by 20-100%.
+{{AbilityIcon|Attack Buff}} Increase attack by 20-100%.<br>
+{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.<br>
+{{AbilityIcon|Zombie Killer}} Zombie Killer.
+|-
+|{{CatIcon|Holy Valkyrie Cat|size=80px}}
+|{{AbilityIcon|Weaken}} Unlock a 75% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Awakened Bahamut Cat|size=80px}}
+|{{AbilityIcon|Attack Buff}} Increase attack by 200%.
+|-
+|{{CatIcon|Shigong Cat|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Thaumaturge Cat|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+|-
+|{{CatIcon|Weedwacker Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|Ectoweight Cat|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Slow}} Unlock a 50% chance to Slow Enemy Units for 60f<sub>2 second</sub>.
+|-
+|{{CatIcon|Catellite|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+|-
+|{{CatIcon|Chill Cat|size=80px}}
+|{{AbilityIcon|Weaken}} Unlock a 50% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+[[File:Zombietraiticon.png|30px]] Target Zombie.
+|-
+|{{CatIcon|Racquet Cat|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+|-
+|{{CatIcon|Mushroom Cat|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+|-
+|{{CatIcon|Cat Chief|size=80px}}
+|{{AbilityIcon|Weaken}} Unlock a 50% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Acrobat Cats|size=80px}}
+|[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|Ramen Cat|size=80px}}
+|[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|Green Shell Cat|size=80px}}
+|{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+|-
+|{{CatIcon|Seafarer Cat|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Knockback}} Unlock a 60% chance to Knockback Enemy Units.
+|-
+|{{CatIcon|Housewife Cat|size=80px}}
+|[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|The Kitty of Liberty|size=80px}}
+|{{AbilityIcon|Savage Blow}} Unlock a 75% chance to Savage Blow for 200% damage.
+|-
+|{{CatIcon|Seafarer Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Racquet Cat|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+{{AbilityIcon|Knockback}} Unlock a 60% chance to Knockback Enemy Units.
+|-
+|{{CatIcon|Juliet the Maiko|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+|-
+|{{CatIcon|Time Traveller Cat|size=80px}}
+|[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|Neo Saw Cat|size=80px}}
+|{{AbilityIcon|Savage Blow}} Unlock a 75% chance to Savage Blow for 200% damage.
+|-
+|{{CatIcon|Neo Piledriver Cat|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Fishman Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+|-
+|{{CatIcon|Slapstick Cats|size=80px}}
+|{{AbilityIcon|HP Buff}} Increase health by 200%.
+{{AbilityIcon|Attack Buff}} Increase attack by 200%.
+|-
+|{{CatIcon|Tathagata Cat|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|King Gamereon|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+|-
+|{{CatIcon|Supernova Cosmo|size=80px}}
+|[[File:Alientraiticon.png|30px]] Target Alien.
+{{AbilityIcon|Strong Against}} Unlock Strong Against.
+|-
+|{{CatIcon|The Peach Devils|size=80px}}
+|[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|Ultra Kasa Jizo|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Death Strengthen}} Increases attack by 100% upon dying.
+|-
+|{{CatIcon|Ultra Kaguya|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+{{AbilityIcon|Resistant}} Unlock Resistant.
+|-
+|{{CatIcon|Kachiyama Assault Brigade|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Slow}} Unlock a 50% chance to Slow Enemy Units for 60f<sub>2 second</sub>.
+|-
+|{{CatIcon|The One-Hit Wonders|size=80px}}
+|{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|Kinrangers GigaForce|size=80px}}
+|{{AbilityIcon|Savage Blow}} Unlock increased damage to Savage Blow by 100%.
+[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|Grand Chunchun Haunters|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+{{AbilityIcon|Weaken}} Unlock a 75% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Oni Battlepod Kozuchimaru|size=80px}}
+|[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|Ravenous Cherry|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Mega Shark vs. The White Hare|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+|-
+|{{CatIcon|Almighty Zeus|size=80px}}
+|{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|Almighty Anubis|size=80px}}
+|{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|Almighty Aphrodite|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Almighty Amaterasu|size=80px}}
+|{{AbilityIcon|Death Strengthen}} Increases attack by 100% upon dying.
+|-
+|{{CatIcon|Almighty Ganesha|size=80px}}
+|{{AbilityIcon|Savage Blow}} Unlock a 75% chance to Savage Blow for 200% damage.
+{{AbilityIcon|Critical}} Unlock a 75% chance to Critical Hit.
+|-
+|{{CatIcon|Almighty Poseidon|size=80px}}
+|[[File:Alientraiticon.png|30px]] Target Alien.
+{{AbilityIcon|Shortened Cooldown}} Reduces recharge time by 60%.
+|-
+|{{CatIcon|Almighty Chronos|size=80px}}
+|{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 450 range.
+|-
+|{{CatIcon|Almighty Hades|size=80px}}
+|{{AbilityIcon|HP Buff}} Increase health by 200%.
+{{AbilityIcon|Attack Buff}} Increase attack by 200%.
+|-
+|{{CatIcon|Almighty Lucifer|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+[[File:Alientraiticon.png|30px]] Target Alien.
+|-
+|{{CatIcon|Almighty Aset|size=80px}}
+|{{AbilityIcon|HP Buff}} Increase health by 200%.
+{{AbilityIcon|Attack Buff}} Increase attack by 200%.
+|-
+|{{CatIcon|Zeta Skanda|size=80px}}
+|{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|}
+
+===脱獄王への道===
+{| class="article-table article-table-selected mw-collapsible mw-collapsed" border="0" cellpadding="1" cellspacing="1"
+|-
+! scope="col" |Unit
+! scope="col" |Power-up(s)
+|-
+|All Units
+|Level +5
+{{AbilityIcon|Strong Against}} Unlock Strong Against effect by 15-75%.<br>
+{{AbilityIcon|Massive Damage}} Unlock Massive Damage effect by 50-250%.<br>
+{{AbilityIcon|Resistant}} Unlock Resistant effect by 15-75%.<br>
+{{AbilityIcon|Knockback}} Unlock a 20-100% chance to Knockback Enemy Units.<br>
+{{AbilityIcon|Slow}} Unlock a 20-100% chance to Slow Enemy Units.<br>
+{{AbilityIcon|Freeze}} Unlock a 20-100% chance to Freeze Enemy Units.<br>
+{{AbilityIcon|Weaken}} Unlock a 20-100% chance to Weaken Enemy Units.<br>
+{{AbilityIcon|Immune to Knockback}} Immune to Knockback.<br>
+{{AbilityIcon|Immune to Slow}} Immune to Slow.<br>
+{{AbilityIcon|Immune to Freeze}} Immune to Freeze.<br>
+{{AbilityIcon|Immune to Weaken}} Immune to Weaken.<br>
+{{AbilityIcon|Resist Surge}} Reduces surge damage by 20-100%.
+|-
+|Rare
+|{{AbilityIcon|HP Buff}} Increase health by 40-200%.
+{{AbilityIcon|Attack Buff}} Increase attack by 40-200%.<br>
+{{AbilityIcon|Cost Down}} Decrease cost by 15-75%<br>
+{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.<br>
+{{AbilityIcon|Zombie Killer}} Zombie Killer.
+|-
+|Super Rare
+|{{AbilityIcon|HP Buff}} Increase health by 30-150%.
+{{AbilityIcon|Attack Buff}} Increase attack by 30-150%.<br>
+{{AbilityIcon|Cost Down}} Decrease cost by 15-75%<br>
+{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.<br>
+{{AbilityIcon|Zombie Killer}} Zombie Killer.
+|-
+|Uber Rare
+|{{AbilityIcon|HP Buff}} Increase health by 20-100%.
+{{AbilityIcon|Attack Buff}} Increase attack by 20-100%.<br>
+{{AbilityIcon|Cost Down}} Decrease cost by 15-75%<br>
+{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.<br>
+{{AbilityIcon|Zombie Killer}} Zombie Killer.
+|-
+|{{CatIcon|Holy Valkyrie Cat|size=80px}}
+|{{AbilityIcon|Insanely Tough}} Unlock Insanely Tough.
+{{AbilityIcon|Insane Damage}} Unlock Insane Damage.
+|-
+|{{CatIcon|Awakened Bahamut Cat|size=80px}}
+|{{AbilityIcon|Wave Attack}} Unlock a 75% chance to perform a level 3 Wave Attack.
+{{AbilityIcon|Money Up}} Unlock Money Up.
+|-
+|{{CatIcon|Chill Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+{{AbilityIcon|Weaken}} Unlock a 50% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Maximum the Fighter|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Weaken}} Unlock a 50% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Dread Pirate Catley|size=80px}}
+|{{AbilityIcon|Freeze}} Unlock a 50% chance to Freeze Enemy Units for 60f<sub>2 seconds</sub>.
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Shigong Cat|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Weaken}} Unlock a 50% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Dread Pirate Catley|size=80px}}
+|{{AbilityIcon|Strong Against}} Unlock Strong Against.
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Mushroom Cat|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+{{AbilityIcon|Slow}} Unlock a 50% chance to Slow Enemy Units for 60f<sub>2 second</sub>.
+|-
+|{{CatIcon|Enchantress Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+{{AbilityIcon|Weaken}} Unlock a 50% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Surgeon Cat|size=80px}}
+|{{AbilityIcon|Knockback}} Unlock a 60% chance to Knockback Enemy Units.
+[[File:Zombietraiticon.png|30px]] Target Zombie.
+|-
+|{{CatIcon|Elemental Duelist Cat|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+{{AbilityIcon|Resistant}} Unlock Resistant.
+|-
+|{{CatIcon|Rodeo Cat|size=80px}}
+|{{AbilityIcon|Weaken}} Unlock a 50% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Acrobat Cats|size=80px}}
+|{{AbilityIcon|Freeze}} Unlock a 50% chance to Freeze Enemy Units for 60f<sub>2 seconds</sub>.
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Robocat|size=80px}}
+|{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 295 range.
+{{AbilityIcon|Strong Against}} Unlock Strong Against.
+|-
+|{{CatIcon|Ramen Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+|-
+|{{CatIcon|Cameraman Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Freeze}} Unlock a 50% chance to Freeze Enemy Units for 60f<sub>2 seconds</sub>.
+|-
+|{{CatIcon|Ramen Cat|size=80px}}
+|{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Thaumaturge Cat|size=80px}}
+|{{AbilityIcon|HP Buff}} Increase health by 200%.
+{{AbilityIcon|Resistant}} Unlock Resistant.
+|-
+|{{CatIcon|Weedwacker Cat|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Ectoweight Cat|size=80px}}
+|{{AbilityIcon|Slow}} Unlock a 50% chance to Slow Enemy Units for 60f<sub>2 second</sub>.
+[[File:Redtraiticon.png|30px]] Target Red.
+|-
+|{{CatIcon|Catarzan|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Savage Blow}} Unlock a 75% chance to Savage Blow for 200% damage.
+|-
+|{{CatIcon|Bellydance Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+{{AbilityIcon|Slow}} Unlock a 50% chance to Slow Enemy Units for 60f<sub>2 second</sub>.
+|-
+|{{CatIcon|Tathagata Cat|size=80px}}
+|{{AbilityIcon|Strong Against}} Unlock Strong Against.
+[[File:Zombietraiticon.png|30px]] Target Zombie.
+|-
+|{{CatIcon|Ultra Delinquent Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+|-
+|{{CatIcon|Can Can Cat|size=80px}}
+|{{AbilityIcon|Surge Attacks}} Unlock a 75% chance to perform a level 2 Surge Attack between 120-440 range.
+[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Octopus Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Knockback}} Unlock a 60% chance to Knockback Enemy Units.
+|-
+|{{CatIcon|Fishman Cat|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+{{AbilityIcon|Surge Attacks}} Unlock a 75% chance to perform a level 2 Surge Attack between 85-370 range.
+|-
+|{{CatIcon|iCat|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+{{AbilityIcon|Strong Against}} Unlock Strong Against.
+|-
+|{{CatIcon|Luxury Bath Cat|size=80px}}
+|{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 400 range.
+[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Roe Cat|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+{{AbilityIcon|Knockback}} Unlock a 60% chance to Knockback Enemy Units.
+|-
+|{{CatIcon|Manic Dark Cat|size=80px}}
+|{{AbilityIcon|Survive}} Unlock a 100% chance to Survive a lethal strike.
+{{AbilityIcon|Immune to Surge}} Immune to Surge Attacks.
+|-
+|{{CatIcon|Juliet the Maiko|size=80px}}
+|{{AbilityIcon|Strong Against}} Unlock Strong Against.
+[[File:Redtraiticon.png|30px]] Target Red.
+|-
+|{{CatIcon|Pizza Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Savage Blow}} Unlock a 75% chance to Savage Blow for 200% damage.
+|-
+|{{CatIcon|Catophone|size=80px}}
+|{{AbilityIcon|Massive Damage}} Unlock Massive Damage.
+[[File:Redtraiticon.png|30px]] Target Red.
+|-
+|{{CatIcon|Seafarer Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Strong Against}} Unlock Strong Against.
+|-
+|{{CatIcon|Housewife Cat|size=80px}}
+||{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 350 range.
+[[File:Angeltraiticon.png|30px]] Target Angel.
+|-
+|{{CatIcon|Neo Cutter Cat|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+{{AbilityIcon|Savage Blow}} Unlock a 75% chance to Savage Blow for 200% damage.
+|-
+|{{CatIcon|Neo Saw Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|HP Buff}} Increase health by 200%.
+|-
+|{{CatIcon|Brainwashed Island Cat|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Weaken}} Unlock a 60% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Soap Cat|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+[[File:Zombietraiticon.png|30px]] Target Zombie.
+|-
+|{{CatIcon|Manic Mohawk Cat|size=80px}}
+|{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|Fox Queen Himeyuri|size=80px}}
+|{{AbilityIcon|Strong Against}} Unlock Strong Against.
+{{AbilityIcon|Weaken}} Unlock a 75% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Mer-Queen Ruri|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Savage Blow}} Unlock a 75% chance to Savage Blow for 200% damage.
+|-
+|{{CatIcon|Eternal Reika|size=80px}}
+|{{AbilityIcon|HP Buff}} Increase health by 200%.
+{{AbilityIcon|Shortened Cooldown}} Reduces recharge time by 60%.
+|-
+|{{CatIcon|Jester Queen Deale|size=80px}}
+|{{AbilityIcon|Surge Attacks}} Unlock a 75% chance to perform a level 2 Surge Attack between 315-830 range.
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Opulent Verbena|size=80px}}
+|{{AbilityIcon|Attack Buff}} Increase attack by 300%.
+{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+|-
+|{{CatIcon|Fabled Adventure Girl Kanna|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+|-
+|{{CatIcon|Lady of Deception Vega|size=80px}}
+|{{AbilityIcon|Slow}} Unlock a 50% chance to Slow Enemy Units for 60f<sub>2 second</sub>.
+{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+|-
+|{{CatIcon|Sugar Rush Shinobi Tomoe|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+[[File:Floatingtraiticon.png|30px]] Target Floating.
+|-
+|{{CatIcon|Flame Mage Sidmi|size=80px}}
+|{{AbilityIcon|Weaken}} Unlock a 75% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+[[File:Darktraiticon.png|30px]] Target Dark.
+|-
+|{{CatIcon|Inferno Akira|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Knockback}} Unlock a 75% chance to Knockback Enemy Units.
+|-
+|{{CatIcon|Mission Control Mekako|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+|-
+|{{CatIcon|Catman Forever|size=80px}}
+|{{AbilityIcon|Resistant}} Unlock Resistant.
+{{AbilityIcon|Weaken}} Unlock a 75% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|The Spectral Cat|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+|-
+|{{CatIcon|Mad Doctor Klay|size=80px}}
+|[[File:Zombietraiticon.png|30px]] Target Zombie.
+{{AbilityIcon|Freeze}} Unlock a 50% chance to Freeze Enemy Units for 60f<sub>2 seconds</sub>.
+|-
+|{{CatIcon|Akuma Hayabusa|size=80px}}
+|{{AbilityIcon|Explosion}} Unlock a 75% chance to perform an Explosion at 365 range.
+{{AbilityIcon|Weaken}} Unlock a 75% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+|-
+|{{CatIcon|Arcane Commissioner Gravicci|size=80px}}
+|[[File:Darktraiticon.png|30px]] Target Dark.
+{{AbilityIcon|Savage Blow}} Unlock a 75% chance to Savage Blow for 200% damage.
+|-
+|{{CatIcon|Bad Blaster Saki|size=80px}}
+|[[File:Floatingtraiticon.png|30px]] Target Floating.
+{{AbilityIcon|Strong Against}} Unlock Strong Against.
+|-
+|{{CatIcon|Demon Knight Kyklops|size=80px}}
+|{{AbilityIcon|Duplication}} Spawn an additional unit up to 1-3 times.
+{{AbilityIcon|Resistant}} Unlock Resistant.
+|-
+|{{CatIcon|Lightning Jack|size=80px}}
+|{{AbilityIcon|Strong Against}} Unlock Strong Against.
+{{AbilityIcon|Slow}} Unlock a 50% chance to Slow Enemy Units for 60f<sub>2 second</sub>.
+|-
+|{{CatIcon|Steel Sergeant Axel|size=80px}}
+|[[File:Angeltraiticon.png|30px]] Target Angel.
+[[File:Redtraiticon.png|30px]] Target Red.
+|-
+|{{CatIcon|Kasli, Daughter of Chaos|size=80px}}
+|{{AbilityIcon|Weaken}} Unlock a 75% chance to Weaken Enemy Units to 50% for 90f<sub>3 second</sub>.
+{{AbilityIcon|Cost Down}} Decrease cost by 60%.
+|}
