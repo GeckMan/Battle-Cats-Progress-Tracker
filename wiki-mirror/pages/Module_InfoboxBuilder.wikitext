@@ -38,11 +38,11 @@ setmetatable(InfoboxBuilder, {
 
 -- Override the default html builder to ensure groups are not empty before
 -- outputting them.
-htmlindex._build = function(t, ret)
-	if t._skip then
+htmlindex._build = function(self, t)
+	if self._skip then
 		return
 	end
-	return html_build_original(t, ret)
+	html_build_original(self, t)
 end
 
 -- Title at top of infobox, ideally only use this once.
@@ -64,8 +64,8 @@ end
 
 -- Called by htmlindex.image
 local function _image(self, image, caption)
-	local original_image = image
 	if image and not image:match('gallery') and not image:match('tabber') then
+		local original_image = image
 		image = image
 			:gsub('%[%[', '')
 			:gsub('%]%]', '')
@@ -74,6 +74,7 @@ local function _image(self, image, caption)
 			:gsub('|$', '')
 		local file = mw.title.new(image, 'File')
 			or error(("error converting %q to a file name"):format(original_image))
+
 		image = string.format('[[%s]]', file.fullText)
 	end
 

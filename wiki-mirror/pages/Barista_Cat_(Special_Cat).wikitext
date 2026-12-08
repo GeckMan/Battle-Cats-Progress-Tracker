@@ -1,6 +1,6 @@
 {{JPExclusive}}
 :''This article is about the Cat Unit. For the enemy, see [[Possessed Silver Nyanko Ranger]].''
-'''Barista Cat''' is a [[:Category:Special Cats|Special Cat]] that can be obtained by beating [[Fascinating Fallen Tower/Floor 10|Floor 10]] of the [[Fascinating Fallen Tower]]. It was added in [[Version 15.3 Update|Version 15.3]].
+'''Barista Cat''' is a [[:Category:Special Cats|Special Cat]] that can be obtained by beating [[Temptation's Tower/Floor 10|Floor 10]] of the [[Temptation's Tower]]. It was added in [[Version 15.3 Update|Version 15.3]].
 
 {{Cat Info
 |ID = 857
@@ -23,7 +23,7 @@ Silver Nyanko Ranger can still serve as additional DPS alongside the units that 
 
 ==Cat Combos==
 {{Combos
-|{{CatCombo|Gold Silver Strike|"Immune to Surge" Effects Activated|Barista Cat|Commander Cat (13th)|jpname=キンギンパワー|restriction=[[:Category:Nyanko Rangers|Nyanko Rangers]] only}}
+|{{CatCombo|Gold and Silver Strike|"Immune to Surge" Effects Activated|Barista Cat|Squad Leader Cat|jpname=キンギンパワー|restriction=[[:Category:Nyanko Rangers|Nyanko Rangers]] only}}
 }}
 
 ==Description==
@@ -31,6 +31,10 @@ Silver Nyanko Ranger can still serve as additional DPS alongside the units that 
 |Mode = Cat
 |Number = 857
 |Type = [[:Category:Special Cats|Special Cat]]
+|Name1 = Barista Cat
+|Desc1 = Owner of the Rangers' favorite cafe, while<br>pulling a double-shift as the team tactician.<br>Strong vs. Angels, may unleash Savage Blows.
+|Name2 = Silver Nyanko Ranger
+|Desc2 = Awaken, Tanuki Soul! Transform!<br>Drills their way to dominance with the Silver Auger!<br>Strong vs. Angels, may unleash Savage Blows.
 |Image1 = Uni857 f00.png
 |Image2 = Uni857 c00.png
 |Name1 (JP) = バリスタにゃんこ (Barisuta Nyanko, Barista Cat)
@@ -89,13 +93,13 @@ Silver Nyanko Ranger can still serve as additional DPS alongside the units that 
 {{Gallery|Uni857 f00}}
 
 ==Trivia==
-*Unlike the first five [[:Category:Nyanko Rangers|Nyanko Rangers]], Silver Nyanko Ranger and [[Commander Cat (Special Cat)|Gold Nyanko Ranger]] channel the souls of canids (tanuki and fox, respectively) rather than felids. This may be because they start as the enemies [[Possessed Silver Nyanko Ranger]] and [[Possessed Gold Nyanko Ranger]], and many other enemies are dogs.
+*Unlike the first five [[:Category:Nyanko Rangers|Nyanko Rangers]], Silver Nyanko Ranger and [[Squad Leader Cat (Special Cat)|Gold Nyanko Ranger]] channel the souls of canids (tanuki and fox, respectively) rather than felids. This may be because they start as the enemies [[Possessed Silver Nyanko Ranger]] and [[Possessed Gold Nyanko Ranger]], and many other enemies are dogs.
 
 ==Reference==
 *https://battlecats-db.com/unit/858.html
 
 ----
-{{CatNav|Nyanko Village Cat|Commander Cat (13th)}}
+{{CatNav|Nyanko Village Cat|Squad Leader Cat}}
 ----
 
 {{Cats}}
