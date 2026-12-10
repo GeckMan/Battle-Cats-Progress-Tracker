@@ -1,4 +1,51 @@
 {{Documentation}}
+
+==Naming==
+For most units you will be able to get away with naming them properly. However for some, like [[Cat Bros (Rare Cat)]], these units will have duplicate names ([[Cat Bros (Special Cat)]] and [[Cat Bros (Switch Special Cat)]] have the exact same name). Since this template affects [[bucket:cat names]], you will need to make sure that names are not duplicated across the bucket.
+
+You may get an error like this:
+<blockquote>Lua error in Module:Cat_Info/store at line 154: page Adult Cat (Rare Cat) already has a unit with the name "Prisoner Cat". You may need to use {{t|Cat Info}}'s "key1" parameter.</blockquote>
+
+This error means that you need to use the "key" parameters, for example the Cat Bros linked above has:
+
+<syntaxhighlight lang="wikitext">
+{{Cat Info
+|ID = 501
+|rarity = RR
+|name1 = Cat Bros
+|name2 = Baka Cat Bros
+|key1 = Cat Bros R
+}}
+</syntaxhighlight>
+
+This means that, for example, the [[Cat Release Order]] will refer to it as "Cat Bros R", as in:
+
+<syntaxhighlight lang="wikitext">
+|Cat Bros R
+|Drop - [[The Battle Cats Unite! (Special Event)|The Battle Cats Unite!]]
+</syntaxhighlight>
+
+But it will still display "Cat Bros" as the unit's name.
+
+===Example 2===
+[[Kitaro Cat & Nezumi-Otoko Cat (PC Uber Rare Cat)]] has two forms, which both have the same name. Normal usage of this template would give the error:
+<blockquote>Lua error in Module:Cat_Info/store at line 163: forms 1 and 2 use the same name: "Kitaro Cat & Nezumi-Otoko Cat"</blockquote>
+
+We can again fix this by using the "key" parameters:
+<syntaxhighlight lang="wikitext">
+{{Cat Info
+|ID = 914
+|rarity = UR
+|version = PC
+|name1 = Kitaro Cat & Nezumi-Otoko Cat
+|name2 = Kitaro Cat & Nezumi-Otoko Cat
+|key2 = Kitaro Cat & Nezumi-Otoko Cat 2
+}}
+</syntaxhighlight>
+
+===List of units===
+{{#invoke:Cats/showdata|show_replacements}}
+
 ==Examples==
 <tabber>
 Only one form=
@@ -136,22 +183,22 @@ With custom images=
 			]
 		},
 		"key1": {
-			"description": "Unique name for unit if actual name is shared. See [[Commander Cat (Special Cat)]] for an example.",
+			"description": "Unique name for unit if actual name is shared. See [[Cat Bros (Rare Cat)]] for an example.",
 			"example": "Cat Bros R",
 			"type": "string"
 		},
 		"key2": {
-			"description": "Unique name for unit if actual name is shared. See [[Commander Cat (Special Cat)]] for an example.",
+			"description": "Unique name for unit if actual name is shared. See [[Cat Bros (Rare Cat)]] for an example.",
 			"example": "Cat Bros R",
 			"type": "string"
 		},
 		"key3": {
-			"description": "Unique name for unit if actual name is shared. See [[Commander Cat (Special Cat)]] for an example.",
+			"description": "Unique name for unit if actual name is shared. See [[Cat Bros (Rare Cat)]] for an example.",
 			"example": "Cat Bros R",
 			"type": "string"
 		},
 		"key4": {
-			"description": "Unique name for unit if actual name is shared. See [[Commander Cat (Special Cat)]] for an example.",
+			"description": "Unique name for unit if actual name is shared. See [[Cat Bros (Rare Cat)]] for an example.",
 			"example": "Cat Bros R",
 			"type": "string"
 		}

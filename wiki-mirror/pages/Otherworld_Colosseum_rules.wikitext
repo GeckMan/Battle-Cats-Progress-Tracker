@@ -222,6 +222,8 @@ To deal with that we can add parameters like $1. In the case of Uber Clearance, 
 ===生産スピード統一+1===
 {{ColosseumRule/data
 |id = 23
+|name_en = Synchronized +1
+|desc_en = [Synchronized +1]<br>All ally units' deploy cooldown will be the same rate.<br>In addition, each deployment will send two units into battle!
 |name_jp = 生産スピード統一+1
 |desc_jp = 【生産スピード統一+1】<br>すべての味方キャラクターの<br>生産スピードが同じになり固定されます<br>加えて、生産時の出現数が2体になります
 |info = All units have their cooldown set to 10 seconds<sup>300f</sup> and spawning one will spawn another instantly.

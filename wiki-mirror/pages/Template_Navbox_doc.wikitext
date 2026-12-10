@@ -1,28 +1,13 @@
 {{Documentation}}
-Important note: for big templates it's better to just put <pre>
-{{#invoke:Navbox|main
-|arg1 = ...
-...
-}}
-</pre>
-Rather than
-<pre>
-{{Navbox
-|arg1 = ...
-...
-}}
-</pre>
 
-This saves space from the "post-expand include size". This is because parser functions like <code>#invoke</code> double the PEIS for some reason.
-
-Alternatively, {{t|HiddenNavbox}} is hidden by default and is instead loaded with js.
+Use [[Module:Navbox]]. Alternatively, {{t|HiddenNavbox}} is hidden by default and is instead loaded with js.
 
 See [[wgg:RANGER navboxes]] for the actual docs. Original template is [[wgg:defaultloadout:Template:Navbox]].
 
 == Basic example ==
 The following example demonstrates the core functionality of this template: the title text, one standard link group, and one link group that contains two sub-groups. The rows are striped for easier readability.
 
-{{Navbox
+{{#invoke:Navbox|main
 | template = Navbox/doc
 
 | title = Items
@@ -50,7 +35,7 @@ The following example demonstrates the core functionality of this template: the 
 
 ==Replacing the old==
 From [[Template:AcousticNavbox/doc]]:
-{{Navbox
+{{#invoke:Navbox|main
 |title = Basic
 |state = collapsed
 |striped = on
@@ -65,7 +50,7 @@ From [[Template:AcousticNavbox/doc]]:
 
 }}
 
-{{Navbox
+{{#invoke:Navbox|main
 |title = With groups
 |state = collapsed
 |striped = on
@@ -84,7 +69,7 @@ From [[Template:AcousticNavbox/doc]]:
 
 }}
 
-{{Navbox
+{{#invoke:Navbox|main
 |title = With sub-titles
 |state = collapsed
 |striped = on
@@ -98,7 +83,7 @@ From [[Template:AcousticNavbox/doc]]:
 |list2 = Item 2
 }}
 
-{{Navbox
+{{#invoke:Navbox|main
 |title = With sub-tables
 |state = collapsed
 |striped = on

@@ -1,4 +1,4 @@
-:''This article is about the Cat Unit. For the enemy, see [[Possessed Gold Nyanko Ranger]]. Not to be confused with [[Lieutenant Cat (Special Cat)]] or [[Gold Cat (Super Rare Cat)]].''
+:''This article is about the Cat Unit. For the enemy, see [[Mind-Controlled Gold Ranger]]. Not to be confused with [[Lieutenant Cat (Special Cat)]] or [[Gold Cat (Super Rare Cat)]].''
 '''Squad Leader Cat''' is a [[:Category:Special Cats|Special Cat]] that can be obtained by beating [[Temptation's Tower/Floor 20|Floor 20]] of the [[Temptation's Tower]]. She was added in [[Version 15.3 Update|Version 15.3]].
 
 {{Cat Info
@@ -6,14 +6,6 @@
 |rarity = EX
 |name1 = Squad Leader Cat
 |name2 = Gold Nyanko Ranger
-|key1 = Squad Leader Cat
-<!--
-Note note: the following paragraphs were written before [[Special:Diff/434782]] so the stuff about "Gold Cat" no longer applies.
-
-Note as this page is linked in the docs for key1/key2 in the Cat Info template: both the names "Commander Cat" and "Gold Cat" are already used by other units (respectively these are [[Lieutenant Cat (Special Cat)]] and [[Gold Cat (Super Rare Cat)]]), which means that any template like {{CatCombo}} (which you can see below) need to have a way to differentiate between whether you're talking about this cat or those other two.
-
-The solution is to use these "key" parameters, so that the central storage thing knows that "Gold Cat" refers to the original, while "Gold Cat (13th)" refers to this cat. Separating out keys and names means the infobox can show this unit's evolved form as "Gold Cat" without causing any confusion with any [[Module:Cats]]-based templates.
--->
 }}
 
 ==Evolution==
@@ -50,6 +42,14 @@ Despite having great taste in color, Gold Nyanko Ranger is borderline unnecessar
 |Name2 (JP) = ゴールドにゃんこ (Gōrudo Nyanko, Gold Cat)
 |Desc2 (JP) = フォックスソウルを宿し、にゃんこレンジャー変身！<br>「コガネロッド」に込めた祈りで悪しき力を祓う<br>天使と悪魔をたまにふっとばし、必ず波動を放つ(範囲攻撃)
 |Transl2 (JP) = Channeling the Fox Soul, Nyanko Ranger transform!<br>Exorcises evil forces with the prayers put into the "Gold Rod"<br>Occasionally knocks back Angels and Devils, guaranteed to release a Wave (Area Attack)
+|Name1 (TW) = 司令官貓
+|Desc1 (TW) = 率領貓咪戰隊、才貌雙全的司令官<br>以遠端方式參加作戰會議。有時候打飛<br>天使敵人和惡魔，必定能發射波動（範圍攻擊）
+|Name2 (TW) = 金戰士貓
+|Desc2 (TW) = 以寄宿的狐狸之魂變身為貓咪戰隊<br>以注入「黃金權杖」的祈禱驅除邪惡之力，有時候<br>打飛天使敵人和惡魔，必定能發射波動（範圍攻擊）
+|Name1 (KR) = 사령관 냥코
+|Desc1 (KR) = 냥코 레인저를 이끄는 재색 겸비 사령관<br>작전 회의에는 원격으로만 참가한다<br>가끔 천사와 악마를 날려버리고 반드시 파동을 낸다 (범위 공격)
+|Name2 (KR) = 골드 냥코
+|Desc2 (KR) = 냥코 레인저 변신! 골드 폭스!<br>「골드 로드」에 기도를 담아 악한 힘을 정화한다<br>가끔 천사와 악마를 날려버리고 반드시 파동을 낸다 (범위 공격)
 }}
 
 ==Cost==
@@ -103,7 +103,7 @@ Despite having great taste in color, Gold Nyanko Ranger is borderline unnecessar
 
 ==Trivia==
 *Despite [[Ribbon Cat (Special Cat)|Ribbon Cat]]'s Japanese description claiming she is the only female [[:Category:Nyanko Rangers|Nyanko Ranger]] (紅一点 ''kōitten'' means the only female member of a group), Squad Leader Cat's Japanese description contains the word 才色兼備 ''saishokukenbi'', meaning a woman who is both intelligent and beautiful.
-*Unlike the first five Nyanko Rangers, Gold Nyanko Ranger and [[Barista Cat (Special Cat)|Silver Nyanko Ranger]] channel the souls of canids (fox and tanuki, respectively) rather than felids. This may be because they start as the enemies [[Possessed Gold Nyanko Ranger]] and [[Possessed Silver Nyanko Ranger]], and many other enemies are dogs.
+*Unlike the first five Nyanko Rangers, Gold Nyanko Ranger and [[Barista Cat (Special Cat)|Silver Nyanko Ranger]] channel the souls of canids (fox and tanuki, respectively) rather than felids. This may be because they start as the enemies [[Mind-Controlled Gold Ranger]] and [[Mind-Controlled Silver Ranger]], and many other enemies are dogs.
 *The Japanese names of Gold Nyanko Ranger and the [[:Category:Super Rare Cats|Super Rare]] unit [[Gold Cat (Super Rare Cat)|Gold Cat]] both translate to "Gold Cat", but aren't the same. Gold Nyanko Ranger's is ゴールドにゃんこ ''Gōrudo Nyanko'', while Gold Cat's is 金ネコ ''Kin Neko''.
 
 ==Reference==
