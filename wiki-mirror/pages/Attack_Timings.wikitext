@@ -16,7 +16,7 @@ When a unit has enemies inside their standing range but cannot attack, they will
 There are 3 main important stats: foreswing, time between attacks, and animation length.
 
 ===Foreswing===
-'''Foreswing''' refers to the time between the start of an attack and the attack dealing damage. Because the attack cooldown only begins from the attack frame, a unit interrupted (i.e. sent into the knockback state) during their foreswing will immediately be able to attack again without triggering the attack cooldown (commonly seen in enemies with long foreswings such as [[Dark Emperor Nyandam]]).
+'''Foreswing''' refers to the time between the start of an attack and the attack dealing damage. Because the attack cooldown only begins from the attack frame, a unit interrupted (i.e. sent into the knockback state) during their foreswing will immediately be able to attack again without triggering the attack cooldown (commonly seen in enemies with long foreswings such as [[Evil Emperor Nyandam]]).
 
 In addition, units that have [[Multi-Hit]] will have multiple foreswings: one for each hit. For example, [[Awakened Bahamut Cat]]'s hits have respective foreswings of 5f, 10f and 20f; that is, 5 frames until hit 1, 5 frames between hits 1 and 2, and 10 frames between hits 2 and 3, meaning the full attack is 20 frames long. For these units, the whole attack animation will restart without triggering the attack cooldown if it is interrupted before the final hit.
 

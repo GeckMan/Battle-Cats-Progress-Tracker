@@ -95,15 +95,8 @@ htmlindex.image = function(self, args)
 	end
 	if image:match('scribunto%-error') then
 		-- if this happened then it's likely that [[Template:InfoboxGallery]]
-		-- caused a script error
-		-- calling `error(image)` unfortunately would mangle the error, so
-		-- instead we hijack the rendering of the entire infobox
-		self:allDone()._build = function(_self, t)
-			-- implementation of mw.html internals is at
-			-- https://gerrit.wikimedia.org/r/plugins/gitiles/mediawiki/extensions/Scribunto/+/refs/heads/master/includes/Engines/LuaCommon/lualib/mw.html.lua
-			table.insert(t, image)
-		end
-		return self
+		-- caused a script error, so we just output that
+		return self:wikitext(image)
 	end
 
 	if image and image:match(infobox_gallery_key) then

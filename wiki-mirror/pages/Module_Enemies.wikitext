@@ -9,8 +9,7 @@
 --	@type Enemy
 local Enemy = {}
 
-local be_nice = true
-local renames = {}
+local renames
 
 ---	Output of [[Module:Enemies/data]]
 --	@member {mw.loadData} enemyCSV
@@ -25,16 +24,22 @@ local enemyCSV = mw.loadData('Module:Enemies/data')
 --	@usage local enemy = Enemy.new('Snache')
 function Enemy.new(name)
 	assert(name and name ~= '', 'Name cannot be empty')
-	if be_nice and renames[name] and not enemyCSV.data[name] then
-		mw.ext.bucket("template_log").put({
-			template_name = "Module:Enemies",
-			log_level = "info",
-			log_key = "module_enemies_replacement",
-			data = name,
-		})
-		local fmt = "Debug: %s uses Module:Enemies temporary replacements (should be %s)"
-		mw.addWarning(fmt:format(mw.dumpObject(name), mw.dumpObject(renames[name])))
-		name = renames[name]
+	if not enemyCSV.data[name] then
+		if not renames then
+			renames = mw.loadData('Module:Enemies/renames')
+		end
+
+		if renames[name] then
+			mw.ext.bucket("template_log").put({
+				template_name = "Module:Enemies",
+				log_level = "info",
+				log_key = "module_enemies_replacement",
+				data = name .. ' -> ' .. renames[name],
+			})
+			local fmt = "Debug: %q uses Module:Enemies temporary replacements (should be %q)"
+			mw.addWarning(fmt:format(name, renames[name]))
+			name = renames[name]
+		end
 	end
 
 	local enemy = {}
