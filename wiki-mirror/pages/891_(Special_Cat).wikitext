@@ -1,0 +1,93 @@
+{{LimitedContent}}
+{{StrategyNeeded}}
+'''891-1''' is a [[:Category:Special Cats|Special Cat]] that can be unlocked by playing the [[Lunar New Year (Event Gacha)|Lunar New Year]] [[Cat Capsule#Collaboration Event Capsule|Event Cat Capsule]]. It was added in [[Version 16.1 Update|Version 16.1]].
+
+{{Cat Info
+|ID = 891
+|rarity = EX
+|name1 = 891-1
+|name2 = 891-2
+|image1 = Placeholder.png
+|image2 = Placeholder.png
+}}
+
+==Evolution==
+Evolves into '''891-2''' at level 10.
+
+==Strategy/Usage==
+-
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 891
+|Type = [[:Category:Special Cats|Special Cat]]
+|Image1 = Uni891 f00.png
+|Image2 = Uni891 c00.png
+|Name1 (JP) = ネコ大根
+|Desc1 (JP) = 縁起のいい飾り付き大根に仕立て上げられたネコ<br>中に邪気が入らないようネコ基地の玄関に置かれる<br>たまにメタルな敵をふっとばし、攻撃を無効化する
+|Name2 (JP) = ネコ大根餅
+|Desc2 (JP) = すりおろした大根に片栗粉や上新粉を混ぜたネコ<br>食べると年々運気が上昇するというウワサ<br>たまにメタルな敵をふっとばし、攻撃を無効化する
+}}
+
+==Cost==
+*Chapter 1: 140¢
+*Chapter 2: 210¢
+*Chapter 3: 280¢
+{{Upgrade Cost|EX1}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = 891-1
+|Normal Base HP = 400
+|Normal Base AP = 2
+|Normal Range = 110
+|Normal Foreswing = 8
+|Normal Attack Cooldown = 59
+|Normal Attack Length = 16
+|Normal Speed = 8
+|Normal KB = 1
+|Normal Cost = 140
+|Normal Recharge = 340
+|Normal Attack Type = Area
+|Normal Targets = Metal
+|Normal Abilities = {{AbilityIcon|Knockback}} 10% chance to [[Special Abilities#Knockback|knockback]] target traits<br>
+{{AbilityIcon|Dodge Attack}} 10% chance to [[Special Abilities#Dodge Attack|dodge]] attacks from target traits for 60f <sub>2 seconds</sub>
+|Evolved Name = 891-2
+|Evolved Base HP = 500
+|Evolved Base AP = 2
+|Evolved Range = 110
+|Evolved Foreswing = 8
+|Evolved Attack Cooldown = 59
+|Evolved Attack Length = 16
+|Evolved Speed = 8
+|Evolved KB = 1
+|Evolved Cost = 140
+|Evolved Recharge = 340
+|Evolved Attack Type = Area
+|Evolved Targets = Metal
+|Evolved Abilities = {{AbilityIcon|Knockback}} 10% chance to [[Special Abilities#Knockback|knockback]] target traits<br>
+{{AbilityIcon|Dodge Attack}} 10% chance to [[Special Abilities#Dodge Attack|dodge]] attacks from target traits for 60f <sub>2 seconds</sub>
+|Lv.MAX = Lv.50+5
+|Scaling = 20x6,10x14
+|Orb = false
+}}
+
+{{UnitViewer|cat}}
+
+{{Gallery|Uni891 f00}}
+
+==Reference==
+*https://battlecats-db.com/unit/892.html
+
+----
+{{CatNav|890-1}}
+----
+
+{{Cats}}
+[[Category:Cat Units]]
+[[Category:Special Cats]]
+[[Category:Anti-Metal Cats]]
+[[Category:Area Attack Cats]]
+[[Category:Cats with Knockback ability]]
+[[Category:Cats with Dodge Attack ability]]

@@ -1,0 +1,107 @@
+{{LimitedContent}}
+{{StrategyNeeded}}
+'''890-1''' is a [[:Category:Special Cats|Special Cat]] that can be unlocked by purchasing a special sale which contains this unit and 1 [[Cat Capsule|Rare Ticket]]. It was added to promote Japanese Battle Cats choco boxes. It was added in [[Version 16.1 Update|Version 16.1]].
+
+{{Cat Info
+|ID = 890
+|rarity = EX
+|name1 = 890-1
+|name2 = 890-2
+|image1 = Placeholder.png
+|image2 = Placeholder.png
+}}
+
+==Evolution==
+Evolves into '''890-2''' at level 10.
+
+==Strategy/Usage==
+-
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 890
+|Type = [[:Category:Special Cats|Special Cat]]
+|Image1 = Uni890 f00.png
+|Image2 = Uni890 c00.png
+|Name1 (JP) = チョコボックスネコ
+|Desc1 (JP) = ネコの生態や特徴がデザインされたパッケージ風の<br>ボックス入りフィギュアを模したキャラクター<br>浮いてる敵と天使の攻撃力を下げ、爆波を放つ
+|Name2 (JP) = チョコボックス金ネコ
+|Desc2 (JP) = パッケージ風の豪華ボックスに入ったキャラクター<br>飾っても良し、身に付けても良し<br>浮いてる敵と天使の攻撃力を下げ、爆波を放つ
+}}
+
+==Cost==
+*Chapter 1: 380¢
+*Chapter 2: 570¢
+*Chapter 3: 760¢
+{{Upgrade Cost
+|MIX
+|0
+|500
+|1,400
+|2,600
+|4,100
+|5,900
+|8,000
+|10,400
+|13,100
+|16,100
+|max = 50
+}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = 890-1
+|Normal Base HP = 1000
+|Normal Base AP = 250
+|Normal Range = 100
+|Normal Foreswing = 8
+|Normal Attack Cooldown = 0
+|Normal Attack Length = 201
+|Normal Speed = 10
+|Normal KB = 1
+|Normal Cost = 380
+|Normal Recharge = 1400
+|Normal Attack Type = Single
+|Normal Targets = Floating,Angel
+|Normal Abilities = {{AbilityIcon|Weaken}} 100% chance to [[Special Abilities#Weaken|weaken]] target traits to 50% for 150f <sub>5 seconds</sub><br>
+{{AbilityIcon|Explosion}} 100% chance to create an [[Explosion]] at 100 range
+|Evolved Name = 890-2
+|Evolved Base HP = 1000
+|Evolved Base AP = 250
+|Evolved Range = 100
+|Evolved Foreswing = 8
+|Evolved Attack Cooldown = 0
+|Evolved Attack Length = 201
+|Evolved Speed = 10
+|Evolved KB = 1
+|Evolved Cost = 380
+|Evolved Recharge = 1400
+|Evolved Attack Type = Single
+|Evolved Targets = Floating,Angel
+|Evolved Abilities = {{AbilityIcon|Weaken}} 100% chance to [[Special Abilities#Weaken|weaken]] target traits to 50% for 150f <sub>5 seconds</sub><br>
+{{AbilityIcon|Explosion}} 100% chance to create an [[Explosion]] at 100 range
+|Lv.MAX = Lv.50
+|Scaling = 20x6,10x14
+|Orb = false
+}}
+
+{{UnitViewer|cat}}
+
+{{Gallery|Uni890 f00}}
+
+==Reference==
+*https://battlecats-db.com/unit/891.html
+
+----
+{{CatNav|889-1|891-1}}
+----
+
+{{Cats}}
+[[Category:Cat Units]]
+[[Category:Special Cats]]
+[[Category:Anti-Floating Cats]]
+[[Category:Anti-Angel Cats]]
+[[Category:Single Attack Cats]]
+[[Category:Cats with Weaken ability]]
+[[Category:Explosion Cats]]

@@ -20,12 +20,16 @@
 |jpname = Cheerful Cult Follower
 |script = ほがらか邪教信者
 |romaji = Hogaraka Jakyō Shinja
-|star = 1
+|star = 2
 |sub-chapter = [[En Garde Shrine]]
 |difficulty = ★11
 |prev stage = [[Auto-Walk Labyrinth]]
 |next stage = [[Illuminated Trapdoor]]
-}}
+|enemies2={{Magnification|Mega Baa Baa|240%
+|Devil Wife|720%
+|Condemned Peng|600%
+|Tarsiriel|120%
+|Razorback|180%}}|boss2={{Magnification|Razorback|180%}}}}
 
 ==Battleground==
 *2 [[Mega Baa Baa]]s spawn after 10 seconds<sup>300f</sup>, delay 33.33 seconds<sup>1,000f</sup>.

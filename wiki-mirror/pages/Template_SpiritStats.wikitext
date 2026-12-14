@@ -20,10 +20,5 @@
 | colspan="5" style="text-align: left; padding: 4px; grid-area: abil-v" | {{AbilityIcon|Dodge Attack}} 100% chance to [[Dodge Attack|dodge]] all attacks<br>{{AbilityIcon|Immune to Boss Shockwave}} [[Immune to Boss Shockwave]]<br>{{AbilityIcon|Kamikaze}} [[Kamikaze]] (Attacks once, then disappears from the battlefield)<br><includeonly>{{{Spirit Ability|}}}</includeonly><noinclude>{{{Spirit Ability}}} (if not provided will be blank on actual template)</noinclude>
 |}
 :''*Stats include 300% Empire of Cats Treasures.''</div><!--
--->{{#ifeq:{{NAMESPACENUMBER}}|0|<!---->{{#invoke:Bucket|put
-|spirit
-|id = {{{Spirit CRO}}}
-|id-type = int
-|+sub = {{{Spirit CRO}}}
-}}<!---->}}<!--
+-->{{#ifeq:{{NAMESPACENUMBER}}|0|{{#invoke:SpiritStats|store}}}}<!--
 --><templatestyles src="SpiritStats/styles.css" />[[Category:Pages using spirit stats template]]</onlyinclude>{{/doc}}

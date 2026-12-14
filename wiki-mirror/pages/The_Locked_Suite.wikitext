@@ -20,12 +20,16 @@
 |jpname = Secret Suite Cabin
 |script = 密室スイート客室
 |romaji = Misshitsu Suīto Kyakushitsu
-|star = 1
+|star = 2
 |sub-chapter = [[Cruise Ship Panic]]
 |difficulty = ★11
 |prev stage = [[Mysterious Captain]]
 |next stage = [[Proposal at Sea]]
-}}
+|enemies2={{Magnification|Zoge|360%
+|UltraBaaBaa|1,440%
+|Mistress Celeboodle|1,800%
+|Elizabeth the LVIth|2,880%
+|Zomboe|480%}}|boss2={{Magnification|Oldstrich|120%}}}}
 
 ==Battleground==
 *Infinite [[Zoge]]s spawn after 3.33 seconds<sup>100f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.

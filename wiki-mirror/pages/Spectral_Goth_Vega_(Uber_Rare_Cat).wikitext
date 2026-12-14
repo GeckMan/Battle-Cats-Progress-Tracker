@@ -1,4 +1,5 @@
-'''Spectral Goth Vega''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that can be obtained by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Girls & Monsters: Angels of Terror (Gacha Event)|Girls & Monsters: Angels of Terror]] and [[Colossus Busters (Gacha Event)|Colossus Busters]] events. She was added in [[Version 11.9 Update|Version 11.9]]. [[True Form]] added in [[Version 14.3 Update|Version 14.3]] increases health and damage and grants [[Zombie Killer]].
+{{StrategyNeeded}}
+'''Spectral Goth Vega''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that can be obtained by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Girls & Monsters: Angels of Terror (Gacha Event)|Girls & Monsters: Angels of Terror]] and [[Colossus Busters (Gacha Event)|Colossus Busters]] events. She was added in [[Version 11.9 Update|Version 11.9]]. [[True Form]] added in [[Version 14.3 Update|Version 14.3]] increases health and damage and grants [[Zombie Killer]]. [[Talents]] were added in [[Version 16.1 Update|Version 16.1]].
 
 {{Cat Info
 |ID = 682
@@ -28,6 +29,9 @@ Overall, Spectral Goth Vega is a hardy unit that can help stunt traited progress
 Lady of Deception Vega addresses one of Illusory Guardian Vega's most prevalent issues: her mediocre DPS. Now, her damage is nearly on par with even [[Goddess of Light Sirius (Uber Rare Cat)|Goddess of Sunrise Sirius]]! She has also recieved the [[Zombie Killer]] ability, which improves her quality of life. Despite her health already being good, it gains a 30% increase, bringing her effective HP with Weaken to 442,000 VS enemies affected by [[Fruit Treasures]], and 353,000 vs. Relic/[[:Category:Aku Enemies|Aku]] at level 30.
 
 While these improvements may seem inconsequential, they are well worth it for such a low cost.
+
+==='''Talents'''===
+-
 
 {{Job|Classification = Midranger & Crowd-Controller}}
 
@@ -191,6 +195,13 @@ While these improvements may seem inconsequential, they are well worth it for su
 |Quantity XP = 1,000,000
 }}
 
+==Talents==
+*'''[[Weaken]]''': Increases weaken chance by 7%, improves by 2% per level up to 25% (Total Cost: 175 NP)
+*'''[[Immune to Curse]]''' (Cost: 100 NP)
+*'''[[Immune to Waves]]''' (Cost: 100 NP)
+*'''[[Special Abilities#Stat Enhancements|HP Buff]]''': Upgrades health by 2% per level up to 20% (Total Cost: 175 NP)
+*'''[[Special Abilities#Stat Enhancements|Attack Buff]]''': Upgrades attack power by 2% per level up to 20% (Total Cost: 175 NP)
+
 {{UnitViewer|cat}}
 
 {{Gallery|Uni682 f00}}
@@ -229,3 +240,8 @@ While these improvements may seem inconsequential, they are well worth it for su
 [[Category:Cats with Toxic Immunity]]
 [[Category:Cats requiring Catfruits for True Form]]
 [[Category:Zombie Killer Cats]]
+[[Category:Cats with Talents]]
+[[Category:Cats with Curse Immunity]]
+[[Category:Cats with Wave Immunity]]
+[[Category:Cats with HP Buff Talent]]
+[[Category:Cats with Attack Buff Talent]]

@@ -1,0 +1,57 @@
+{{LimitedContent}}
+{{StrategyNeeded}}
+{{EnemiesAppearing|E-800|Gabriel|Mistress Celeboodle|Znache|Zomboe|Angelic Gory|Zoge|Tarsiriel|Oldstrich}}
+'''ZL 39-4''' is the fourth stage in [[ZL 39]].
+
+{{Stage Info
+|stage name = [[File:rc007.png]]
+[[File:Mapsn038 03 nd ja.png]]
+|stage location = [[File:Mapname038 nd ja.png]]
+|energy = 220
+|enemy castle hp = 1,600,000 HP
+|enemies = {{Magnification|E-800|240%
+|Gabriel|600%
+|Mistress Celeboodle|1,800%
+|Znache|360%
+|Zomboe|480%
+|Angelic Gory|360%
+|Zoge|360%
+|Tarsiriel|100%}}
+|boss = {{Magnification|Oldstrich|100%}}
+|treasure = - [[Battle Items#Cat CPU|Cat CPU]] +1 (1%, unlimited)
+|XP = 12,540 XP
+|width = 4,500
+|max enemies = 10
+|jpname = Overtime Mountain
+|script = ザンギョー山
+|romaji = Zangyō Yama
+|star = 1
+|sub-chapter = [[ZL 39]]
+|prev stage = [[ZL 39-3]]
+|next stage = [[ZL 39-5]]
+}}
+
+==Battleground==
+*3 [[E-800]]s spawn after 3.33 seconds<sup>100f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+*Infinite [[Gabriel]]s spawn after 13.33 seconds<sup>400f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*Infinite [[Mistress Celeboodle]]s spawn after 16.67 seconds<sup>500f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+*Infinite [[Znache]]s spawn after 20 seconds<sup>600f</sup>, delay 46.67~53.33 seconds<sup>1,400f~1,600f</sup>.
+*2 [[Zomboe]]s spawn after 3.33 seconds<sup>100f</sup>, delay 33.33~40 seconds<sup>1,000f~1,200f</sup>.
+*When the base reaches 99% HP:
+**1 [[Oldstrich]] spawns as the boss.
+**6 [[E-800]]s spawn, delay 26.67~27.33 seconds<sup>800f~820f</sup>.
+**6 [[E-800]]s spawn after 2 seconds<sup>60f</sup>, delay 26.67~27.33 seconds<sup>800f~820f</sup>.
+**3 [[Zomboe]]s spawn after 6.67 seconds<sup>200f</sup>, delay 40~46.67 seconds<sup>1,200f~1,400f</sup>.
+**2 [[Angelic Gory|Angelic Gories]] spawn after 13.33 seconds<sup>400f</sup>, delay 46.67~53.33 seconds<sup>1,400f~1,600f</sup>.
+**Infinite [[Zoge]]s spawn after 20 seconds<sup>600f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.
+**1 [[Tarsiriel]] spawns after 33.33 seconds<sup>1,000f</sup>.
+
+==Strategy==
+-
+
+==Reference==
+*https://battlecats-db.com/stage/s34038-04.html
+
+{{LegendStages}}
+[[Category:Zero Legends Stages]]
+[[Category:Sub-chapter 137 Stages]]

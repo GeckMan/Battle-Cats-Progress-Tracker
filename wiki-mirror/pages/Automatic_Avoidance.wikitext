@@ -20,12 +20,16 @@
 |jpname = Automatic Crisis Avoidance
 |script = オートマチック危機回避
 |romaji = Ōtomachikku Kiki Kaihi
-|star = 1
+|star = 2
 |sub-chapter = [[Cruise Ship Panic]]
 |difficulty = ★11
 |prev stage = [[Proposal at Sea]]
 |next stage = [[Pirates Breaking Rank]]
-}}
+|enemies2={{Magnification|Li'l Doge|600%
+|Dogenstein|120%
+|Dober P.D|240%
+|St. Dober|120%
+|Dark Dober|120%}}|boss2={{Magnification|Cli-One|1,920%}}}}
 
 ==Battleground==
 *Infinite [[Li'l Doge]]s spawn after 10 seconds<sup>300f</sup>, delay 20~26.67 seconds<sup>600f~800f</sup>.

@@ -1,14 +1,19 @@
-'''Ushiwakamaru''' is a [[:Category:Legend Rare Cats|Legend Rare Cat]] that can be obtained at an extremely low chance when playing the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Ancient Heroes ULTRA SOULS (Gacha Event)|Ancient Heroes ULTRA SOULS]] event. He was added in [[Version 8.1 Update|Version 8.1]].
+{{StrategyNeeded}}
+{{TranslationNeeded}}
+'''Ushiwakamaru''' is a [[:Category:Legend Rare Cats|Legend Rare Cat]] that can be obtained at an extremely low chance when playing the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Ancient Heroes ULTRA SOULS (Gacha Event)|Ancient Heroes ULTRA SOULS]] event. He was added in [[Version 8.1 Update|Version 8.1]]. [[True Form]] was added in [[Version 16.1 Update|Version 16.1]].
 
 {{Cat Info
 |ID = 451
 |rarity = LR
 |name1 = Ushiwakamaru
 |name2 = Colossal Benkei
+|name3 = 451-3
 }}
 
 ==Evolution==
 Evolves into '''Colossal Benkei''' at level 10.
+
+Evolves into '''451-3''' at level 30 using [[Catfruit]], [[Catfruit#Behemoth Stones|Behemoth Stones]] and XP.
 
 ==Strategy/Usage==
 Like the other [[Ancient Heroes ULTRA SOULS (Gacha Event)|ULTRA SOULS]], Ushiwakamaru has significantly different stats between Normal (spammable) and Evolved Form (high performance), both of which can be used effectively depending on the situation.
@@ -27,7 +32,10 @@ This damage is usually enough to instantly eliminate most standard peons, like [
 
 He has fantastic survivability with his [[Resistant|Resistance]] to Angels. At Lv.30, he has 637,500 effective HP, ballooning to 1,012,500 at Lv.50. This usually lets him outlast most targets that either outrange him or get the jump on him from a distance. Overall, a fantastic unit!
 
-{{Job|Classification = Midranger|EvolvedClass = Nuker & Tanker|TrueClass=|UltraClass=}}
+==='''True Form'''===
+True form increases his base hp and attack power significantly and gains immune to slow and knockback also colossus slayer
+
+{{Job|Classification = Midranger|EvolvedClass = Nuker & Tanker|UltraClass=}}
 
 ==Description==
 {{Description
@@ -36,16 +44,20 @@ He has fantastic survivability with his [[Resistant|Resistance]] to Angels. At L
 |Type = [[:Category:Legend Rare Cats|Legend Rare Cat]]
 |Image1 = Uni451 f00.png
 |Image2 = Uni451 c00.png
+|Image3 = Uni451 s00.png
 |Name1 = Ushiwakamaru
 |Desc1 = A celestial hero who has vowed to avenge his father.<br>His magic flute can track the evil H.E.I.K.E. corps.<br>Tough vs Angels with Insane Area Damage.
 |Name2 = Colossal Benkei
 |Desc2 = Ushi unearthed an invincible mecha ally during his<br>travels. Now victory over H.E.I.K.E. is all but certain.<br>Tough vs Angels with Insane Area Damage.
 |Name1 (JP) = うしわか丸 (Ushiwakamaru)
 |Desc1 (JP) = 父の仇を討つべく異世界より現れた風来にゃんこ<br>龍のリコーダーで謎の軍団HEIKEを追い詰める<br>天使に打たれ強く、極ダメージを与える(範囲攻撃)
-|Transl1 (JP) = Wanderer Cat who came from another world to avenge his father.<br>Tracks down the mysterious HEIKE corps with his dragon recorder*.<br>Tough against Angels and deals extreme damage to them (Area Attack)<br>*Recorder as in the woodwind instrument, not something for recording information.
+|Transl1 (JP) = Wanderer Cat who came from another world to avenge his father.<br>Tracks down the mysterious HEIKE corps with his dragon recorder.<br>Tough against Angels and deals extreme damage to them (Area Attack)
 |Name2 (JP) = 巨大神兵ベンケイ (Kyodai Shinpei Benkei, Colossal Divine Soldier Benkei)
 |Desc2 (JP) = 異世界より生まれし無敵ロボを服従させたにゃんこ<br>その金剛の大鎚は軍団HEIKEを一撃で滅亡させる<br>天使に打たれ強く、極ダメージを与える(範囲攻撃)
 |Transl2 (JP) = Cat who has loyalized the invincible Robo, born from another world.<br>Its adamant hammer will destroy the HEIKE corps with a single blow.<br>Tough against Angels and deals extreme damage to them (Area Attack)
+|Name3 (JP) = 巨大神機ビッグバンベンケイ (?, ?)
+|Desc3 (JP) = 異世界そのものを取り込んだ無敵ロボの決戦形態<br>歴史をも書き換えるその力で軍団HEIKEを存在ごと抹消する<br>超生命体特効を持ち、天使に打たれ強く、極ダメージを与える
+|Transl3 (JP) = -
 |Name1 (TW) = 貓若丸
 |Desc1 (TW) = 為報父仇而從異世界現身的浪子貓<br>吹著龍直笛尋找著謎之軍團"HEIKE"<br>對上天使敵人很耐打能給予極度傷害(範圍攻擊)
 |Name2 (TW) = 巨大神兵弁慶
@@ -62,7 +74,7 @@ He has fantastic survivability with his [[Resistant|Resistance]] to Angels. At L
 *Chapter 2: 825¢
 *Chapter 3: 1,100¢
 
-===Evolved Form===
+===Evolved/True Form===
 *Chapter 1: 4,000¢
 *Chapter 2: 6,000¢
 *Chapter 3: 8,000¢
@@ -100,6 +112,23 @@ He has fantastic survivability with his [[Resistant|Resistance]] to Angels. At L
 |Evolved Targets = Angel
 |Evolved Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
 {{AbilityIcon|Insane Damage}} Deals [[Insane Damage|insane damage]] to target traits
+|True Name = 451-3
+|True Base HP = 9000
+|True Base AP = 3410
+|True Range = 450
+|True Foreswing = 65
+|True Attack Cooldown = 185
+|True Attack Length = 136
+|True Speed = 7
+|True KB = 3
+|True Cost = 4000
+|True Recharge = 5000
+|True Attack Type = Area
+|True Targets = Angel
+|True Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
+{{AbilityIcon|Insane Damage}} Deals [[Insane Damage|insane damage]] to target traits<br>
+{{AbilityIcon|Colossus Slayer}} [[Colossus Slayer]] (Deals 1.6x damage to [[:Category:Colossus Enemies|Colossus]] enemies, only takes 0.7x damage)<br>
+{{AbilityIcon|Immune to Knockback|Immune to Slow}} [[Immune to Knockback]] and [[Immune to Slow|Slow]]
 |Lv.MAX = Lv.50+9
 |Scaling = 20x6,10x2,5x12
 |Orb = false
@@ -122,6 +151,30 @@ He has fantastic survivability with his [[Resistant|Resistance]] to Angels. At L
 |val-Evolved-Knockback = 3 times
 |val-Evolved-Attack Animation = 65f <sup>2.17s</sup><br>(71f <sup>2.37s</sup> backswing)
 |val-Evolved-Recharge Time = 166.67 ~ 157.87 seconds
+|val-True-Health = 153,000 HP
+|val-True-Attack Power = 57,970 damage<br>(6,956.4 DPS)
+|val-True-Attack Range = 450
+|val-True-Attack Frequency = 250f <sub>8.33 seconds</sub>
+|val-True-Movement Speed = 7
+|val-True-Knockback = 3 times
+|val-True-Attack Animation = 65f <sup>2.17s</sup><br>(71f <sup>2.37s</sup> backswing)
+|val-True-Recharge Time = 166.67 ~ 157.87 seconds
+}}
+
+==Catfruit Evolution==
+{{Catfruit Evolution
+|Evolved Name = Colossal Benkei
+|Evolved Image = Uni451 c00.png
+|True Name = 巨大神機ビッグバンベンケイ
+|True Image = Uni451 s00.png
+|True Description = 第３形態への進化で体力と攻撃力が上昇！<br>超生命体特効を取得し、敵の遅くする効果と<br>ふっとばし効果を無効化！
+|Catfruit1 = YellowFruit
+|Catfruit2 = EpicFruit
+|Catfruit3 = YellowStone
+|Quantity Catfruit1 = x5
+|Quantity Catfruit2 = x5
+|Quantity Catfruit3 = x3
+|Quantity XP = 3,000,000
 }}
 
 {{UnitViewer|cat}}
@@ -150,3 +203,8 @@ He has fantastic survivability with his [[Resistant|Resistance]] to Angels. At L
 [[Category:Cats with Insane Damage ability]]
 [[Category:Cats with Resistant ability]]
 [[Category:Cats with unique death animations]]
+[[Category:Cats requiring Catfruits for True Form]]
+[[Category:Cats requiring Behemoth Stones for True Form]]
+[[Category:Colossus Slayer Cats]]
+[[Category:Cats with Knockback Immunity]]
+[[Category:Cats with Slow Immunity]]

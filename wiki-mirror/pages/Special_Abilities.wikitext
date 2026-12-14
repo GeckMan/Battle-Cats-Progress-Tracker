@@ -769,6 +769,7 @@ For a list of Cats with the "Conjure" ability, see [[:Category:Cats with Conjure
 ===Shortened Cooldown===
 :''This ability was added in [[Version 15.7 Update|Version 15.7]].''
 On every other deployment of a unit with this ability, a set percentage of their cooldown will be skipped. This skipped portion of the cooldown can still be regressed by enemy Drain effects. This ability cannot stack with its [[Talent Orbs|Talent Orb]] equivalent, as doing so will immediately unequip the Talent Orb and render it unusable.
+
 {| class="article-table"
 | rowspan="2" |[[File:Recoverspeedupability.png|80px|center]]
 | Reduces unit deployment cooldown. Activates every 2 deployments. (Does not stack)
@@ -828,6 +829,28 @@ Units with this ability perish after completing an attack and produce no soul wh
 For a list of Cats with the "Kamikaze" ability, see [[:Category:Kamikaze Cats|here]].
 
 For a list of Enemies with the "Kamikaze" ability, see [[:Category:Kamikaze Enemies|here]].
+
+===Death Strengthen===
+:''This ability is currently exclusive to [[脱獄物語]]. It was added in [[Version 16.0 Update|Version 16.0]].''
+After a Cat with this ability dies, the next time it is sent out, it will recieve an attack power boost. This only works for the first one sent out per death.
+
+{| class="article-table"
+| rowspan="2" |[[File:Unitdeathstrengthenability.png|80px|center]]
+| N/A
+|-
+| N/A
+|}
+
+===Duplication===
+:''This ability is currently exclusive to [[脱獄物語]]. It was added in [[Version 16.0 Update|Version 16.0]].''
+When a Cat with this ability is sent out, a set amount of clones will appear. Each clone takes exactly 2 seconds to spawn. Conjurers will send out 1 spirit for each instance currently alive.
+
+{| class="article-table"
+| rowspan="2" |[[File:Unitduplicationability.png|80px|center]]
+| N/A
+|-
+| N/A
+|}
 
 ==Immunities==
 Immunities are a subset of neutral abilities. They are listed next to '''Ability''' in the filter, and are not disabled by the Curse effect.
@@ -952,7 +975,7 @@ For a list of Cats with the "Immune to Explosions" ability, see [[:Category:Cats
 For a list of enemies with the "Immune to Explosions" ability, see [[:Category:Enemies with Explosion Immunity|here]].
 
 ===Immune to Warp===
-Formerly known as '''Warp Blocker''', units with this ability cannot be warped by enemies. Upon being hit by an attack that would inflict '''Warp''', units with this ability will briefly display a blue barrier in front of them to indicate that the effect had been negated. Despite the fact that there is no way to Warp enemies, several enemies still have this immunity.
+Also known as '''Warp Blocker''', units with this ability cannot be warped by enemies. Upon being hit by an attack that would inflict '''Warp''', units with this ability will briefly display a blue barrier in front of them to indicate that the effect had been negated. Despite the fact that there is no way to Warp enemies, several enemies still have this immunity.
 
 {| class="article-table"
 | rowspan="2" |[[File:Zukan icon27.png|center]]

@@ -1,0 +1,11 @@
+local p = {}
+
+function p.store(frame)
+	local id = tonumber(frame:getParent().args['Spirit CRO'])
+		or error('Missing/invalid "Spirit CRO" parameter')
+	mw.ext.bucket('spirit').sub(tostring(id)).put({
+		id = id,
+	})
+end
+
+return p

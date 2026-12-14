@@ -1,0 +1,113 @@
+{{LimitedContent}}
+{{StrategyNeeded}}
+'''888-1''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that can be obtained from the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[UBERFEST (Gacha Event)|UBERFEST]] gacha event. They were added in [[Version 16.1 Update|Version 16.1]].
+
+{{Cat Info
+|ID = 888
+|rarity = UR
+|name1 = 888-1
+|name2 = 888-2
+|image1 = Placeholder.png
+|image2 = Placeholder.png
+}}
+
+==Evolution==
+Evolves into '''888-2''' at level 10.
+
+==Strategy/Usage==
+-
+
+==Description==
+{{Description
+|Mode = Cat
+|Number = 888
+|Type = [[:Category:Uber Rare Cats|Uber Rare Cat]]
+|Image1 = Uni888 f00.png
+|Image2 = Uni888 c00.png
+|Name1 (JP) = 幼獣アル
+|Desc1 (JP) = 課せられし数奇な天命をまだ知る由もない獣の子ども<br>赤い敵と黒い敵と天使と古代種に超ダメージを与え<br>たまに動きを遅くし、体力低下で妨害効果が上昇する
+|Name2 (JP) = 神獣アルミス
+|Desc2 (JP) = 闇夜に迷わされし者を天より注ぐ月光で導く幻のネコ<br>赤い敵と黒い敵と天使と古代種に超ダメージを与え<br>たまに動きを遅くし、体力低下で妨害効果が上昇する
+}}
+
+==Cost==
+===Normal Form===
+*Chapter 1: 560¢
+*Chapter 2: 840¢
+*Chapter 3: 1,120¢
+
+===Evolved Form===
+*Chapter 1: 3,300¢
+*Chapter 2: 4,950¢
+*Chapter 3: 6,600¢
+{{Upgrade Cost|UR}}
+
+==Stats==
+{{Cat Stats 1.2
+|Normal Name = 888-1
+|Normal Base HP = 910
+|Normal Base AP = 265
+|Normal Range = 250
+|Normal Foreswing = 30
+|Normal Attack Cooldown = 0
+|Normal Attack Length = 89
+|Normal Speed = 15
+|Normal KB = 4
+|Normal Cost = 560
+|Normal Recharge = 560
+|Normal Attack Type = Area
+|Normal Targets = Red,Dark,Angel,Relic
+|Normal Abilities = {{AbilityIcon|Long Distance}} [[Special Abilities#Long Distance|Long Distance]] (Effective range: 100~400)<br>
+{{AbilityIcon|Slow}} 25% chance to [[Special Abilities#Slow|slow]] target traits for 50f <sub>1.67 seconds</sub><br>
+{{AbilityIcon|Massive Damage}} Deals [[Special Abilities#Massive Damage|massive damage]] to target traits<br>
+{{AbilityIcon|Debuff Effects Up}} Magnifies debuff chance by 25% at 50% health<br>
+{{AbilityIcon|Immune to Curse|Immune to Surge|Immune to Drain}} [[Special Abilities#Immune to Curse|Immune to Curse]], [[Special Abilities#Immune to Surge|Surge]] and [[Special Abilities#Immune to Drain|Drain]]
+|Evolved Name = 888-2
+|Evolved Base HP = 6000
+|Evolved Base AP = 900
+|Evolved Range = 350
+|Evolved Foreswing = 30
+|Evolved Attack Cooldown = 0
+|Evolved Attack Length = 81
+|Evolved Speed = 20
+|Evolved KB = 4
+|Evolved Cost = 3300
+|Evolved Recharge = 3600
+|Evolved Attack Type = Area
+|Evolved Targets = Red,Dark,Angel,Relic
+|Evolved Abilities = {{AbilityIcon|Long Distance}} [[Special Abilities#Long Distance|Long Distance]] (Effective range: 150~500)<br>
+{{AbilityIcon|Slow}} 50% chance to [[Special Abilities#Slow|slow]] target traits for 50f <sub>1.67 seconds</sub><br>
+{{AbilityIcon|Massive Damage}} Deals [[Special Abilities#Massive Damage|massive damage]] to target traits<br>
+{{AbilityIcon|Debuff Effects Up}} Magnifies debuff chance by 50% at 50% health<br>
+{{AbilityIcon|Immune to Slow|Immune to Curse|Immune to Surge|Immune to Drain}} [[Special Abilities#Immune to Slow|Immune to Slow]], [[Special Abilities#Immune to Curse|Curse]], [[Special Abilities#Immune to Surge|Surge]] and [[Special Abilities#Immune to Drain|Drain]]
+|Lv.MAX = Lv.60+70
+|Scaling = 20x6,10x2,5x12
+|Orb = false
+}}
+
+{{UnitViewer|cat}}
+
+{{Gallery|Uni888 f00}}
+
+==Reference==
+*https://battlecats-db.com/unit/889.html
+
+----
+{{CatNav|Eternis the Voyager|889-1}}
+----
+
+{{Cats}}
+[[Category:Cat Units]]
+[[Category:Uber Rare Cats]]
+[[Category:Anti-Angel Cats]]
+[[Category:Anti-Relic Cats]]
+[[Category:Anti-Dark Cats]]
+[[Category:Anti-Red Cats]]
+[[Category:Area Attack Cats]]
+[[Category:Long Distance Cats]]
+[[Category:Cats with Slow ability]]
+[[Category:Cats with Massive Damage ability]]
+[[Category:Cats with Curse Immunity]]
+[[Category:Cats with Surge Immunity]]
+[[Category:Cats with Drain Immunity]]
+[[Category:Cats with Slow Immunity]]

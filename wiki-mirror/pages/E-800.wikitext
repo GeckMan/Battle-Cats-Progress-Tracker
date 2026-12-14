@@ -1,0 +1,83 @@
+{{LimitedContent}}
+{{Stub|Missing information}}
+{{StrategyNeeded}}
+'''E-800''' (リスポーン, ''Risupōn '', '''Risupawn''') is a [[:Category:Zombie Enemies|Zombie]] variant of [[Squire Rel]] that appears in [[Zero Legends]]. It was added in [[Version 16.1 Update|Version 16.1]].
+
+{{Enemy Info
+|name = E-800
+|image = Placeholder.png
+|first appearance = '''ZL:''' [[ZL 39-1|Sub-chapter 39 - ZL 39-1]]
+|money drop = 70¢ - 276¢
+}}
+
+==Enemy==
+-
+
+==Strategy==
+Cadaver Bearcat.Jelly Dumpling.
+
+==Description==
+{{Description
+|Mode = Enemy
+|Number = 800
+|Type = [[:Category:Zombie Enemies|Zombie]]
+|Image1 = Enemy icon 800.png
+|Name1 (JP) = リスポーン (Risupōn, Risupawn)
+|Desc1 (JP) = 駅前の英会話教室で学び、海外営業に<br>挑戦するリス。１件も契約を取れたことは<br>無いが、死んでもあきらめない姿勢は<br>部下からの信頼も厚い。
+|Transl1 (JP) = A squirrel who studies at the English conversation school in front of the station<br>and is trying for overseas sales. Has never secured a single contract,<br>but its "don't give up, even if it kills you" attitude<br>has earned it deep trust from its subordinates.
+}}
+
+==Encounters==
+{{Collapsible}}
+This enemy has always appeared at 240% strength magnification.
+===[[Zero Legends]]===
+*Stage 39-1: [[ZL 39-1]]
+*Stage 39-4: [[ZL 39-4]]
+*Stage 39-6: [[ZL 39-6]]
+*Stage 40-2: [[ZL 40-2]]
+</div>
+
+==Stats==
+{{Enemy Stats
+|Enemy = E-800
+|Health = 25000
+|Attack Power = 2500
+|Attack Range = 110
+|Attack Type = Area
+|Time Between Attacks = 13
+|Movement Speed = 44
+|Knockback = 4
+|Foreswing = 6
+|Backswing = 7
+|Ability = {{AbilityIcon|Omni Strike}} [[Special Abilities#Omni Strike|Omni Strike]] (Effective range: -320~160)<br>
+{{AbilityIcon|Revive}} [[Special Abilities#Revive|Revives]] with 100% HP after being dead for 240f <sub>8 seconds</sub> (1 time)<br>
+{{AbilityIcon|Drain}} 100% chance to reset a Cat Unit's ongoing cooldown by 15% of current progress for each unit
+|Element = Zombie
+}}
+
+{{UnitViewer|enemy}}
+
+==Gallery==
+<gallery hideaddbutton="true" bordercolor="transparent">
+800 e.png|E-800's spritesheet
+</gallery>
+
+==Trivia==
+*E-800's Japanese name, リスポーン ''Risupōn'', means "Respawn", but is also a pun on 栗鼠 ''risu'' (squirrel) and possibly ポーン ''pōn'' (pawn, referring to how E-800 is a small enemy often spawned in groups to support stronger enemies).
+*The Japanese descriptions of [[Squire Rel]] and E-800 imply that Squire Rel teaches at the [[wikipedia:Eikaiwa school|Eikaiwa school]] (英会話教室) where E-800 studies.
+
+==Reference==
+*https://battlecats-db.com/enemy/802.html
+
+----
+{{EnemyNav|14th Anniv. Doge Cake|E-801}}
+----
+
+{{Enemies}}
+[[Category:Enemy Units]]
+[[Category:Zombie Enemies]]
+[[Category:Zero Legends Enemies]]
+[[Category:Area Attack Enemies]]
+[[Category:Omni Strike Enemies]]
+[[Category:Enemies with Revive ability]]
+[[Category:Enemies with Drain ability]]

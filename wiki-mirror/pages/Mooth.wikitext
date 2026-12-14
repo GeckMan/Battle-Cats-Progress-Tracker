@@ -29,7 +29,7 @@ As mentioned before, Mooth becomes much less threatening as the player makes pro
 |Type = Floating
 |Image1 = Enemy icon 022.png
 |Name1 = Mooth
-|Desc1 = He dreamed he will become<br>a beautiful butterfly in the future.<br>Found out the truth and now<br>rebelling against nature.
+|Desc1 = Burst from the cocoon expecting vibrant wings,<br>only to discover the dull coloring of a moth.<br>Rejecting fate, they lived a flamboyant youth of<br>excess before settling down at an office job.
 |Name1 (JP) = ガガガガ (Gagagaga)
 |Desc1 (JP) = 自分は将来美しいチョウになるんだと<br>期待してサナギから出てきたら、<br>「ガ」だったことにショックを受ける。<br>ぐれた時期もあったが現在は更生している。
 |Transl1 (JP) = Came out of the pupa expecting<br>to become a beautiful butterfly in the future,<br>so he was shocked when he was a "moth".<br>There was also a time when he was a delinquent, but now he is rehabilitating.
@@ -451,6 +451,12 @@ Mooth appeared as a regular enemy in [[Nyanko Daibōsō]].
 *He is the first [[:Category:Floating Enemies|Floating]] enemy encountered in-game, but not the first in terms of ID - that honor goes to [[The Face]], who has a lower ID than Mooth despite appearing later.
 *Mooth and his variants all have the exact same delay between attacks, foreswing, and backswing.
 *From [[Version 2.0 Update|Version 2.0]] to [[Version 5.9 Update|Version 5.9]], Mooth was a [[:Category:Traitless Enemies|Traitless]]/Floating enemy.
+*Prior to [[Version 16.0 Update|Version 16.0]], Mooth's description read as follows:
+<pre>Mooth
+He dreamed he will become
+a beautiful butterfly in the future.
+Found out the truth and now
+rebelling against nature.</pre>
 
 ==Reference==
 *https://battlecats-db.com/enemy/024.html

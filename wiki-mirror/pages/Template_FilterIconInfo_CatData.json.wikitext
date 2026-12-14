@@ -5835,7 +5835,11 @@
 			"defense-up",
 			"attack-up"
 		],
-		"ultratalents": [],
+		"ultratalents": [
+			"angel",
+			"immune-toxic",
+			"defense-up-plus"
+		],
 		"image": "https://static.wikitide.net/battlecatswiki/8/80/Uni316_s00.png"
 	},
 	"318": {
@@ -8325,7 +8329,7 @@
 		"image": "https://static.wikitide.net/battlecatswiki/8/83/Uni450_s00.png"
 	},
 	"452": {
-		"names": "Ushiwakamaru / Colossal Benkei",
+		"names": "Ushiwakamaru / Colossal Benkei / 451-3",
 		"link": "/wiki/Ushiwakamaru_(Legend_Rare_Cat)",
 		"rarity": "lr",
 		"traits": [
@@ -8334,11 +8338,14 @@
 		"abilities": [
 			"area",
 			"resistant",
-			"insane-damage"
+			"insane-damage",
+			"colossus-slayer",
+			"immune-knockback",
+			"immune-slow"
 		],
 		"talents": [],
 		"ultratalents": [],
-		"image": "https://static.wikitide.net/battlecatswiki/9/97/Uni451_c00.png"
+		"image": "https://static.wikitide.net/battlecatswiki/5/5a/Uni451_s00.png"
 	},
 	"453": {
 		"names": "Primordial Cat / Modern Cat / Future Cat",
@@ -12739,7 +12746,13 @@
 			"colossus-slayer",
 			"immune-toxic"
 		],
-		"talents": [],
+		"talents": [
+			"weaken",
+			"immune-curse",
+			"immune-waves",
+			"defense-up",
+			"attack-up"
+		],
 		"ultratalents": [],
 		"image": "https://static.wikitide.net/battlecatswiki/8/85/Uni682_s00.png"
 	},
@@ -15710,8 +15723,8 @@
 		"image": "https://static.wikitide.net/battlecatswiki/8/8a/Uni857_c00.png"
 	},
 	"859": {
-		"names": "Commander Cat (13th) / Gold Nyanko Ranger",
-		"link": "/wiki/Commander_Cat_(Special_Cat)",
+		"names": "Squad Leader Cat / Gold Nyanko Ranger",
+		"link": "/wiki/Squad_Leader_Cat_(Special_Cat)",
 		"rarity": "ex",
 		"traits": [
 			"angel",
@@ -16121,8 +16134,8 @@
 		"image": "https://static.wikitide.net/battlecatswiki/0/03/Uni881_c00.png"
 	},
 	"883": {
-		"names": "882-1 / 882-2",
-		"link": "/wiki/882_(Special_Cat)",
+		"names": "Prisoner Cat (14th) / Jailbreak Cat",
+		"link": "/wiki/Prisoner_Cat_(Special_Cat)",
 		"rarity": "ex",
 		"traits": [
 			"red"
@@ -16137,8 +16150,8 @@
 		"image": "https://static.wikitide.net/battlecatswiki/0/06/Uni882_c00.png"
 	},
 	"884": {
-		"names": "883-1 / 883-2",
-		"link": "/wiki/883_(Special_Cat)",
+		"names": "Prisoner Girl Cat / Jailbreak Girl Cat",
+		"link": "/wiki/Prisoner_Girl_Cat_(Special_Cat)",
 		"rarity": "ex",
 		"traits": [
 			"floating"
@@ -16153,8 +16166,8 @@
 		"image": "https://static.wikitide.net/battlecatswiki/a/a5/Uni883_c00.png"
 	},
 	"885": {
-		"names": "884-1 / 884-2",
-		"link": "/wiki/884_(Special_Cat)",
+		"names": "Prisoner Tank Cat / Jailbreak Wall Cat",
+		"link": "/wiki/Prisoner_Tank_Cat_(Special_Cat)",
 		"rarity": "ex",
 		"traits": [
 			"zombie"
@@ -16170,8 +16183,8 @@
 		"image": "https://static.wikitide.net/battlecatswiki/a/ae/Uni884_c00.png"
 	},
 	"886": {
-		"names": "885-1 / 885-2",
-		"link": "/wiki/885_(Special_Cat)",
+		"names": "Li'l Prisoner Cat / Li'l Prisoner Cat Armor",
+		"link": "/wiki/Li%27l_Prisoner_Cat_(Special_Cat)",
 		"rarity": "ex",
 		"traits": [
 			"angel",
@@ -16191,8 +16204,8 @@
 		"image": "https://static.wikitide.net/battlecatswiki/3/35/Uni885_c00.png"
 	},
 	"887": {
-		"names": "886-1 / 886-2",
-		"link": "/wiki/886_(Uber_Rare_Cat)",
+		"names": "Eternis the Voyager / Eternis the Truthseeker",
+		"link": "/wiki/Eternis_the_Voyager_(Uber_Rare_Cat)",
 		"rarity": "ur",
 		"traits": [
 			"floating",
@@ -16215,5 +16228,80 @@
 		"talents": [],
 		"ultratalents": [],
 		"image": "https://static.wikitide.net/battlecatswiki/a/a9/Uni886_c00.png"
+	},
+	"889": {
+		"names": "888-1 / 888-2",
+		"link": "/wiki/888_(Uber_Rare_Cat)",
+		"rarity": "ur",
+		"traits": [
+			"red",
+			"dark",
+			"angel",
+			"relic"
+		],
+		"abilities": [
+			"area",
+			"long",
+			"slow",
+			"massive-damage",
+			"debuff-effects-up",
+			"immune-slow",
+			"immune-curse",
+			"immune-surge",
+			"immune-drain"
+		],
+		"talents": [],
+		"ultratalents": [],
+		"image": "https://static.wikitide.net/battlecatswiki/8/80/Uni888_c00.png"
+	},
+	"890": {
+		"names": "889-1 / 889-2",
+		"link": "/wiki/889_(Uber_Rare_Cat)",
+		"rarity": "ur",
+		"traits": [
+			"zombie"
+		],
+		"abilities": [
+			"area",
+			"slow",
+			"weaken",
+			"zombie-killer"
+		],
+		"talents": [],
+		"ultratalents": [],
+		"image": "https://static.wikitide.net/battlecatswiki/8/8c/Uni889_c00.png"
+	},
+	"891": {
+		"names": "890-1 / 890-2",
+		"link": "/wiki/890_(Special_Cat)",
+		"rarity": "ex",
+		"traits": [
+			"floating",
+			"angel"
+		],
+		"abilities": [
+			"single",
+			"weaken",
+			"explosion"
+		],
+		"talents": [],
+		"ultratalents": [],
+		"image": "https://static.wikitide.net/battlecatswiki/4/49/Uni890_c00.png"
+	},
+	"892": {
+		"names": "891-1 / 891-2",
+		"link": "/wiki/891_(Special_Cat)",
+		"rarity": "ex",
+		"traits": [
+			"metal"
+		],
+		"abilities": [
+			"area",
+			"knockback",
+			"dodge"
+		],
+		"talents": [],
+		"ultratalents": [],
+		"image": "https://static.wikitide.net/battlecatswiki/3/3c/Uni891_c00.png"
 	}
 }

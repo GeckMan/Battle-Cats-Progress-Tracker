@@ -20,20 +20,22 @@
 <div class="section-heading-wrapper"><span class="section-heading">Current Version</span></div>
 <div class="version-grid">
 <div class="section-content" style="grid-area: ver-jp"><!--
---><div class="mini-heading">[[Nyanko Daisensou]]: [[Version 16.0 Update|Version 16.0]] (November 9th, 2026)</div><!--
+--><div class="mini-heading">[[Nyanko Daisensou]]: [[Version 16.1 Update|Version 16.1]] (December 14th, 2026)</div><!--
 --><div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-update"><poem>
-■ Added a friend invitation feature
-When an invited friend clears specific missions, both players receive rewards
-※The feature is available after clearing [[Cambodia (Empire of Cats)|Cambodia/Miyazaki]] in Empire of Cats Chapter 1
-※Missions will be displayed after entering an invitation code
-※Invitation codes can only be from players within 7 days of starting the game
-■ Added an [[Kalisa (Uber Rare Cat)|Ultra Form]]
-■ Added Talents and Ultra Talents to some characters
-■ Added a new map to Legend Stages and higher difficulties on existing maps
+■ Revision for the battle vibration feature
+Vibrations are now also triggered when certain enemies in specific stages appear
+※Inapplicable to devices that do not support vibration
+■ Added new forms to characters
+A new [[Ushiwakamaru (Legend Rare Cat)|True Form]] was added
+■ Added Talents to characters
+New [[Spectral Goth Vega (Uber Rare Cat)#Talents|Talents]] and [[Wrathful Poseidon (Uber Rare Cat)#Ultra Talents|Ultra Talents]] were added
+■ Addition of Legend Stages
+Addition of [[ZL 39|new]] [[ZL 40|maps]]
+Released higher difficulties on existing maps
 ■ Miscellaneous
-New User Rank rewards
-New Cat Combos
-Light feature improvements
+Added User Rank rewards
+Added a new [[昆虫酒場 (Combo)|Cat Combo]]
+Minor feature improvements
 ■ Bug fixes
 </poem></div><!--
 --></div>

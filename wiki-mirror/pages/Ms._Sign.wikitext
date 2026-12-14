@@ -29,10 +29,10 @@ There is a "cheesing strategy" for many levels (notably [[Dark Souls (Insane)|Da
 |Type = [[:Category:Traitless Enemies|Traitless]]
 |Image1 = Enemy icon 021.png
 |Name1 = Ms. Sign
-|Desc1 = Her family structure is<br>father, mother, brother and a "daddy".<br>Wants to marry out ASAP.<br>She comes out when you take too long.
+|Desc1 = Famed local beauty showing up to announce<br>stalemates, hoping to spot eligible bachelors in<br>the crowd. Lives at home, but remains on the lookout<br>for prospective partners with big bank accounts.
 |Name1 (JP) = カンバン娘 (Kanban Musume, Signboard Girl)
 |Desc1 (JP) = あまりにも時間がかかりすぎると出現する<br>ご近所でも評判のムスメさん。<br>将来の夢はお嫁さん。<br>家族構成は、父、母、兄。あとパパ。
-|Transl1 (JP) = Appears if you take too long.<br>This daughter has a reputation in the neighborhood.<br>Future dream is to be a bride.<br>Family structure is father, mother, brother and "papa".
+|Transl1 (JP) = Appears if you take too long.<br>This daughter has a reputation in the neighborhood.<br>Future dream is to be a bride.<br>Family structure is father, mother, elder brother and "papa".
 |Name1 (TW) = 看板小妹
 |Desc1 (TW) = 戰鬥時間過長就會出現<br>是個巷弄皆知的鄰家小妹。<br>將來的夢想是當新娘，家裡有<br>爸爸、媽媽、哥哥，還有乾爹。
 |Name1 (KR) = 간판 아가씨
@@ -98,17 +98,23 @@ Ms. Sign appears as a League 4 trap in [[The Burgle Cats]].
 {{Gallery|Enemy icon 021}}
 
 ==Trivia==
-*Her Japanese name has a double meaning: while ''Kanban Musume'' literally translates to "Signboard Girl", it can also refer to an attractive girl who stands outside a store to attract customers.
+*Her Japanese name has a double meaning: while カンバン娘 ''Kanban Musume'' literally translates to "Signboard Girl", it can also refer to an attractive girl who stands outside a store to attract customers.
 **This may be why her description in the original [[Battle Cats (Removed Game)|Battle Cats]] said, "She is a slut."
 *Prior to version 1.5.2, the sign message changed depending on the device language (English or Japanese). However, after version 2.0.0, the [[Battle Cats (Removed Game)|original English version]] was lost. The English text used to be "Too late!! Come back stronger!!".
 **In the [[The Battle Cats|English re-release]], her sign reads "<font color="red">Too slow!!</font> Try harder next time!!".
-*In the Korean version, [[Doge]] is listed as part of her family structure instead of a "daddy".
+*In the Korean version, [[Doge]] is listed as part of her family structure alongside her mother, father and elder brother.
 *She has the second-highest amount of knockbacks in the game, with [[Gummy Cat (Enemy)|Gummy Cat]] in the first place.
 *Ms. Sign is the only enemy in the game which does not appear when viewing the enemies in a stage.
 *She does not appear in most stages with a [[Stage Difficulties|difficulty]] of ★10 or more, possibly because of the infamous cheesing strategy. This includes all [[Uncanny Legends]] stages except for [[An Ancient Curse]], [[Murmuring Evil]], [[Furry Cavern]], [[Hall of the Four Kings]], [[Aku Altar's Seal]] and [[Night of the Hustler]].
 *In [[Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou]], her role was overtaken by [[wikia:gegegenokitaro:Kemedama|Kemedama]] holding a sign with the same message.
 *In the Spanish, French and German translations of the game, the text on her sign is still in English.
 *Some of the possible [[Cat Shrine#Cat Fortune|Cat Fortunes]] are "Ms. Sign will destroy your [[Cat Base]]." and "Ms. Sign will soon get tired of waiting..."
+*Prior to [[Version 16.0 Update|Version 16.0]], Doge's description read as follows:
+<pre>Ms. Sign
+Her family structure is
+father, mother, brother and a "daddy".
+Wants to marry out ASAP.
+She comes out when you take too long.</pre>
 
 ==Reference==
 *https://battlecats-db.com/enemy/023.html

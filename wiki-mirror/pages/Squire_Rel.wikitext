@@ -24,10 +24,10 @@ A lone Squire Rel dies quickly to one [[Cat (Normal Cat)|Macho Cat]]. Groups of 
 |Type = Traitless
 |Image1 = Enemy icon 015.png
 |Name1 = Squire Rel
-|Desc1 = Seems to speak an old English dialect?<br>No, seriously, it sounds like English, but<br>their pronunciation is almost unintelligible.<br>Works at an English school near the station.
+|Desc1 = Squirrel speaking a weird dialect of Old English.<br>The accent sounds authentic, yet nobody can<br>decipher a single syllable. Somehow holds an<br>ESL teaching position at a local cram school.
 |Name1 (JP) = リッスントゥミー (Rissuntumī)
 |Desc1 (JP) = 独自で編み出した英語をしゃべるリス。<br>発音はなんだか英語っぽいけども<br>何を言っているのかわからない。<br>普段は駅前の英語教室で講師を務める。
-|Transl1 (JP) = A squirrel who speaks their own creative style of English.<br>Their pronunciation sounds like English, but can't be understood.<br>Usually works at the English school in front of the station.
+|Transl1 (JP) = A squirrel who speaks their own creative style of English.<br>Their pronunciation sounds like English, but can't be understood.<br>Usually teaches at the English school in front of the station.
 |Name1 (TW) = 松鼠阿嘎
 |Desc1 (TW) = 自己亂編語言的松鼠。<br>雖然發音聽起來有模有樣<br>但內容完全聽不懂。平常會在車站<br>前的補習班教外國人會話。
 |Name1 (KR) = 다람・G
@@ -39,6 +39,8 @@ A lone Squire Rel dies quickly to one [[Cat (Normal Cat)|Macho Cat]]. Groups of 
 |original = Squire Rel
 |Sir Rel
 |A [[:Category:Relic Enemies|Relic]] variant of Squire Rel, with insane DPS, much higher health and speed, five knockbacks and a lower money drop. Like most Relics, he has a guaranteed chance to [[Curse]] Cat Units.
+|E-800
+|A [[:Category:Zombie Enemies|Zombie]] variant of Squire Rel that doesn't hit as hard as Sir Rel, but has Area Attacks with piercing Omni Strike, revives once with 100% HP and [[Drain]]s Cat Units' ongoing cooldowns by 15%.
 }}
 
 ==Encounters==
@@ -101,7 +103,13 @@ Squire Rel made a cameo appearance as a stone statue in one of the backgrounds.
 
 ==Trivia==
 *Squire Rel's Japanese name, Rissuntumī (リッスントゥミー), literally translates to "Listen-to-me", but is also a pun on 栗鼠 ''risu'' (squirrel).
-*Squire Rel's description references the English conversation schools commonly found outside train stations across Japan. None of them have a squirrel as a mascot however, although arguably the most infamous chain did have a rabbit-like thing.
+*Squire Rel's Japanese description references the English conversation schools commonly found outside train stations across Japan. None of them have a squirrel as a mascot however, although arguably the most infamous chain did have a rabbit-like thing.
+*From [[Version 15.0 Update|Version 15.0]] to [[Version 15.7 Update|Version 15.7]], Squire Rel's description read as follows:
+<pre>Squire Rel
+Seems to speak an old English dialect?
+No, seriously, it sounds like English, but
+their pronunciation is almost unintelligible.
+Works at an English school near the station.</pre>
 *Prior to [[Version 14.7 Update|Version 14.7]], Squire Rel's description was:
 <pre>
 She speaks an old English dialect (?).
@@ -109,10 +117,9 @@ No, seriously, it sounds like English, but
 it's too hard understand what she says.
 Works at the English school near the station.
 </pre>
-*[[Sir Rel]]'s Japanese description implies that he learned English from Squire Rel via time travel, but can't speak it well enough for anyone to understand because Squire Rel taught him the same dialect that makes them incomprehensible to others.
+*[[Sir Rel]]'s Japanese description implies that he learned English from Squire Rel via time travel, but can't speak it well enough for anyone to understand because Squire Rel taught him the same dialect that makes them incomprehensible to others. [[E-800]] is also implied to study under Squire Rel.
 *Since [[Revival of Origin]] features a [[Media:Bg1028.gif|huge, glowing tree]], the stage's Squire Rel or Sir Rel may represent [[wikipedia:Ratatoskr|Ratatoskr]], a squirrel in Norse mythology who runs up and down the world tree [[wikipedia:Yggdrasil|Yggdrasil]] to carry messages between the eagle perched atop the tree and [[wikipedia:Nidhogg|Nidhogg]], the serpent below the tree.
 *Sir Rel may have been inspired by the 40,000% Squire Rels from [[Apple Bobbing Ocean]], which deal only 500 less damage per hit than a 100% Sir Rel (12,500 > 12,000).
-*Not counting [[Lord Gravey]] and [[Miss Haka]], Squire Rel has the fewest variants of all [[Empire of Cats]] enemies, with only one, that being Sir Rel.
 
 ==Reference==
 *https://battlecats-db.com/enemy/017.html
