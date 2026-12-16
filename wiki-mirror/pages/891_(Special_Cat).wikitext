@@ -1,5 +1,4 @@
 {{LimitedContent}}
-{{StrategyNeeded}}
 '''891-1''' is a [[:Category:Special Cats|Special Cat]] that can be unlocked by playing the [[Lunar New Year (Event Gacha)|Lunar New Year]] [[Cat Capsule#Collaboration Event Capsule|Event Cat Capsule]]. It was added in [[Version 16.1 Update|Version 16.1]].
 
 {{Cat Info
@@ -7,15 +6,17 @@
 |rarity = EX
 |name1 = 891-1
 |name2 = 891-2
-|image1 = Placeholder.png
-|image2 = Placeholder.png
+|image1 = 891 1.png
+|image2 = 891 2.png
 }}
 
 ==Evolution==
 Evolves into '''891-2''' at level 10.
 
 ==Strategy/Usage==
--
+891-2 is a sub-par specialist [[Tank Cat (Normal Cat)|Tank Cat]] variant. It has slightly higher HP than Tank Cat at equal levels, but the increased cost and recharge offset this marginally higher generalist value, not mentioning how Eraser Cat completely outperforms it in the HP department. Against Metals, 891-2 is nothing special, but it does well enough in most Metal stages up until unlocking [[Primordial Cat (Rare Cat)|Primordial Cat]]. Most threatening Metal enemies usually take a few hits to kill it, where each one has the potential to activate [[Dodge]]. Once you start encountering mixed trait Metal stages, 891-2 loses much of its merits.
+
+{{Job|Classification = Meatshield}}
 
 ==Description==
 {{Description
@@ -24,9 +25,9 @@ Evolves into '''891-2''' at level 10.
 |Type = [[:Category:Special Cats|Special Cat]]
 |Image1 = Uni891 f00.png
 |Image2 = Uni891 c00.png
-|Name1 (JP) = ネコ大根
+|Name1 (JP) = ネコ大根 (Neko Daikon, Radish Cat)
 |Desc1 (JP) = 縁起のいい飾り付き大根に仕立て上げられたネコ<br>中に邪気が入らないようネコ基地の玄関に置かれる<br>たまにメタルな敵をふっとばし、攻撃を無効化する
-|Name2 (JP) = ネコ大根餅
+|Name2 (JP) = ネコ大根餅 (Neko Daikonmochi, Radish Cake Cat)
 |Desc2 (JP) = すりおろした大根に片栗粉や上新粉を混ぜたネコ<br>食べると年々運気が上昇するというウワサ<br>たまにメタルな敵をふっとばし、攻撃を無効化する
 }}
 
@@ -77,6 +78,10 @@ Evolves into '''891-2''' at level 10.
 
 {{Gallery|Uni891 f00}}
 
+==Trivia==
+*891-1 being a radish variant of Tank Cat may be a reference to [[Media:NGmomo Eraser Raddish degrade 1.png|Eraser Radish]] from one of [[PONOS Corporation|PONOS]]' other games, [[No Longer MOMOTARO Collaboration Event|No Longer MOMOTARO]].
+*891-2 is based on [[wikipedia:Turnip cake|radish cake]], a food typically eaten around the Lunar New Year.
+
 ==Reference==
 *https://battlecats-db.com/unit/892.html
 
@@ -87,6 +92,7 @@ Evolves into '''891-2''' at level 10.
 {{Cats}}
 [[Category:Cat Units]]
 [[Category:Special Cats]]
+[[Category:Event Capsule Cats]]
 [[Category:Anti-Metal Cats]]
 [[Category:Area Attack Cats]]
 [[Category:Cats with Knockback ability]]

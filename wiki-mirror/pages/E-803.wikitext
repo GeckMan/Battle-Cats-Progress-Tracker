@@ -1,23 +1,24 @@
 {{LimitedContent}}
-{{Stub|Missing information}}
-'''E-803''' (, ''?'', '''?''') is a [[:Category:Typeless Enemies|Typeless]] enemy.
+'''E-803''' is an [[Enemy Bases|Enemy Base]] that appears in [[War on Valentines#にゃんこ大投票会場|にゃんこ大投票会場]]. It was added in [[Version 16.1 Update|Version 16.1]].
 
 {{Enemy Info
 |name = E-803
-|image = Placeholder.png
-|first appearance = ?
+|image = 803 e.png
+|first appearance = [[War on Valentines#にゃんこ大投票会場|にゃんこ大投票会場]]
 |money drop = 0¢ - 0¢
 }}
 
 ==Enemy==
--
-
-==Strategy==
--
+It does nothing despite its special treatment as an animated base, basically acting as a regular base that can be hurt by [[Surge Attack]]s and [[Explosion]]s.
 
 ==Encounters==
 {{Collapsible}}
-?
+This enemy has always appeared at 100% strength magnification.
+===[[Special Events|Event Stages]]===
+*[[War on Valentines#にゃんこ大投票会場|にゃんこ大投票会場]]:
+**[[「愛」に一票]]
+**[[「お金」に一票]]
+**[[「にゃんこ」に一票]]
 </div>
 
 ==Stats==
@@ -36,7 +37,7 @@
 |Element = Typeless
 }}
 
-{{UnitViewer|enemy}}
+{{UnitViewer|enemy|bg=Bg000.png}}
 
 ==Gallery==
 <gallery hideaddbutton="true" bordercolor="transparent">

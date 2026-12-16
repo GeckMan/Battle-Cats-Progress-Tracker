@@ -1,5 +1,4 @@
 {{LimitedContent}}
-{{StrategyNeeded}}
 '''890-1''' is a [[:Category:Special Cats|Special Cat]] that can be unlocked by purchasing a special sale which contains this unit and 1 [[Cat Capsule|Rare Ticket]]. It was added to promote Japanese Battle Cats choco boxes. It was added in [[Version 16.1 Update|Version 16.1]].
 
 {{Cat Info
@@ -7,15 +6,17 @@
 |rarity = EX
 |name1 = 890-1
 |name2 = 890-2
-|image1 = Placeholder.png
-|image2 = Placeholder.png
+|image1 = 890 1.png
+|image2 = 890 2.png
 }}
 
 ==Evolution==
 Evolves into '''890-2''' at level 10.
 
 ==Strategy/Usage==
--
+890-2 is intended to be a rusher-esque debuffer, but fails so spectacularly that you'd be better off running literally anything else. Its speed is not fast enough to guarantee any form of a connection, and its HP is mediocre for the role it's intended to play. If that wasn't bad enough, it has a 37-second-long recharge rate, so you won't be seeing a payoff for your investment very often. While we're on the subject of its “payoff”, it [[Weaken]]s the frontlines for 6 seconds with 375 effective range via [[Explosion]]s. However, it only ever really works against the few Angel/Floating peons whom it can actually hit, which are few and far between (assuming it doesn't whiff its attack). If you're looking for a competent debuffer for both traits, look no further than [[Onmyoji Cat (Rare Cat)|Thaumaturge Cat]] and [[Talents|Talented]] [[Bishop Cat (Rare Cat)|Sanzo Cat]].
+
+{{Job|Classification = User Rank Dump & Crowd-Controller}}
 
 ==Description==
 {{Description
@@ -24,9 +25,9 @@ Evolves into '''890-2''' at level 10.
 |Type = [[:Category:Special Cats|Special Cat]]
 |Image1 = Uni890 f00.png
 |Image2 = Uni890 c00.png
-|Name1 (JP) = チョコボックスネコ
+|Name1 (JP) = チョコボックスネコ (Choko Bokkusu Neko, Choco Box Cat)
 |Desc1 (JP) = ネコの生態や特徴がデザインされたパッケージ風の<br>ボックス入りフィギュアを模したキャラクター<br>浮いてる敵と天使の攻撃力を下げ、爆波を放つ
-|Name2 (JP) = チョコボックス金ネコ
+|Name2 (JP) = チョコボックス金ネコ (Choko Bokkusu Kin Neko, Choco Box Gold Cat)
 |Desc2 (JP) = パッケージ風の豪華ボックスに入ったキャラクター<br>飾っても良し、身に付けても良し<br>浮いてる敵と天使の攻撃力を下げ、爆波を放つ
 }}
 

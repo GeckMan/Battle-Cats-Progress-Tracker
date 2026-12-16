@@ -1,5 +1,4 @@
 {{LimitedContent}}
-{{StrategyNeeded}}
 '''888-1''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that can be obtained from the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[UBERFEST (Gacha Event)|UBERFEST]] gacha event. They were added in [[Version 16.1 Update|Version 16.1]].
 
 {{Cat Info
@@ -7,15 +6,25 @@
 |rarity = UR
 |name1 = 888-1
 |name2 = 888-2
-|image1 = Placeholder.png
-|image2 = Placeholder.png
+|image1 = 888 1.png
+|image2 = 888 2.png
 }}
 
 ==Evolution==
 Evolves into '''888-2''' at level 10.
 
 ==Strategy/Usage==
--
+==='''Normal Form'''===
+888-1 is a spammable DPS/CC. Her stats are fairly middling across the board, falling into an awkward middle ground where she's incapable of playing any role optimally. Her crowd-control is unremarkable, relying extensively on stacking to achieve an even remotely viable [[Slow]] uptime, which isn't helped by her lackluster survivability making that unreasonably difficult. [[Debuff Effects Up]] isn't practical to set up either—she's likely to die in one fell swoop to anything unless heavily boosted. As an attacker, 888-1 is adjacent to [[Ancient Egg: N101 (Rare Cat)|Courier Cat]] in many respects: rushing into the frontlines and dealing consistent [[Long Distance]] [[Massive Damage]], sacrificing some DPS for more varied trait coverage. She's perfectly serviceable in this role, but simply doesn't justify her appearance in place of 888-2, who tends to outperform her. Her best use-cases are in low-pressure environments where Debuff Effects Up is procced consistently, such as against [[Oldhorn]] and [[St. Dober]]. It is recommended to bring Recharge [[Cat Combo]]s if you plan on using her, as she benefits immensely from them.
+
+==='''Evolved Form'''===
+888-2 primarily excels at managing frontline pressure, attacking quickly and dealing 36,000 DPS vs. Red/Dark/Angel and 27,000 DPS vs. Relics at Lv.50. Most speedy Dark and Angel peons like [[Shadow Boxer K]] will find it basically impossible to break through 888-2, as they'll get themselves stuck in Sisyphean knockback loop until eventually dying. She has decent piercing range too, enough to directly target midrangers blocked by short-ranged peons, which helps with her consistency.
+
+Her crowd-control, on the other hand, is awkward to fully take advantage of. Debuff Effects Up limits Slow's activation rate, making its utility dreadfully inconsistent until reaching 50% HP. This heavily limits 888-2's sustainability, rendering her more vulnerable initially, prone to taking unnecessary hits until passing said HP threshold. At that point, she's already at death's door, thus giving the ability's activation a much smaller window to change the scene. Even after Debuff Effects Up procs, Slow only maintains a ~74% uptime vs. Red/Dark/Angel, and a ~61% uptime vs. Relics, which isn't bad per se, but sometimes necessitates a second dedicated crowd-controller to cover for 888-2's downtime. Enemies with high natural bulk like [[J.K. Bun Bun]]/[[Bun Bun Black]], [[Bore]]/[[Boraphim]]/[[Razorback]], [[St. Dober]], and [[M. Ost]] can abuse this quirk and become really persistent annoyances for her. She's also a bit too fast for her own good, rushing into the heat of battle before the rest of your meatshields can catch up. This can cause her to waste one reposition opportunity prematurely before the main confrontation actually begins. 
+
+Her immunities are fairly average; she's unable to get perma-stunned by [[Croakley]], and St. Dober's [[Surge Attacks]] don't phase her, but the lack of [[Wave Immunity]] is especially felt against the multitude of Wave Attackers within her targets. Overall, if you plan around her survivability, 888-2 can be a very rewarding unit to use, but some aspects of her kit may work against her. Just don't force 888-2 where she's obviously countered, and pick her battles carefully to get the most value out of her. Despite not being the most outwardly broken thing ever conceived by PONOS, she's still worthy of being an [[UBERFEST (Gacha Event)|UBERFEST]].
+
+{{Job|Classification = Midranger & Crowd-Controller}}
 
 ==Description==
 {{Description
@@ -24,9 +33,9 @@ Evolves into '''888-2''' at level 10.
 |Type = [[:Category:Uber Rare Cats|Uber Rare Cat]]
 |Image1 = Uni888 f00.png
 |Image2 = Uni888 c00.png
-|Name1 (JP) = 幼獣アル
+|Name1 (JP) = 幼獣アル (Yōjū Aru, Young Beast Alu)
 |Desc1 (JP) = 課せられし数奇な天命をまだ知る由もない獣の子ども<br>赤い敵と黒い敵と天使と古代種に超ダメージを与え<br>たまに動きを遅くし、体力低下で妨害効果が上昇する
-|Name2 (JP) = 神獣アルミス
+|Name2 (JP) = 神獣アルミス (Shinjū Arumisu, Divine Beast Alumis)
 |Desc2 (JP) = 闇夜に迷わされし者を天より注ぐ月光で導く幻のネコ<br>赤い敵と黒い敵と天使と古代種に超ダメージを与え<br>たまに動きを遅くし、体力低下で妨害効果が上昇する
 }}
 

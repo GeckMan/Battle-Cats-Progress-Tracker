@@ -1,22 +1,22 @@
 {{LimitedContent}}
-{{StrategyNeeded}}
-
-'''889-1''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that can be obtained from the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Valentine Gals (Gacha Event)|Valentine Gals]] gacha event. She was added in [[Version 16.1 Update|Version 16.1]] and is an [[Anti-Zombie Cats|anti-Zombie]] variant of [[Trickster Himeyuri (Uber Rare Cat)|Trickster Himeyuri]].
+'''889-1''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that can be obtained from the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Valentine Gals (Gacha Event)|Valentine Gals]] gacha event. She was added in [[Version 16.1 Update|Version 16.1]]. She is an [[Anti-Zombie Cats|anti-Zombie]] variant of [[Trickster Himeyuri (Uber Rare Cat)|Trickster Himeyuri]].
 
 {{Cat Info
 |ID = 889
 |rarity = UR
 |name1 = 889-1
 |name2 = 889-2
-|image1 = Placeholder.png
-|image2 = Placeholder.png
+|image1 = 889 1.png
+|image2 = 889 2.png
 }}
 
 ==Evolution==
 Evolves into '''889-2''' at level 10.
 
 ==Strategy/Usage==
--
+889-2's mediocre attack rate, foreswing animation, and ability activation rate severely hinder her performance against burrowing Zombies. Most basic peons won't find it very difficult to burrow past her (or into her), rendering her best use-cases specifically against those who don't. Within that niche, the most relevant threats are [[Lord Gravey]], [[Zapy]], and [[Deathshund]], for whom she maintains a very solid ~86% uptime on [[Slow]]/[[Weaken]] if they activate even once. Her middling HP won't be doing her any favors outside of earlygame, which only becomes worse factoring in her complete lack of immunities. Simply use 889-2 whenever appropriate.
+
+{{Job|Classification = Crowd-Controller}}
 
 ==Description==
 {{Description
@@ -25,9 +25,9 @@ Evolves into '''889-2''' at level 10.
 |Type = [[:Category:Uber Rare Cats|Uber Rare Cat]]
 |Image1 = Uni889 f00.png
 |Image2 = Uni889 c00.png
-|Name1 (JP) = 恋慕の狐娘ヒメユリ
+|Name1 (JP) = 恋慕の狐娘ヒメユリ (Renbo no Kitsune Musume Himeyuri, Fox Girl of Love Himeyuri)
 |Desc1 (JP) = 初恋の人を追いかけて現世に現れた狐娘<br>なかなか想いを伝えられず、ひっそりと校内をさまよう<br>たまにゾンビの動きを遅くし、攻撃力を下げる(範囲攻撃)
-|Name2 (JP) = 恋煩いの狐姫ヒメユリ
+|Name2 (JP) = 恋煩いの狐姫ヒメユリ (Koiwazurai no Kitsune Hime Himeyuri, Lovesick Fox Princess Himeyuri)
 |Desc2 (JP) = 本来の姿を現して告白の時を待つ九尾の狐姫<br>言葉にできない想いをバレンタインのチョコに託す<br>たまにゾンビの動きを遅くし、攻撃力を下げる(範囲攻撃)
 }}
 
@@ -92,6 +92,7 @@ Evolves into '''889-2''' at level 10.
 {{Cats}}
 [[Category:Cat Units]]
 [[Category:Uber Rare Cats]]
+[[Category:Gacha Cats]]
 [[Category:Anti-Zombie Cats]]
 [[Category:Area Attack Cats]]
 [[Category:Multi-Hit Cats]]

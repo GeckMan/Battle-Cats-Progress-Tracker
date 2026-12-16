@@ -178,6 +178,7 @@
 			"zombie-killer"
 		],
 		"talents": [
+			"zombie",
 			"knockback",
 			"immune-freeze",
 			"immune-warp",
@@ -263,6 +264,7 @@
 			"area"
 		],
 		"talents": [
+			"metal",
 			"slow",
 			"immune-weaken",
 			"resist-freeze",
@@ -430,6 +432,7 @@
 			"barrier-breaker"
 		],
 		"talents": [
+			"alien",
 			"barrier-breaker",
 			"immune-warp",
 			"weaken",
@@ -1132,6 +1135,7 @@
 			"immune-knockback"
 		],
 		"talents": [
+			"metal",
 			"freeze",
 			"zombie-killer",
 			"immune-slow",
@@ -3133,6 +3137,7 @@
 			"wave"
 		],
 		"talents": [
+			"metal",
 			"slow",
 			"immune-waves",
 			"resist-surge",
@@ -3227,6 +3232,16 @@
 			"single"
 		],
 		"talents": [
+			"red",
+			"floating",
+			"dark",
+			"metal",
+			"angel",
+			"alien",
+			"zombie",
+			"relic",
+			"aku",
+			"traitless",
 			"weaken",
 			"freeze",
 			"slow",
@@ -3245,6 +3260,16 @@
 			"area"
 		],
 		"talents": [
+			"red",
+			"floating",
+			"dark",
+			"metal",
+			"angel",
+			"alien",
+			"zombie",
+			"relic",
+			"aku",
+			"traitless",
 			"dodge",
 			"mini-surge",
 			"attack-up"
@@ -3923,6 +3948,7 @@
 			"immune-freeze"
 		],
 		"talents": [
+			"zombie",
 			"resist-toxic",
 			"soulstrike",
 			"dodge",
@@ -6984,6 +7010,7 @@
 			"barrier-breaker"
 		],
 		"talents": [
+			"alien",
 			"knockback",
 			"immune-warp",
 			"resist-curse",
@@ -8023,6 +8050,7 @@
 			"immune-curse"
 		],
 		"talents": [
+			"relic",
 			"strong",
 			"survive",
 			"immune-toxic",
@@ -9876,6 +9904,7 @@
 			"immune-toxic"
 		],
 		"talents": [
+			"relic",
 			"immune-curse",
 			"slow",
 			"weaken",
