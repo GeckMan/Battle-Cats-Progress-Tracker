@@ -90,8 +90,6 @@ Make sure you know you want Akira's Ultra Talents before investing, as it's an i
 {{Upgrade Cost|UR}}
 
 ==Stats==
-<tabber>
-Mobile Version=
 {{Cat Stats 1.2
 |Normal Name = Akira
 |Normal Base HP = 3000
@@ -169,87 +167,6 @@ Mobile Version=
 |val-True-Attack Animation = 108f <sup>3.6s</sup><br>(44f <sup>1.47s</sup> backswing)
 |val-True-Recharge Time = 146.67 ~ 137.87 seconds
 }}
-|-|
-Nintendo Switch Version=
-{{Cat Stats 1.2
-|Normal Name = Akira
-|Normal Base HP = 3000
-|Normal Base AP = 1500
-|Normal Range = 430
-|Normal Foreswing = 108
-|Normal Attack Cooldown = 49
-|Normal Attack Length = 152
-|Normal Speed = 13
-|Normal KB = 3
-|Normal Cost = 3240
-|Normal Recharge = 4400
-|Normal Attack Type = Area
-|Normal Targets = Alien
-|Normal Abilities = {{AbilityIcon|Freeze}} 50% chance to [[Freeze|freeze]] target traits for 120f <sub>4 seconds</sub><br>
-{{AbilityIcon|Immune to Weaken}} [[Immune to Weaken]]
-|Evolved Name = Shadow Akira
-|Evolved Base HP = 3000
-|Evolved Base AP = 1500
-|Evolved Range = 430
-|Evolved Foreswing = 108
-|Evolved Attack Cooldown = 49
-|Evolved Attack Length = 156
-|Evolved Speed = 13
-|Evolved KB = 3
-|Evolved Cost = 3240
-|Evolved Recharge = 4400
-|Evolved Attack Type = Area
-|Evolved Targets = -
-|Evolved Abilities = {{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 50% at 50% health<br>
-{{AbilityIcon|Immune to Weaken}} [[Immune to Weaken|Immune to Weaken]]
-|True Name = Inferno Akira
-|True Base HP = 3000
-|True Base AP = 1500
-|True Range = 430
-|True Foreswing = 108
-|True Attack Cooldown = 49
-|True Attack Length = 152
-|True Speed = 13
-|True KB = 3
-|True Cost = 3240
-|True Recharge = 4400
-|True Attack Type = Area
-|True Targets = Alien
-|True Abilities = {{AbilityIcon|Strong Against}} [[Strong Against|Strong]] against target traits (Deals 1.5x damage, only takes 1/2 damage)<br>
-{{AbilityIcon|Immune to Waves|Immune to Weaken}} [[Immune to Waves]] and [[Immune to Weaken|Weaken]]
-|Lv.MAX = Lv.60+70
-|Scaling = 20x6,10x2,5x12
-|Orb = true
-|validation = on
-|val-Normal-Health = 3,000 HP
-|val-Normal-Attack Power = 1,500 damage<br>(286.62 DPS)
-|val-Normal-Attack Range = 430
-|val-Normal-Attack Frequency = 157f <sub>5.23 seconds</sub>
-|val-Normal-Movement Speed = 13
-|val-Normal-Knockback = 3 times
-|val-Normal-Attack Animation = 108f <sup>3.6s</sup><br>(44f <sup>1.47s</sup> backswing)
-|val-Normal-Recharge Time = 146.67 ~ 137.87 seconds
-|val-Normal-MaxHP = 51,000 HP
-|val-Normal-MaxAttack = 25,500 damage<br>(4,872.61 DPS)
-|val-Evolved-Health = 51,000 HP
-|val-Evolved-Attack Power = 25,500 damage<br>(4,872.61 DPS)
-|val-Evolved-Attack Range = 430
-|val-Evolved-Attack Frequency = 157f <sub>5.23 seconds</sub>
-|val-Evolved-Movement Speed = 13
-|val-Evolved-Knockback = 3 times
-|val-Evolved-Attack Animation = 108f <sup>3.6s</sup><br>(48f <sup>1.6s</sup> backswing)
-|val-Evolved-Recharge Time = 146.67 ~ 137.87 seconds
-|val-True-Health = 51,000 HP
-|val-True-Attack Power = 25,500 damage<br>(4,872.61 DPS)
-|val-True-Attack Range = 430
-|val-True-Attack Frequency = 157f <sub>5.23 seconds</sub>
-|val-True-Movement Speed = 13
-|val-True-Knockback = 3 times
-|val-True-Attack Animation = 108f <sup>3.6s</sup><br>(44f <sup>1.47s</sup> backswing)
-|val-True-Recharge Time = 146.67 ~ 137.87 seconds
-}}
-</tabber>
-
 
 ==Catfruit Evolution==
 {{Catfruit Evolution
@@ -272,7 +189,7 @@ Nintendo Switch Version=
 }}
 
 ==Talents==
-*'''[[Freeze|Freeze]]''': Adds a 40% chance to freeze for 39f <sup>1.3s</sup>, improves by 9f <sup>0.3s</sup> per level up to 120f <sup>4s</sup> (Total Cost: 235 NP)
+*'''[[Freeze]]''': Adds a 40% chance to freeze for 39f <sup>1.3s</sup>, improves by 9f <sup>0.3s</sup> per level up to 120f <sup>4s</sup> (Total Cost: 235 NP)
 *'''[[Strengthen|Attack Up]]''': Adds 23% attack power at 33% health, increases by 3% per level up to 50% (Total Cost: 235 NP)
 *'''[[Survive|Survives]]''': Adds a 28% chance to survive a lethal strike, improves by 8% per level up to 100% (Total Cost: 235 NP)
 *'''[[Special Abilities#Stat Enhancements|HP Buff]]''': Upgrades health by 2% per level up to 20% (Total Cost: 175 NP)
@@ -288,8 +205,9 @@ Nintendo Switch Version=
 
 ==Trivia==
 *Prior to [[Version 4.7 Update|Version 4.7]], Akira was a part of two other [[Cat Combo]]s: [[Just Us League (Removed Combo)|Just Us League]] and [[Revengers (Removed Combo)|Revengers]].
-*Akira gained [[Immune to Weaken]] in [[Version 5.3 Update|Version 5.3]].
-*Prior to [[Version 9.7 Update|Version 9.7]], Shadow Akira was not Immune to Waves.
+*Akira and Shadow Akira gained [[Immune to Weaken]] in [[Version 5.3 Update|Version 5.3]].
+*Prior to [[Version 9.7 Update|Version 9.7]], Shadow Akira was not [[Immune to Waves]].
+**In [[The Battle Cats Unite!]], Shadow Akira still lacks Immune to Waves.
 *He was one of the first units to receive Ultra Talents, alongside [[Megidora (Uber Rare Cat)|God-Emperor Megidora]] and [[Kuu (Uber Rare Cat)|Divine Kuu γ]].
 *This unit might be inspired by X and Zero from the ''[[wikipedia:Mega Man|Rockman/Megaman]]'' franchise. The arm cannon is their common trait and his Evolved Form's and True Form's hair is quite similar to Zero's.
 *This unit's name may be a reference to the popular Japanese sci-fi franchise ''[[wikipedia:Akira (franchise)|Akira]]''.

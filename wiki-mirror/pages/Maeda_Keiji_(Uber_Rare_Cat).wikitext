@@ -103,8 +103,6 @@ Resistant VS. Dark/Floating Orbs for tanking purposes, Berserker Orb for general
 {{Upgrade Cost|UR}}
 
 ==Stats==
-<tabber>
-Mobile Version=
 {{Cat Stats 1.2
 |Normal Name = Maeda Keiji
 |Normal Base HP = 1500
@@ -184,87 +182,6 @@ Mobile Version=
 |val-True-Attack Animation = 11f <sup>0.37s</sup><br>(50f <sup>1.67s</sup> backswing)
 |val-True-Recharge Time = 76.67 ~ 67.87 seconds
 }}
-|-|
-Nintendo Switch Version=
-{{Cat Stats 1.2
-|Normal Name = Maeda Keiji
-|Normal Base HP = 1500
-|Normal Base AP = 650
-|Normal Range = 250
-|Normal Foreswing = 11
-|Normal Attack Cooldown = 179
-|Normal Attack Length = 61
-|Normal Speed = 8
-|Normal KB = 2
-|Normal Cost = 2390
-|Normal Recharge = 2300
-|Normal Attack Type = Area
-|Normal Targets = Dark
-|Normal Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
-{{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 100% at 30% health
-|Evolved Name = Wargod Keiji
-|Evolved Base HP = 3800
-|Evolved Base AP = 1300
-|Evolved Range = 250
-|Evolved Foreswing = 11
-|Evolved Attack Cooldown = 179
-|Evolved Attack Length = 61
-|Evolved Speed = 8
-|Evolved KB = 2
-|Evolved Cost = 2390
-|Evolved Recharge = 2300
-|Evolved Attack Type = Area
-|Evolved Targets = Dark
-|Evolved Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
-{{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 100% at 30% health<br>
-|True Name = Immortal Keiji
-|True Base HP = 5800
-|True Base AP = 1300
-|True Range = 320
-|True Foreswing = 11
-|True Attack Cooldown = 99
-|True Attack Length = 61
-|True Speed = 8
-|True KB = 2
-|True Cost = 2390
-|True Recharge = 2300
-|True Attack Type = Area
-|True Targets = Dark
-|True Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
-{{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 100% at 50% health<br>
-{{AbilityIcon|Immune to Waves}} [[Immune to Waves]]
-|Lv.MAX = Lv.60+70
-|Scaling = 20x6,10x2,5x12
-|Orb = true
-|validation = on
-|val-Normal-Health = 1,500 HP
-|val-Normal-Attack Power = 650 damage<br>(102.63 DPS)
-|val-Normal-Attack Range = 250
-|val-Normal-Attack Frequency = 190f <sub>6.33 seconds</sub>
-|val-Normal-Movement Speed = 8
-|val-Normal-Knockback = 2 times
-|val-Normal-Attack Animation = 11f <sup>0.37s</sup><br>(50f <sup>1.67s</sup> backswing)
-|val-Normal-Recharge Time = 76.67 ~ 67.87 seconds
-|val-Normal-MaxHP = 25,500 HP
-|val-Normal-MaxAttack = 11,050 damage<br>(1,744.74 DPS)
-|val-Evolved-Health = 64,600 HP
-|val-Evolved-Attack Power = 22,100 damage<br>(3,489.47 DPS)
-|val-Evolved-Attack Range = 250
-|val-Evolved-Attack Frequency = 190f <sub>6.33 seconds</sub>
-|val-Evolved-Movement Speed = 8
-|val-Evolved-Knockback = 2 times
-|val-Evolved-Attack Animation = 11f <sup>0.37s</sup><br>(50f <sup>1.67s</sup> backswing)
-|val-Evolved-Recharge Time = 76.67 ~ 67.87 seconds
-|val-True-Health = 98,600 HP
-|val-True-Attack Power = 22,100 damage<br>(6,027.27 DPS)
-|val-True-Attack Range = 320
-|val-True-Attack Frequency = 110f <sub>3.67 seconds</sub>
-|val-True-Movement Speed = 8
-|val-True-Knockback = 2 times
-|val-True-Attack Animation = 11f <sup>0.37s</sup><br>(50f <sup>1.67s</sup> backswing)
-|val-True-Recharge Time = 76.67 ~ 67.87 seconds
-}}
-</tabber>
 
 ==Catfruit Evolution==
 {{Catfruit Evolution
@@ -354,8 +271,10 @@ Maeda Keiji and its evolution appear in Shoumetsu Toshi as a wood type unit intr
 
 ==Trivia==
 *Wargod Keiji received a health boost in [[Version 2.2 Update#Update 2.2.9|Version 2.2.9]]. Prior to this update, his base health was 3,000 instead of 3,800.
-*Prior to [[Version 4.0 Update|Version 4.0]], Keiji lacked the [[Strengthen]] ability and prior to [[Version 9.7 Update|Version 9.7]], it lacked [[Immune to Waves|Wave Immunity]].
+*Prior to [[Version 4.0 Update|Version 4.0]], he lacked the [[Strengthen]] ability.
 *Prior to [[Version 4.7 Update|Version 4.7]], Maeda Keiji was a part of another [[Cat Combo]] called [[The First Vajiras (Removed Combo)|The First Vajiras]].
+*Prior to [[Version 9.7 Update|Version 9.7]], Wargod Keiji lacked [[Immune to Waves]].
+**In [[The Battle Cats Unite!]], Wargod Keiji still lacks Immune to Waves.
 *[[wikipedia:Maeda Toshimasu|Maeda Keiji]] was the nephew of Maeda Toshiie. Both were historical figures of the Sengoku period of feudal Japan.
 *Immortal Keiji is one of the units to have his description rewritten in [[Version 14.5 Update|Version 14.5]], as "immune to Wave attacks" was changed to "Immune to Waves".
 

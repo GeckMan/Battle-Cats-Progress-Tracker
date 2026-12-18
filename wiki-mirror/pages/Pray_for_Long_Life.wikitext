@@ -1,50 +1,53 @@
-{{EnemiesAppearing|Fireworks Guys (High-Yield)|Fireworks Guys (Low-Yield)|Firecracker}}
-'''Pray for Long Life''' is the fifth stage in [[Festival Cats: Lunar New Year's]].
+{{LimitedContent}}
+{{EnemiesAppearing|Fireworks Guys (High-Yield)|Fireworks Guys (Low-Yield)|Pigge|Firecracker|St. Pigge the 2nd|One Horn|J.K. Bun Bun}}
+:''Not to be confused with [[Pray for Long Life (Old)]].''
+'''Pray for Long Life''' is the fourth stage in [[Lunar New Year#Festival Cats: Lunar New Year's|Festival Cats: Lunar New Year's]].
 
 {{Stage Info
-|stage name = [[File:rc005.png]]
-[[File:Mapsn041 04 a en.png]]
-|stage location = [[File:Mapname041 a en.png]]
-|energy = 90
-|enemy castle hp = 60,000 HP
+|stage name = [[File:rc013.png]]
+[[File:Mapsn443 03 s ja.png]]
+|stage location = [[File:Mapname443 s ja.png]]
+|energy = 125
+|enemy castle hp = 150,000 HP
 |enemies = {{Magnification|Fireworks Guys (High-Yield)|100%
 |Fireworks Guys (Low-Yield)|100%
-|Firecracker|400%}}
-|boss = {{Magnification|Firecracker|100%}}
+|Pigge|600%
+|Firecracker|800%
+|St. Pigge the 2nd|600%
+|One Horn|600%}}
+|boss = {{Magnification|J.K. Bun Bun|150%}}
 |treasure = One of the following (unlimited):<br>
-- [[Lunar New Year (Event Gacha)|Legendary Charm]] +1 (90%, unlimited)<br>
-- [[Lunar New Year (Event Gacha)|Legendary Charm]] +2 (10%, unlimited)
-|XP = 2,700 XP
-|width = 4,500
-|max enemies = 40
+- [[Lunar New Year (Event Gacha)|Legendary Charm]] +2 (70%)<br>
+- [[Lunar New Year (Event Gacha)|Legendary Charm]] +3 (30%)
+|XP = 3,750 XP
+|width = 6,000
+|max enemies = 30
 |jpname = Pray for Long Life
 |script = 挨拶回りは長寿祈願
 |romaji = Aisatsu Mawari wa Chōju Kigan
 |star = 1
-|event-chapter = [[Festival Cats: Lunar New Year's]]
+|event-chapter = [[Lunar New Year#Festival Cats: Lunar New Year's|Festival Cats: Lunar New Year's]]
 |max clears = 3
-|difficulty = ★3
 |prev stage = [[Begging for Gifts]]
-|next stage = [[Acrobatic Lion Dance]]
+|next stage = [[Long Road Home]]
 }}
 
 ==Battleground==
 *Infinite [[Fireworks Guys (High-Yield)]] spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
 *Infinite [[Fireworks Guys (Low-Yield)]] spawn after 5 seconds<sup>150f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
-*5 [[Firecracker]]s (400%) spawn after 13.33 seconds<sup>400f</sup>, delay 6.67~10 seconds<sup>200f~300f</sup>.
-*Infinite [[Firecracker]]s (400%) spawn after 26.67 seconds<sup>800f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
-*When the base reaches 99% HP:
-**1 [[Firecracker]] (100%) spawns as the boss.
-**Infinite [[Firecracker]]s (400%) spawn, delay 3.33~10 seconds<sup>100f~300f</sup>.
-**40 [[Firecracker]]s (400%) spawn, delay 0.67~3.33 seconds<sup>20f~100f</sup>.
-**20 [[Firecracker]]s (400%) spawn, delay 0.67~3.33 seconds<sup>20f~100f</sup>.
+*3 [[Pigge]]s spawn after 10 seconds<sup>300f</sup>, delay 3.33 seconds<sup>100f</sup>.
+*Infinite [[Firecracker]]s spawn after 6.67 seconds<sup>200f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*1 [[St. Pigge the 2nd]] spawns after 20 seconds<sup>600f</sup>.
+*3 [[One Horn]]s spawn after 40 seconds<sup>1,200f</sup>, delay 26.67 seconds<sup>800f</sup>.
+*Infinite [[Firecracker]]s spawn after 80 seconds<sup>2,400f</sup>, delay 3.33~10 seconds<sup>100f~300f</sup>.
+*10 [[Firecracker]]s spawn after 60 seconds<sup>1,800f</sup>, delay 1.67~3.33 seconds<sup>50f~100f</sup>.
+*1 [[J.K. Bun Bun]] spawns as the boss after 60 seconds<sup>1,800f</sup>.
 
 ==Strategy==
-A rather easy stage, just bring the [[:Category:Normal Cats|Normal Cats]] for an easy win.
+For an early-game to mid-game player, bring [[:Category:Anti-Red Cats|anti-Red]] and [[:Category:Anti-Floating Cats|anti-Floating]] Cats; anti-Reds are effective against all the enemies, and anti-Floating units are useful against [[J.K. Bun Bun|J.K. Bun Bun]]. A prime example is [[Bishop Cat (Rare Cat)|Sanzo Cat]], who can almost immobilize Bun Bun's advance with his slow, or [[Apple Cat (Super Rare Cat)|iCat]] who can perma-freeze him with two or more of them desynced.
 
 ==Reference==
-*https://battlecats-db.com/stage/s24041-05.html
+*https://battlecats-db.com/stage/s01443-04.html
 
 {{Seasonal}}
 [[Category:Event Stages]]
-[[Category:Gauntlets]]

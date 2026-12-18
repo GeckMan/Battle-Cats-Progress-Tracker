@@ -1,48 +1,51 @@
-{{EnemiesAppearing|Fireworks Guys (High-Yield)|Fireworks Guys (Low-Yield)|Firecracker|Pigge|St. Pigge the 2nd}}
-'''Begging for Gifts''' is the fourth stage in [[Festival Cats: Lunar New Year's]].
+{{LimitedContent}}
+{{EnemiesAppearing|Fireworks Guys (High-Yield)|Fireworks Guys (Low-Yield)|B.B.Bunny|Firecracker|One Horn|Evil Emperor Nyandam}}
+:''Not to be confused with [[Begging for Gifts (Old)]].''
+'''Begging for Gifts''' is the third stage in [[Lunar New Year#Festival Cats: Lunar New Year's|Festival Cats: Lunar New Year's]].
 
 {{Stage Info
-|stage name = [[File:rc004.png]]
-[[File:Mapsn041 03 a en.png]]
-|stage location = [[File:Mapname041 a en.png]]
-|energy = 70
-|enemy castle hp = 30,000 HP
+|stage name = [[File:rc006.png]]
+[[File:Mapsn443 02 s ja.png]]
+|stage location = [[File:Mapname443 s ja.png]]
+|energy = 100
+|enemy castle hp = 90,000 HP
 |enemies = {{Magnification|Fireworks Guys (High-Yield)|100%
 |Fireworks Guys (Low-Yield)|100%
-|Firecracker|100%
-|Pigge|100%}}
-|boss = {{Magnification|St. Pigge the 2nd|100%}}
-|treasure = - [[Lunar New Year (Event Gacha)|Legendary Charm]] +1 (100%, 1 time)<br>
-- [[Lunar New Year (Event Gacha)|Legendary Charm]] +1 (85%, unlimited)
-|XP = 2,100 XP
-|width = 4,200
+|B.B.Bunny|400%
+|Firecracker|400%
+|One Horn|400%}}
+|boss = {{Magnification|Evil Emperor Nyandam|200%}}
+|treasure = One of the following (unlimited):<br>
+- [[Lunar New Year (Event Gacha)|Legendary Charm]] +1 (20%)<br>
+- [[Lunar New Year (Event Gacha)|Legendary Charm]] +2 (80%)
+|XP = 3,000 XP
+|width = 4,500
 |max enemies = 30
 |jpname = Begging for Gifts
 |script = 赤い袋でお年玉ねだり
 |romaji = Akai Fukuro de Otoshidama Nedari
 |star = 1
-|event-chapter = [[Festival Cats: Lunar New Year's]]
+|event-chapter = [[Lunar New Year#Festival Cats: Lunar New Year's|Festival Cats: Lunar New Year's]]
 |max clears = 3
-|difficulty = ★3
-|prev stage = [[Cast Out Evil with a Bang]]
+|prev stage = [[Flashy Fireworks Display]]
 |next stage = [[Pray for Long Life]]
 }}
 
 ==Battleground==
 *Infinite [[Fireworks Guys (High-Yield)]] spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
 *Infinite [[Fireworks Guys (Low-Yield)]] spawn after 5 seconds<sup>150f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
-*Infinite [[Firecracker]]s spawn after 10 seconds<sup>300f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
-*3 [[Pigge]]s spawn after 13.33 seconds<sup>400f</sup>, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
-*When the base reaches 99% HP:
-**1 [[St. Pigge the 2nd]] spawns as the boss.
-**15 [[Firecracker]]s spawn, delay 1.67~3.33 seconds<sup>50f~100f</sup>.
+*Infinite [[B.B.Bunny|B.B.Bunnies]] spawn after 13.33 seconds<sup>400f</sup>, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+*Infinite [[Firecracker]]s spawn after 6.67 seconds<sup>200f</sup>, delay 3.33~10 seconds<sup>100f~300f</sup>.
+*10 [[Firecracker]]s spawn after 33.33 seconds<sup>1,000f</sup>, delay 3.33~10 seconds<sup>100f~300f</sup>.
+*10 [[Firecracker]]s spawn after 66.67 seconds<sup>2,000f</sup>, delay 3.33~10 seconds<sup>100f~300f</sup>.
+*5 [[One Horn]]s spawn after 3.33 seconds<sup>100f</sup>, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
+*1 [[Evil Emperor Nyandam]] spawns as the boss.
 
 ==Strategy==
-A super easy stage, just bring the [[:Category:Normal Cats|Normal Cats]] for an easy win.
+A rather easy stage, just bring any [[:Category:Anti-Red Cats|Anti-Red Cats]].  [[Sushi Cat (Super Rare Cat)|Sushi Cat]] is very useful for tanking in this stage while your attackers are able to deal tons of damage to the enemies.
 
 ==Reference==
-*https://battlecats-db.com/stage/s24041-04.html
+*https://battlecats-db.com/stage/s01443-03.html
 
 {{Seasonal}}
 [[Category:Event Stages]]
-[[Category:Gauntlets]]

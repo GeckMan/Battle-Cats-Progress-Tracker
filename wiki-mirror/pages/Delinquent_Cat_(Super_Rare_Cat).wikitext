@@ -82,8 +82,6 @@ Attack Up vs Floating or Attack Up vs Relics are the only viable orbs.
 {{Upgrade Cost|SR}}
 
 ==Stats==
-<tabber>
-Mobile Version=
 {{Cat Stats 1.2
 |Normal Name = Delinquent Cat
 |Normal Base HP = 1000
@@ -163,45 +161,6 @@ Mobile Version=
 |val-True-Attack Animation = 18f <sup>0.6s</sup><br>(20f <sup>0.67s</sup> backswing)
 |val-True-Recharge Time = 43 ~ 34.2 seconds
 }}
-|-|
-Nintendo Switch Version=
-{{Cat Stats 1.2
-|Normal Name = Delinquent Cat
-|Normal Base HP = 1000
-|Normal Base AP = 145,145,145
-|Normal Range = 250
-|Normal Foreswing = 18,30,46
-|Normal Attack Cooldown = 51
-|Normal Attack Length = 73
-|Normal Speed = 8
-|Normal KB = 3
-|Normal Cost = 1000
-|Normal Recharge = 1720
-|Normal Attack Type = Area
-|Normal Targets = Floating
-|Normal Abilities = {{AbilityIcon|Multi-Hit}} [[Multi-Hit]] (2,465 at 18f <sup>0.6s</sup>, 2,465 at 30f <sup>1s</sup>, 2,465 at 46f <sup>1.53s</sup>)<br>
-{{AbilityIcon|Freeze}} 40% chance to [[Freeze|freeze]] target traits for 60f <sub>2 seconds</sub>
-|Evolved Name = Angry Delinquent Cat
-|Evolved Base HP = 1200
-|Evolved Base AP = 255,255,255
-|Evolved Range = 250
-|Evolved Foreswing = 18,30,46
-|Evolved Attack Cooldown = 51
-|Evolved Attack Length = 66
-|Evolved Speed = 8
-|Evolved KB = 3
-|Evolved Cost = 1000
-|Evolved Recharge = 1720
-|Evolved Attack Type = Area
-|Evolved Targets = Floating
-|Evolved Abilities = {{AbilityIcon|Multi-Hit}} [[Multi-Hit]] (4,335 at 18f <sup>0.6s</sup>, 4,335 at 30f <sup>1s</sup>, 4,335 at 46f <sup>1.53s</sup>)<br>
-{{AbilityIcon|Freeze}} 40% chance to [[Freeze|freeze]] target traits for 60f <sub>2 seconds</sub><br>
-{{AbilityIcon|Immune to Freeze}} [[Immune to Freeze]]
-|Lv.MAX = Lv.40+20
-|Scaling = 20x6,10x2,5x12
-|Orb = true
-}}
-</tabber>
 
 ==Catfruit Evolution==
 {{Catfruit Evolution
@@ -279,6 +238,7 @@ Delinquent Cat and its evolution appear in Shoumetsu Toshi as a fire type unit i
 *Prior to [[Version 4.7 Update|Version 4.7]], Angry Delinquent Cat was a part of another [[Cat Combo]] called [[Shonen Manga (Removed Combo)|Shonen Manga]].
 *He is one of the many Cats who were given [[Multi-Hit]] in [[Version 6.0 Update|Version 6.0]].
 **The addition of Multi-Hit caused his Freeze chance to be reduced from 40% to 16%.
+***In [[The Battle Cats Unite!]], he has both a 40% Freeze chance and Multi-Hit.
 *Prior to [[Version 15.7 Update|Version 15.7]], Delinquent Cat's descriptions read as follows:
 <pre>Delinquent Cat
 Known as the Bancho of Cat School.

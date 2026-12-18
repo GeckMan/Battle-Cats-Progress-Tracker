@@ -8,7 +8,7 @@ Added 8 new units, CRO ranges from 273 and 304~310:
 |Cheerleader Cat
 |[[File:Mapname122 s en.png|200px|link=Unholy Tempest (Insane)]]
 |Mighty Kat-A-Pult
-|[[File:Gatya bnr163.png|400px|link=Frontline Assault IRON LEGION (Gacha Event)]]<br>[[File:Gatya bnr164.png|400px|link=Frontline Assault IRON LEGION (Gacha Event)]]<br>[[File:Gatya bnr165.png|400px|link=Frontline Assault IRON LEGION (Gacha Event)]]
+|[[File:Gatya bnr163.png|400px|link=Frontline Assault IRON LEGION (Gacha Event)]]
 |Mighty Drednot
 |-
 |Mighty Bomburr
@@ -26,24 +26,28 @@ Added 8 new units, CRO ranges from 273 and 304~310:
 *Added 5 new [[True Form]]s:
 {{Update|mode=trueforms
 |Cat Machine
-|'''HP:''' 102,000 → 153,000<br>
-'''DPS:''' 7,719.48 → 10,610.67<br>
+|'''HP:''' 102,000 → 153,000 (+50%)<br>
+'''DPS:''' 7,719.48 → 10,610.67 (+37.45%)<br>
 '''Range:''' 140 → 190<br>
-'''TBA:''' 12.23s → 8.9s<br>
+'''Atk Freq:''' 12.23s → 8.9s<br>
+'''Atk Cooldown:''' 6.63s → 3.3s<br>
 '''Speed:''' 9 → 15<br>
-[[File:Wave Shield.png]]
+{{AbilityIcon|Wave Shield|size=40|nolink=on}}<br>
+{{AbilityIcon|Immune to Waves|size=40|nolink=on}} Removed
 |Reindeer Fish Cat
-|'''HP:''' 17,850 → 25,500<br>
-'''DPS:''' 3,271 → 4,068<br>
-'''TBA:''' 1.7s → 1.36s
+|'''HP:''' 17,850 → 25,500 (+42.86%)<br>
+'''DPS:''' 3,270.59 → 4,068.29 (+24.39%)<br>
+'''Atk Freq:''' 1.7s → 1.37s<br>
+'''Atk Cooldown:''' 1.43s → 1.1s
 |Cabaret Cat
-|'''ATT:''' 3,060 → 6,120<br>
-'''DPS:''' 104.44 → 241.9<br>
-'''TBA:''' 29.3s → 25.3s
+|'''ATT:''' 3,060 → 6,120 (+100%)<br>
+'''DPS:''' 104.44 → 241.9 (+131.62%)<br>
+'''Atk Freq:''' 29.3s → 25.3s<br>
+'''Atk Cooldown:''' 23.97s → 19.97s
 |Tin Cat
-|'''HP:''' 12,750 → 15,215<br>
-'''ATT:''' 1,819 → 2,329<br>
-'''DPS:''' 718.03 → 919.34<br>
+|'''HP:''' 12,750 → 15,215 (+19.33%)<br>
+'''ATT:''' 1,820 → 2,330 (+28.02%)<br>
+'''DPS:''' 718.42 → 919.74 (+28.02%)<br>
 '''Range:''' 295 → 345<br>
 '''Speed:''' 15 → 10
 |Asiluga
@@ -117,9 +121,9 @@ Added 8 new units, CRO ranges from 273 and 304~310:
 
 ==Cat Combos==
 {{Combos|basic=1
-|{{CatCombo|Hot, Fresh 'n' Fast|Bounty Up (M)|Food Stall Cat|Pai-Pai|jpname=}}
-|{{CatCombo|Commuter Life|Worker Max Up (Sm)|Salaryman Cat|Express Cat|jpname=}}
-|{{CatCombo|Take Me Out|Unit Defense Up (Sm)|Banner Cat|Little Leaguer Cat|Solar Cat|jpname=}}
+|{{CatCombo|Hot, Fresh 'n' Fast|Bounty Up (M)|Food Stall Cat|Pai-Pai|jpname=飲食業}}
+|{{CatCombo|Commuter Life|Worker Max Up (Sm)|Salaryman Cat|Express Cat|jpname=出張辞令}}
+|{{CatCombo|Take Me Out|Unit Defense Up (Sm)|Banner Cat|Little Leaguer Cat|Solar Cat|jpname=真夏の甲子園}}
 }}
 
 ==Gacha Events==
@@ -130,7 +134,7 @@ Added 8 new units, CRO ranges from 273 and 304~310:
 ! scope="col" |Banner
 |-
 |[[File:Gatya btn24.png|link=]]
-|[[File:Gatya bnr163.png|400px|link=Frontline Assault IRON LEGION (Gacha Event)]]<br>[[File:Gatya bnr164.png|400px|link=Frontline Assault IRON LEGION (Gacha Event)]]<br>[[File:Gatya bnr165.png|400px|link=Frontline Assault IRON LEGION (Gacha Event)]]
+|[[File:Gatya bnr163.png|400px|link=Frontline Assault IRON LEGION (Gacha Event)]]
 |}
 
 ===Banner Changes===
@@ -141,23 +145,30 @@ Added 8 new units, CRO ranges from 273 and 304~310:
 ! scope="col" |Removed Units
 |-
 |<center>[[File:Rarecapsule.png|150px|link=Cat Capsule#Rare Cat Capsule|Rare Cat Capsule]]</center>
-|<center>[[File:Uni307 f00.png|link=Vaulter Cat (Super Rare Cat)]] [[File:Uni308 f00.png|link=Gardener Cat (Rare Cat)]]</center>
+|<center>{{CatIcon|Vaulter Cat|Gardener Cat|size=80px}}</center>
 |<center>N/A</center>
 |-
 |[[File:Gatya bnr127.png|400px|link=Xmas Gals (Gacha Event)]]
-|<center>[[File:Uni310 f00.png|link=Yuletide Nurse (Uber Rare Cat)]]</center>
+|<center>{{CatIcon|Yuletide Nurse|size=80px}}</center>
 |<center>N/A</center>
 |}
 
 ==Miscellaneous==
-*New [[User Rank]] Rewards:
+*Added 4 new [[User Rank]] rewards:
 **1,050 grants 3 Rich Cats.
 **1,150 grants 2 Sniper the Cats.
 **1,250 grants 2 Normal Tickets.
 **1,350 grants 1 Rare Ticket.
-*Increased [[Santa Kuu (Uber Rare Cat)|Santa Kuu]]'s health, attack and range, and decreased her time between attacks.
-*Increased [[Holy Coppermine (Uber Rare Cat)|Holy Coppermine]]'s health, attack and range.
-*Certain Cat Units now have [[Zombie Killer]].
+*Added 1 new Trait: '''[[:Category:Zombie Enemies|Zombie]]''' (ゾンビ)
+*Added 4 new Abilities:
+**'''[[Revive]]''': Enemies with this ability will revive a certain amount of time after being defeated by a Cat.
+**'''[[Burrow]]''': When an enemy with this ability detects a Cat, they will burrow underground until they reach a set distance. While burrowing, an enemy will not be targetted or damaged by Cats.
+**'''[[Zombie Killer]]''' (ゾンビキラー): Cats with this ability will prevent enemies with the Revive ability from reviving.
+**'''[[Wave Shield]]''' (波動ストッパー): Cats with this ability will destroy any enemy [[Wave Attack]]s that touch them, preventing themself and other Cats from taking damage in the process.
+*Increased [[Space Cat (Rare Cat)|Space Cat]]'s [[Critical Hit]] chance from 3% to 4%, but reduced the Evolved Form's health and attack to match the Normal Form's.
+*Increased [[Rope Jump Cat (Rare Cat)|Rope Jump Cat]]'s Critical Hit chance from 2% to 3%.
+*Increased [[Santa Kuu (Uber Rare Cat)|Santa Kuu]]'s base health from 1,400 to 1,800 and base attack from 2,340 to 3,000 and Santa Kuu, type γ's base health from 2,300 to 3,300 and base attack from 3,700 to 4,200. Both forms received a range buff from 380 to 400 and an attack frequency buff from 17.97s to 16.63s.
+*Increased [[Holy Coppermine (Uber Rare Cat)|Holy Coppermine]]'s base health from 1,070 to 1,620 and base attack from 1,060 to 1,290 and Holy Coppermine, type κ's base health from 1,660 to 2,300 and base attack from 1,520 to 1,750. Both forms received a range buff from 355 to 375.
 
 ==Gallery==
 <gallery position="center" hideaddbutton="true" bordercolor="transparent">

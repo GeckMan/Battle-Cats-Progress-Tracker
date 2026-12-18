@@ -1,4 +1,4 @@
-'''Togeluga''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that was added in [[Version 4.4 Update|Version 4.4]] and can be unlocked by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Tales of the Nekoluga (Gacha Event)|Tales of the Nekoluga]] and [[WAVE BUSTERS (Gacha Event)|WAVE BUSTERS]] gacha events. [[True Form]] added in [[Version 5.8 Update|Version 5.8]] grants much higher health, faster attack rate, many more knockbacks and strengthens at 99% HP instead of 1%. [[Talents]] were added in [[Version 13.4 Update|Version 13.4]].
+'''Togeluga''' is an [[:Category:Uber Rare Cats|Uber Rare Cat]] that can be unlocked by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]] during the [[Tales of the Nekoluga (Gacha Event)|Tales of the Nekoluga]] and [[WAVE BUSTERS (Gacha Event)|WAVE BUSTERS]] gacha events. It was added in [[Version 4.4 Update|Version 4.4]]. [[True Form]] added in [[Version 5.8 Update|Version 5.8]] grants much higher health, faster attack rate, many more knockbacks and strengthens at 99% HP instead of 1%. [[Talents]] were added in [[Version 13.4 Update|Version 13.4]].
 
 {{Cat Info
 |ID = 240
@@ -87,8 +87,6 @@ Finally, as a stat-based unit, Shishilan gets both Attack and HP talents, making
 {{Upgrade Cost|UR}}
 
 ==Stats==
-<tabber>
-Mobile Version=
 {{Cat Stats 1.2
 |Normal Name = Togeluga
 |Normal Base HP = 500
@@ -167,59 +165,6 @@ Mobile Version=
 |val-True-Attack Animation = 105f <sup>3.5s</sup><br>(86f <sup>2.87s</sup> backswing)
 |val-True-Recharge Time = 166.67 ~ 157.87 seconds
 }}
-|-|
-Nintendo Switch Version=
-{{Cat Stats 1.2
-|Normal Name = Togeluga
-|Normal Base HP = 500
-|Normal Base AP = 150
-|Normal Range = 140
-|Normal Foreswing = 13
-|Normal Attack Cooldown = 69
-|Normal Attack Length = 25
-|Normal Speed = 4
-|Normal KB = 5
-|Normal Cost = 3000
-|Normal Recharge = 1000
-|Normal Attack Type = Single
-|Normal Targets = -
-|Normal Abilities = -
-|Evolved Name = Togelan Pasalan
-|Evolved Base HP = 50
-|Evolved Base AP = 3000
-|Evolved Range = 445
-|Evolved Foreswing = 105
-|Evolved Attack Cooldown = 495
-|Evolved Attack Length = 191
-|Evolved Speed = 4
-|Evolved KB = 1
-|Evolved Cost = 3000
-|Evolved Recharge = 5000
-|Evolved Attack Type = Area
-|Evolved Targets = -
-|Evolved Abilities = {{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 200% at 1% health<br>
-{{AbilityIcon|Survive}} 100% chance to [[Survive|survive]] a lethal strike
-|True Name = Shishilan Pasalan
-|True Base HP = 3000
-|True Base AP = 3000
-|True Range = 445
-|True Foreswing = 105
-|True Attack Cooldown = 405
-|True Attack Length = 191
-|True Speed = 4
-|True KB = 100
-|True Cost = 3000
-|True Recharge = 5000
-|True Attack Type = Area
-|True Targets = -
-|True Abilities = {{AbilityIcon|Strengthen}} [[Strengthen|Strengthens]] by 200% at 99% health<br>
-{{AbilityIcon|Survive}} 100% chance to [[Survive|survive]] a lethal strike<br>
-{{AbilityIcon|Immune to Waves}} [[Immune to Waves]]
-|Lv.MAX = Lv.60+70
-|Scaling = 20x6,10x2,5x12
-|Orb = true
-}}
-</tabber>
 
 ==Catfruit Evolution==
 {{Catfruit Evolution
@@ -287,12 +232,13 @@ Togeluga and its evolutions appear in Nyanko Defence Force as a Uber Super Rare 
 {{Gallery|Uni240 f00}}
 
 ==Trivia==
+*Prior to [[Version 9.7 Update|Version 9.7]], Togelan Pasalan was not Immune to Waves.
+**Togelan Pasalan is also not Immune to Waves in [[The Battle Cats Unite!]].
 *"Toge" in Japanese can mean splinter or spine, which explains the many protruding spikes on Togeluga's body.
 *This is one of the only cats that has more health in its Normal Form than in its Evolved Form.
 **Their Evolved Form has the lowest health among all non-collab [[:Category:Uber Rare Cats|Uber Rares]].
 **Their True Form is tied with [[Legeluga (Legend Rare Cat)|Legelan Pasalan]] as the highest health among all Lugas.
 *Togelan Pasalan's and Shishilan Pasalan's descriptions say "he"; however, in the gacha event's former description, it referred to them as "she".
-*Prior to [[Version 9.7 Update|Version 9.7]], Togelan Pasalan was not immune to waves.
 *Shishilan Pasalan is a reference to the [[wikia:ghibli:Forest Spirit|Night Walker]] from the movie ''[[wikipedia:Princess Mononoke|Princess Mononoke]],'' also known as a ''Shishigami'', explaining the first part of Shishilan's name. In addition to looking similar, both are described as gods of life and death.
 
 ==Reference==

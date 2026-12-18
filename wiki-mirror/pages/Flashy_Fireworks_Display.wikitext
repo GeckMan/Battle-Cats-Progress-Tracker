@@ -1,48 +1,49 @@
-{{EnemiesAppearing|Fireworks Guys (High-Yield)|Fireworks Guys (Low-Yield)|Pigge|Firecracker|Sir Seal}}
-'''Flashy Fireworks Display''' is the second stage in [[Festival Cats: Lunar New Year's]].
+{{LimitedContent}}
+{{EnemiesAppearing|Fireworks Guys (High-Yield)|Fireworks Guys (Low-Yield)|Firecracker|Pigge|St. Pigge the 2nd}}
+:''Not to be confused with [[Flashy Fireworks Display (Old)]].''
+'''Flashy Fireworks Display''' is the second stage in [[Lunar New Year#Festival Cats: Lunar New Year's|Festival Cats: Lunar New Year's]].
 
 {{Stage Info
-|stage name = [[File:rc001.png]]
-[[File:Mapsn041 01 a en.png]]
-|stage location = [[File:Mapname041 a en.png]]
-|energy = 55
-|enemy castle hp = 4,500 HP
+|stage name = [[File:rc004.png]]
+[[File:Mapsn443 01 s ja.png]]
+|stage location = [[File:Mapname443 s ja.png]]
+|energy = 80
+|enemy castle hp = 30,000 HP
 |enemies = {{Magnification|Fireworks Guys (High-Yield)|100%
 |Fireworks Guys (Low-Yield)|100%
-|Pigge|100%
-|Firecracker|60%}}
-|boss = {{Magnification|Sir Seal|100%}}
-|treasure = - [[Lunar New Year (Event Gacha)|Legendary Charm]] +1 (100%, 1 time)<br>
-- [[Lunar New Year (Event Gacha)|Legendary Charm]] +1 (65%, unlimited)
-|XP = 1,650 XP
-|width = 4,400
+|Firecracker|100%
+|Pigge|100%}}
+|boss = {{Magnification|St. Pigge the 2nd|100%}}
+|treasure = One of the following (unlimited):<br>
+- [[Lunar New Year (Event Gacha)|Legendary Charm]] +1 (60%)<br>
+- [[Lunar New Year (Event Gacha)|Legendary Charm]] +2 (40%)
+|XP = 2,400 XP
+|width = 4,200
 |max enemies = 30
 |jpname = Flashy Fireworks Display
 |script = 大玉花火でド派手にお祝い
 |romaji = Ōtama Hanabi de Do Hade ni Oiwai
 |star = 1
-|event-chapter = [[Festival Cats: Lunar New Year's]]
+|event-chapter = [[Lunar New Year#Festival Cats: Lunar New Year's|Festival Cats: Lunar New Year's]]
 |max clears = 3
-|difficulty = ★1
 |prev stage = [[Lunar New Year Already?]]
-|next stage = [[Cast Out Evil with a Bang]]
+|next stage = [[Begging for Gifts]]
 }}
 
 ==Battleground==
 *Infinite [[Fireworks Guys (High-Yield)]] spawn, delay 10~16.67 seconds<sup>300f~500f</sup>.
 *Infinite [[Fireworks Guys (Low-Yield)]] spawn after 5 seconds<sup>150f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
-*1 [[Pigge]] spawns after 33.33 seconds<sup>1,000f</sup>.
-*5 [[Firecracker]]s spawn after 16.67 seconds<sup>500f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*Infinite [[Firecracker]]s spawn after 10 seconds<sup>300f</sup>, delay 10~16.67 seconds<sup>300f~500f</sup>.
+*3 [[Pigge]]s spawn after 13.33 seconds<sup>400f</sup>, delay 16.67~23.33 seconds<sup>500f~700f</sup>.
 *When the base reaches 99% HP:
-**1 [[Sir Seal]] spawns as the boss.
-**5 [[Firecracker]]s spawn, delay 6.67~13.33 seconds<sup>200f~400f</sup>.
+**1 [[St. Pigge the 2nd]] spawns as the boss.
+**15 [[Firecracker]]s spawn, delay 1.67~3.33 seconds<sup>50f~100f</sup>.
 
 ==Strategy==
 A super easy stage, just bring the [[:Category:Normal Cats|Normal Cats]] for an easy win.
 
 ==Reference==
-*https://battlecats-db.com/stage/s24041-02.html
+*https://battlecats-db.com/stage/s01443-02.html
 
 {{Seasonal}}
 [[Category:Event Stages]]
-[[Category:Gauntlets]]

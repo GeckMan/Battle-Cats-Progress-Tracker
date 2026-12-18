@@ -16,7 +16,7 @@ Added 8 new units, CRO ranges from 311~317:
 |PIKOTARO
 |[[File:Mapname038 c en.png|200px|link=Pikotaro Collaboration Event]]
 |Wrathful Poseidon
-|[[File:Gatya bnr129.png|400px|link=The Almighties The Majestic Zeus (Gacha Event)]]<br>[[File:Gatya bnr130.png|400px|link=The Almighties The Majestic Zeus (Gacha Event)]]<br>[[File:Gatya bnr131.png|400px|link=The Almighties The Majestic Zeus (Gacha Event)]]
+|[[File:Gatya bnr129.png|400px|link=The Almighties The Majestic Zeus (Gacha Event)]]
 |CPAC
 |{{Stamps|CPAC|Pikotaro Collaboration Event}}
 }}
@@ -24,18 +24,20 @@ Added 8 new units, CRO ranges from 311~317:
 *Added 3 new [[True Form]]s:
 {{Update|mode=trueforms
 |Apple Cat
-|[[File:Freeze.png]] [[File:Redtraiticon.png|40px]] 40% → 100%
+|{{AbilityIcon|Freeze|size=40|nolink=on}} 40% → 100%<br>
+{{AbilityIcon|Area Attack|size=40|nolink=on}}
 |Sodom
-|'''HP:''' 101,150 → 118,150<br>
-'''DPS:''' 5,352.54 → 6,087.77<br>
+|'''HP:''' 101,150 → 118,150 (+16.81%)<br>
+'''DPS:''' 5,352.54 → 6,087.77 (+13.74%)<br>
 '''Range:''' 390 → 415<br>
-'''TBA:''' 13.8s → 12.13s<br>
+'''Atk Freq:''' 13.8s → 12.13s<br>
+'''Atk Cooldown:''' 11.63s → 9.97s<br>
 '''Speed:''' 3 → 4<br>
-[[File:Knockback.png]] [[File:Floatingtraiticon.png|40px]] 50% → 100%
+{{AbilityIcon|Knockback|size=40|nolink=on}} 50% → 100%
 |Date Masamune
-|'''HP:''' 39,100 → 54,400<br>
-'''ATT:''' 16,796 → 22,100<br>
-'''DPS:''' 4,709.16 → 6,196.26<br>
+|'''HP:''' 39,100 → 54,400 (+39.13%)<br>
+'''ATT:''' 16,795 → 22,100 (+31.59%)<br>
+'''DPS:''' 4,708.88 → 6,196.26 (+31.59%)<br>
 '''Range:''' 395 → 425
 }}
 
@@ -91,13 +93,13 @@ Added 8 new units, CRO ranges from 311~317:
 
 ==Cat Combos==
 {{Combos|basic=1
-|{{CatCombo|Green Thumb|Starting Money Up (Sm)|Gardener Cat|Flower Cat|jpname=}}
-|{{CatCombo|Purple Heart|"Weaken" Effects Up (Sm)|Mighty Kat-A-Pult|Sick Cat|jpname=}}
-|{{CatCombo|Marine Tours|"Massive Damage" Effects Up (Sm)|B.C.S. Lionheart|Fish Cat|Li'l Fish Cat|jpname=}}
-|{{CatCombo|Pedal Powered|"Knockback" Effects Up (Sm)|Mighty Bomburr|Tricycle Cat|jpname=}}
-|{{CatCombo|Nationals|"Slow" Effects Up (Sm)|Banner Cat|Vaulter Cat|jpname=}}
-|{{CatCombo|Trainspotting|Cannon Start Level Up (Sm)|Express Cat|Cameraman Cat|jpname=}}
-|{{CatCombo|Brunch Rush|Cannon Recharge Up (Sm)|Waitress Cat|Cat Toaster|jpname=}}
+|{{CatCombo|Green Thumb|Starting Money Up (Sm)|Gardener Cat|Flower Cat|jpname=ガーデニング}}
+|{{CatCombo|Purple Heart|"Weaken" Effects Up (Sm)|Mighty Kat-A-Pult|Sick Cat|jpname=名誉の負傷}}
+|{{CatCombo|Marine Tours|"Massive Damage" Effects Up (Sm)|B.C.S. Lionheart|Fish Cat|Li'l Fish Cat|jpname=魚群発見！！}}
+|{{CatCombo|Pedal Powered|"Knockback" Effects Up (Sm)|Mighty Bomburr|Tricycle Cat|jpname=ペダリング}}
+|{{CatCombo|Nationals|"Slow" Effects Up (Sm)|Banner Cat|Vaulter Cat|jpname=全国大会出場}}
+|{{CatCombo|Trainspotting|Cannon Start Level Up (Sm)|Express Cat|Cameraman Cat|jpname=撮り鉄}}
+|{{CatCombo|Brunch Rush|Cannon Recharge Up (Sm)|Waitress Cat|Cat Toaster|jpname=純喫茶}}
 }}
 
 ==Gacha Events==
@@ -119,21 +121,22 @@ Added 8 new units, CRO ranges from 311~317:
 ! scope="col" |Removed Units
 |-
 |<center>[[File:Luckycapsule.png|150px|link=Lucky Capsule]]</center>
-|[[File:Uni311 f00.png|link=Li'l Fish Cat (Special Cat)]] [[File:Uni312 f00.png|link=Li'l Lizard Cat (Special Cat)]] [[File:Uni313 f00.png|link=Li'l Titan Cat (Special Cat)]]
+|<center>{{CatIcon|Li'l Fish Cat|Li'l Lizard Cat|Li'l Titan Cat|size=80px}}</center>
 |<center>N/A</center>
 |-
-|[[File:Gatya bnr129.png|400px|link=The Almighties The Majestic Zeus (Gacha Event)]]<br>[[File:Gatya bnr130.png|400px|link=The Almighties The Majestic Zeus (Gacha Event)]]<br>[[File:Gatya bnr131.png|400px|link=The Almighties The Majestic Zeus (Gacha Event)]]
-|<center>[[File:Uni316 f00.png|link=Wrathful Poseidon (Uber Rare Cat)]]</center>
+|[[File:Gatya bnr129.png|400px|link=The Almighties The Majestic Zeus (Gacha Event)]]
+|<center>{{CatIcon|Wrathful Poseidon|size=80px}}</center>
 |<center>N/A</center>
 |}
 
 ==Miscellaneous==
-*New [[User Rank]] Rewards:
+*Added 4 new [[User Rank]] rewards:
 **2,050 grants 3 Catamin [C].
 **2,750 grants 5 Sniper Cats.
 **2,850 grants 3 Catamin [C].
 **2,950 grants 3 Cat Tickets.
 *Increased [[Gamatoto Expedition|Gamatoto]] level cap to 67.
-*Certain cat units now have [[Zombie Killer]].
+*Reworked [[Undead Cat (Special Cat)|Undead Cat]]'s stats.
+*[[Anubis the Protector (Uber Rare Cat)|Anubis the Protector]] gains [[Zombie Killer]].
 
 {{Versions}}

@@ -93,8 +93,6 @@ Finally, while Barrier Breaker is always nice to have when dealing with durable 
 {{Upgrade Cost|UR}}
 
 ==Stats==
-<tabber>
-Mobile Version=
 {{Cat Stats 1.2
 |Normal Name = Cat Machine
 |Normal Base HP = 4800
@@ -171,84 +169,6 @@ Mobile Version=
 |val-True-Attack Animation = 168f <sup>5.6s</sup><br>(38f <sup>1.27s</sup> backswing)
 |val-True-Recharge Time = 73.33 ~ 64.53 seconds
 }}
-|-|
-Nintendo Switch Version=
-{{Cat Stats 1.2
-|Normal Name = Cat Machine
-|Normal Base HP = 4800
-|Normal Base AP = 3500
-|Normal Range = 140
-|Normal Foreswing = 168
-|Normal Attack Cooldown = 199
-|Normal Attack Length = 206
-|Normal Speed = 9
-|Normal KB = 1
-|Normal Cost = 2400
-|Normal Recharge = 2200
-|Normal Attack Type = Area
-|Normal Targets = Red,Alien
-|Normal Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits
-|Evolved Name = Cat Machine Mk 2
-|Evolved Base HP = 6000
-|Evolved Base AP = 5555
-|Evolved Range = 140
-|Evolved Foreswing = 168
-|Evolved Attack Cooldown = 199
-|Evolved Attack Length = 206
-|Evolved Speed = 9
-|Evolved KB = 1
-|Evolved Cost = 2400
-|Evolved Recharge = 2200
-|Evolved Attack Type = Area
-|Evolved Targets = Red,Alien
-|Evolved Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
-|True Name = Cat Machine Mk 3
-|True Base HP = 9000
-|True Base AP = 5555
-|True Range = 190
-|True Foreswing = 168
-|True Attack Cooldown = 99
-|True Attack Length = 206
-|True Speed = 15
-|True KB = 1
-|True Cost = 2400
-|True Recharge = 2200
-|True Attack Type = Area
-|True Targets = Red,Alien
-|True Abilities = {{AbilityIcon|Resistant}} [[Resistant]] to target traits<br>
-{{AbilityIcon|Wave Shield}} [[Wave Shield]]
-|Lv.MAX = Lv.60+70
-|Scaling = 20x6,10x2,5x12
-|Orb = true
-|validation = on
-|val-Normal-Health = 4,800 HP
-|val-Normal-Attack Power = 3,500 damage<br>(286.1 DPS)
-|val-Normal-Attack Range = 140
-|val-Normal-Attack Frequency = 367f <sub>12.23 seconds</sub>
-|val-Normal-Movement Speed = 9
-|val-Normal-Knockback = 1 time
-|val-Normal-Attack Animation = 168f <sup>5.6s</sup><br>(38f <sup>1.27s</sup> backswing)
-|val-Normal-Recharge Time = 73.33 ~ 64.53 seconds
-|val-Normal-MaxHP = 81,600 HP
-|val-Normal-MaxAttack = 59,500 damage<br>(4,863.76 DPS)
-|val-Evolved-Health = 102,000 HP
-|val-Evolved-Attack Power = 94,435 damage<br>(7,719.48 DPS)
-|val-Evolved-Attack Range = 140
-|val-Evolved-Attack Frequency = 367f <sub>12.23 seconds</sub>
-|val-Evolved-Movement Speed = 9
-|val-Evolved-Knockback = 1 time
-|val-Evolved-Attack Animation = 168f <sup>5.6s</sup><br>(38f <sup>1.27s</sup> backswing)
-|val-Evolved-Recharge Time = 73.33 ~ 64.53 seconds
-|val-True-Health = 153,000 HP
-|val-True-Attack Power = 94,435 damage<br>(10,610.67 DPS)
-|val-True-Attack Range = 190
-|val-True-Attack Frequency = 267f <sub>8.9 seconds</sub>
-|val-True-Movement Speed = 15
-|val-True-Knockback = 1 time
-|val-True-Attack Animation = 168f <sup>5.6s</sup><br>(38f <sup>1.27s</sup> backswing)
-|val-True-Recharge Time = 73.33 ~ 64.53 seconds
-}}
-</tabber>
 
 ==Catfruit Evolution==
 {{Catfruit Evolution
@@ -406,11 +326,12 @@ Cat Machine and its evolutions appear in Nyanko Defence Force as a Uber Super Ra
 {{Gallery|Uni043 f00}}
 
 ==Trivia==
-*Prior to [[Version 4.7 Update|Version 4.7]], Cat Machine was a part of two other [[Cat Combo]]s: [[Overhaul (Removed Combo)|Overhaul]] and [[Dynamites (Removed Combo)|Dynamites]].
-*[[Version 4.0 Update|Version 4.0]] gave Cat Machine the ability to target [[:Category:Alien Enemies|Aliens]].
-*Prior to [[Version 9.7 Update|Version 9.7]], Cat Machine Mk 2 was not Immune to Waves.
 *Although Cat Machine was added in Version 2.0, it was inaccessible until [[Version 2.0 Update#Version 2.0.5 Update|Version 2.0.5]] fully implemented THE DYNAMITES set.
-*Cat Machine Mk 3 was the first unit to have the Wave Shield ability.
+*[[Version 4.0 Update|Version 4.0]] gave Cat Machine the ability to target [[:Category:Alien Enemies|Aliens]].
+**Although Aliens don't exist in [[The Battle Cats POP!]], its description still claims to target them.
+*Prior to [[Version 4.7 Update|Version 4.7]], Cat Machine was a part of two other [[Cat Combo]]s: [[Overhaul (Removed Combo)|Overhaul]] and [[Dynamites (Removed Combo)|Dynamites]].
+*Prior to [[Version 9.7 Update|Version 9.7]], Cat Machine Mk 2 was not Immune to Waves.
+**Cat Machine Mk 2 is also not Immune to Waves in The Battle Cats POP! or [[The Battle Cats Unite!]].
 *In a previous version of the game, Cat Machine's English description misspelled Resistant as '''Resitant'''.
 **Cat Machine Mk 3's English description also said it had immunity to Waves instead of Wave Shield prior to [[Version 14.5 Update|Version 14.5]].
 *Prior to [[Version 15.7 Update|Version 15.7]], Cat Machine's descriptions read as follows:
@@ -429,12 +350,13 @@ Resists Red/Alien attacks, Wave Shield.</pre>
 *The codenames "MS:RX-13" in Cat Machine Mk 2's description and "MS:RX-Ω" in Cat Machine Mk 3's description reference the Gundam codenames from the mecha anime series ''[[wikipedia:Mobile Suit Gundam|Mobile Suit Gundam]]''.
 **In the [http://www.ponos.co.jp/iphone/jp/appli/battlecats/event/dynamites.html Japanese event poster] for [[THE DYNAMITES (Gacha Event)|THE DYNAMITES]], Cat Machine is accompanied by the text "こいつ…動くにゃ！" (Koitsu... ugoku nya!). This is a reference to a [https://youtu.be/kCYDSlQgeG8 famous line] from the first episode of ''Mobile Suit Gundam'', "こいつ…動くぞ！" (Koitsu... ugoku zo!), which means "This guy... moves!" The line is used as one's reaction when something they weren't expecting to move, starts moving.
 **In [[Merc Storia Collaboration Event|Merc Storia]], it was stated that "MS" is short for "Mechanical nyanko System".
+*Cat Machine Mk 3 was the first unit to have the Wave Shield ability.
 *Cat Machine Mk 3's description says that it's going to be used against the government that created it in order to stop them from producing an army of Cat Machines, which sounds very much like part of the overall plot of the ''[[wikipedia:Getter Robo|Getter Robo]]'' OVA ''[[wikia:getterrobo:Getter Robo Armageddon|Getter Robo Armageddon]]''. In the story, the original team of Getter Robo pilots turns against the Mechas' creator, Dr. Saotome, using one of his most powerful mechas: Shin Getter Robo. Also, its previous form's description mentions a research institute, which could be referring to the [[wikia:getterrobo:Saotome Institute|Saotome Institute]].
 **Cat Machine Mk 3's tattered red scarf closely resembles that of [[wikia:getterrobo:Ryoma Nagare (Armageddon)|Ryoma Nagare]] from the aforementioned OVA.
 *The way Cat Machine Mk 3 floats using thrusters that replace its legs is similar to the Gundam [[wikia:gundam:MSN-02 Zeong|MSN-02 Zeong]].
 *Cat Machine was the first Uber Rare Cat to have a collab-exclusive variant. The [[Gudetama Collaboration Event]] introduced the [[Gude-Cat Machine (Uber Rare Cat)|Gude-Cat Machine]], as well as its enemy counterpart, unofficially dubbed the [[Gude-Doge Machine]]. These are only in the [[Nyanko Daisensou|Japanese]], Korean and Taiwanese versions of [[The Battle Cats]].
 *The event poster for THE DYNAMITES refers to it as "Machine Cat".
-*Inside Cat Machine MK 3 [[Scarf Cat (Special Cat)|Scarf Cat]] appears controlling Cat Machine MK 3.
+
 ==Reference==
 *https://battlecats-db.com/unit/044.html
 
