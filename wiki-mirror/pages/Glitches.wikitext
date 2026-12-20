@@ -83,7 +83,7 @@ Bugged Play Time.png|Screenshot of an Officer's Club card after the glitch came 
 ==16.0 Talent, Talent Orb & CatCombo Bugs==
 In [[Version 16.0 Update|Version 16.0]] of BCJP, all Talent Orbs mistakenly used the internal names for the effects featured in the newly added rogue-like mode when viewed from the Equip/Upgrade Menus. The effects of the Orbs remained unaffected. In addition to that, the golden frames for trait-targeting abilities that were granted or improved via Talents went missing. A third bug to come from this update was that the "NEW" tag would reset for all CatCombos whenever the app was started.
 
-Version 16.0.1 fixed the Talent Orb and CatCombo bugs, but the Talent frame one went unnoticed.
+Version 16.0.1 fixed the Talent Orb and CatCombo bugs, but the Talent frame one went unnoticed until [[Version 16.1 Update|Version 16.1]].
 <gallery type="slideshow" position="center">
 Ability Orb Name Bug.png|A screenshot showing both the Talent and Talent Orb bugs
 Combo Tag Reset Bug.png|Some CatCombos with a flashing "NEW" tag
@@ -186,6 +186,9 @@ Gdfsgsdf.png
 
 ==Missing Music==
 Some of the background music and sound effects will not play or they will loop back early.
+<gallery position="center" hideaddbutton="true" bordercolor="transparent">
+Gandaras Rest No Boss Music.mp4|Pre-16.1 version of [[Gandara's Rest]] where boss music wouldn't play
+</gallery>
 
 ==Half-Dead Screen==
 ===iOS Devices===

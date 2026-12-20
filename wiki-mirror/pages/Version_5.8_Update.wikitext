@@ -18,17 +18,18 @@ Added 4 new units, CRO ranges from 318~321:
 *Added 2 new [[True Form]]s:
 {{Update|mode=trueforms
 |Raiden
-|'''HP:''' 51,000 → 68,000<br>
+|'''HP:''' 51,000 → 68,000 (+33.33%)<br>
 '''Range:''' 385 → 415<br>
 '''Speed:''' 12 → 15<br>
-[[File:Strong Against.png]] [[File:Redtraiticon.png|40px]]
+{{AbilityIcon|Strong Against|size=40|nolink=on}}
 |Togeluga
-|'''HP:''' 850 → 51,000<br>
-'''DPS:''' 2,550 → 3,000<br>
-'''TBA:''' 20s → 17s<br>
+|'''HP:''' 850 → 51,000 (+5,900%)<br>
+'''DPS:''' 2,550 → 3,000 (+17.65%)<br>
+'''Atk Freq:''' 20s → 17s<br>
+'''Atk Cooldown:''' 16.5s → 13.5s<br>
 '''Knockback:''' 1 → 100<br>
-[[File:Strengthen.png]]:''' 1% health → 99% health<br>
-[[File:Immune to Waves.png]]
+{{AbilityIcon|Strengthen|size=40|nolink=on}} 1% health → 99% health<br>
+{{AbilityIcon|Immune to Waves|size=40|nolink=on}}
 }}
 
 ==Enemies==
@@ -40,7 +41,6 @@ Added 4 new units, CRO ranges from 318~321:
 |Hiroshi Mihara
 |Nazousagi
 }}
-
 
 ==Stages==
 ===New Additions===
@@ -93,9 +93,9 @@ Removed 3 [[Zory|Zories]] spawned at 99% of the enemy base's HP
 
 ==Cat Combos==
 {{Combos|basic=1
-|{{CatCombo|Black & White|Worker Max Up (Sm)|Killer Cat|Cat|jpname=}}
-|{{CatCombo|Royal Submariner|Worker Start Level Up (Sm)|Wrathful Poseidon|Madam King|jpname=}}
-|{{CatCombo|Cutting Edge|Unit Speed Up (Sm)|Strike Unit R.E.I.|Drone Cat|jpname=}}
+|{{CatCombo|Black & White|Worker Max Up (Sm)|Killer Cat|Cat|jpname=ブラック＆ホワイト}}
+|{{CatCombo|Royal Submariner|Worker Start Level Up (Sm)|Wrathful Poseidon|Madam King|jpname=海底財宝発掘命令}}
+|{{CatCombo|Cutting Edge|Unit Speed Up (Sm)|Strike Unit R.E.I.|Drone Cat|jpname=人工知能}}
 }}
 
 ==Gacha Events==
@@ -107,16 +107,17 @@ Removed 3 [[Zory|Zories]] spawned at 99% of the enemy base's HP
 ! scope="col" |Removed Units
 |-
 |[[File:Gatya bnr168 en.png|400px|link=UBERFEST (Gacha Event)]]
-|[[File:Uni318 f00.png|link=Miko Mitama (Uber Rare Cat)]]
+|<center>{{CatIcon|Miko Mitama|size=80px}}</center>
 |<center>N/A</center>
 |}
 
 ==Miscellaneous==
 *Drop rates for [[Catfruit]] changed on Insane stages, applies to [[Catfruit Buffet]] but not [[Catfruit Jubilee]].
-*Certain cat units target [[:Category:Zombie Enemies|Zombie Enemies]] and/or gain [[Zombie Killer]] as well as other changes.
-**[[Delinquent Cat (Super Rare Cat)|Delinquent Cat]] receives Immune to Freeze.
-**[[Sumo Cat (Special Cat)|Riceball Cat]] receives Immune to Knockback.
-**[[Kung Fu Cat (Special Cat)|Dancer Cat]] receives Immune to Weaken.
+*[[Kung Fu Cat (Special Cat)|Dancer Cat]] and [[Kung Fu Cat X (Rare Cat)|Iron Claw X]] gain [[Immune to Weaken]].
+*[[Mr. (Special Cat)|Hyper Mr.]], [[Vengeful Cat (Rare Cat)|Vengeful Cat]] and [[Onmyoji Cat (Rare Cat)|Onmyoji Cat]] gain [[Zombie Killer]].
+*[[Zombie Cat (Special Cat)|Skelecat]] gains [[:Category:Zombie Enemies|Zombie]] target.
+*[[Sumo Cat (Special Cat)|Riceball Cat]] gains [[Immune to Knockback]].
+*[[Delinquent Cat (Super Rare Cat)|Angry Delinquent Cat]] and [[Maiden Cat (Rare Cat)|Wrestling Cat]] gain [[Immune to Freeze]].
 *[[CyberFace]] now moves at 32 speed instead of 42.
 *[[Zyclone]] now revives infinitely instead of only 99 times.
 *[[Miss Haka]] and [[Big Sal]] now burrow infinitely instead of only 9,999 times.

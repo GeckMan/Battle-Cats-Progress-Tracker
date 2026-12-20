@@ -6,7 +6,7 @@
 Added 4 new units, CRO ranges from 322~325:
 {{Update|mode=cats
 |Sarukani
-|[[File:Gatya bnr154.png|400px|link=Ancient Heroes ULTRA SOULS (Gacha Event)]]<br>[[File:Gatya bnr155.png|400px|link=Ancient Heroes ULTRA SOULS (Gacha Event)]]<br>[[File:Gatya bnr156.png|400px|link=Ancient Heroes ULTRA SOULS (Gacha Event)]]
+|[[File:Gatya bnr154.png|400px|link=Ancient Heroes ULTRA SOULS (Gacha Event)]]
 |Miyamoku Musashi
 |[[File:Mapname036 n en.png|200px|link=Walk of Fame]]
 |Curling Cat
@@ -18,23 +18,24 @@ Added 4 new units, CRO ranges from 322~325:
 *Added 3 new [[True Form]]s:
 {{Update|mode=trueforms
 |Kai
-|'''HP:''' 96,900 → 193,800<br>
-'''ATT:''' 84,830 → 118,830<br>
-'''DPS:''' 8,079.05 → 11,317.14<br>
+|'''HP:''' 96,900 → 193,800 (+100%)<br>
+'''ATT:''' 84,830 → 118,830 (+40.08%)<br>
+'''DPS:''' 8,079.05 → 11,317.14 (+40.08%)<br>
 '''Speed:''' 8 → 16<br>
-[[File:Knockback Immunity.png]]
+{{AbilityIcon|Immune to Knockback|size=40|nolink=on}}
 |Rocker Cat
-|'''HP:''' 12,750 → 17,850<br>
-'''ATT:''' 917 → 1,020<br>
-'''DPS:''' 2,751 → 3,060
+|'''HP:''' 12,750 → 17,850 (+40%)<br>
+'''ATT:''' 917 → 1,020 (+11.23%)<br>
+'''DPS:''' 2,751 → 3,060 (+11.23%)
 |Dioramos
-|'''HP:''' 139,400 → 231,200<br>
-'''ATT:''' 44,625 → 59,500<br>
-'''DPS:''' 4,730.57 → 6,307.42<br>
+|'''HP:''' 139,400 → 231,200 (+65.85%)<br>
+'''ATT:''' 44,625 → 59,500 (+33.33%)<br>
+'''DPS:''' 4,730.57 → 6,307.42 (+33.33%)<br>
 '''Range:''' 395 → 410<br>
-'''Attack Animation:''' 1.4s → 2.03s<br>
-[[File:Knockback.png]] [[File:Angeltraiticon.png|40px]] 50% → 100%<br>
-[[File:Slow.png]] [[File:Angeltraiticon.png|40px]] 50% → 100%
+'''Backswing:''' 1.4s → 2.03s<br>
+{{AbilityIcon|Knockback|size=40|nolink=on}} 50% → 100%<br>
+{{AbilityIcon|Slow|size=40|nolink=on}} 50% → 100%<br>
+{{AbilityIcon|Barrier Breaker|size=40|nolink=on}} 0% → 100%
 }}
 
 ==Enemies==
@@ -85,9 +86,9 @@ Added 4 new units, CRO ranges from 322~325:
 
 ==Cat Combos==
 {{Combos|basic=1
-|{{CatCombo|Contest of Champs|Unit Attack Up (Sm)|Welterweight Cat|Sumo Cat|Kung Fu Cat|Wrestling Cat|jpname=}}
-|{{CatCombo|Put On Ice|Unit Speed Up (Sm)|Figure Skating Cats|Curling Cat|jpname=}}
-|{{CatCombo|Greatswords|Cannon Attack Up (M)|Miyamoku Musashi|Takeda Shingen|jpname=}}
+|{{CatCombo|Contest of Champs|Unit Attack Up (Sm)|Welterweight Cat|Sumo Cat|Kung Fu Cat|Wrestling Cat|jpname=最強格闘技決定戦}}
+|{{CatCombo|Put On Ice|Unit Speed Up (Sm)|Figure Skating Cats|Curling Cat|jpname=氷上競技}}
+|{{CatCombo|Greatswords|Cannon Attack Up (M)|Miyamoku Musashi|Takeda Shingen|jpname=大剣両断}}
 }}
 
 ==Gacha Events==
@@ -98,17 +99,17 @@ Added 4 new units, CRO ranges from 322~325:
 ! scope="col" |Added Units
 ! scope="col" |Removed Units
 |-
-|[[File:Gatya bnr154.png|400px|link=Ancient Heroes ULTRA SOULS (Gacha Event)]]<br>[[File:Gatya bnr155.png|400px|link=Ancient Heroes ULTRA SOULS (Gacha Event)]]<br>[[File:Gatya bnr156.png|400px|link=Ancient Heroes ULTRA SOULS (Gacha Event)]]
-|[[File:Uni322 f00.png|link=Sarukani (Uber Rare Cat)]]
+|[[File:Gatya bnr154.png|400px|link=Ancient Heroes ULTRA SOULS (Gacha Event)]]
+|<center>{{CatIcon|Sarukani|size=80px}}</center>
 |<center>N/A</center>
 |-
 |<center>[[File:Rarecapsule.png|150px|link=Cat Capsule#Rare Cat Capsule|Rare Cat Capsule]]</center>
-|[[File:Uni325 f00.png|link=Welterweight Cat (Rare Cat)]]
+|<center>{{CatIcon|Welterweight Cat|size=80px}}</center>
 |<center>N/A</center>
 |}
 
 ==Miscellaneous==
 *Increased [[Gamatoto Expedition|Gamatoto]] level cap to 72.
-*Certain cat units now have [[Zombie Killer]].
+*[[Zombie Cat (Special Cat)|Skelecat]] and [[Wrathful Poseidon (Uber Rare Cat)|Wrathful Poseidon]] gain [[Zombie Killer]].
 
 {{Versions}}

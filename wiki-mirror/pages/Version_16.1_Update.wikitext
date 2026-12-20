@@ -84,6 +84,10 @@ Added 4 new units, CRO ranges from 888~891:
 |[[File:Mapname017 nd en.png|200px|link=Forest Playground]] [[File:Mapname018 nd en.png|200px|link=Newtown Trench]]
 |'''Magnification:''' x1 → x1.2
 |-
+! scope="row"|[[Stories of Legend]]
+|[[File:Mapsn019 00 n en.png|200px|link=Gandara's Rest]]
+|'''Music:''' [[Media:BattleTheme6.ogg|snd032]] → [[Media:Snd031.ogg|snd031]], then snd032 after 99% enemy base HP
+|-
 ! scope="row" |[[Gauntlet]]s
 |[[File:Mapname041 a en.png|200px|link=Festival Cats: Lunar New Year's]]
 |Removed
@@ -137,5 +141,8 @@ Added 4 new units, CRO ranges from 888~891:
 *Added 1 new ability:
 **Debuff Effects Up (妨害効果アップ ''Bōgai Kōka Appu''): Cats with this ability will have their chance to inflict crowd-control effects increased once under a certain health threshold.
 *Raised [[Ancient Egg: N204 (Special Cat)|Ancient Egg: N204]]'s + level cap from +20 to +25.
+
+==Trivia==
+*Gandara's Rest was originally set to play snd032 twice, first at the startoff then again after the enemy base hit 99% HP. This became bugged at some point to where the music would instead cut out at the trigger point, before being fixed in this update.
 
 {{Versions}}

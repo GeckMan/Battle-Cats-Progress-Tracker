@@ -1,4 +1,4 @@
-'''Onmyoji Cat''' is a [[:Category:Rare Cats|Rare Cat]] that was added in [[Version 4.0 Update|Version 4.0]] and can be unlocked by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]]. [[True Form]] added in [[Version 6.2 Update|Version 6.2]] increases health and has a guaranteed chance of [[Weaken|weakening]] non-[[:Category:Metal Enemies|Metal]] enemies. [[Talents]] were added in [[Version 10.4 Update|Version 10.4]]. In [[The Battle Cats Unite!/Patch 1.0.6 Update|Patch 1.0.6]] of [[The Battle Cats Unite!]], Onmyoji Cat was given [[:Category:Zombie Enemies|Zombie]] target and [[Zombie Killer]] abilities.
+'''Onmyoji Cat''' is a [[:Category:Rare Cats|Rare Cat]] that can be unlocked by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]]. It was added in [[Version 4.0 Update|Version 4.0]]. [[True Form]] added in [[Version 6.2 Update|Version 6.2]] increases health and attack and has a guaranteed chance of [[Weaken|weakening]] non-[[:Category:Metal Enemies|Metal]] enemies. [[Talents]] were added in [[Version 10.4 Update|Version 10.4]]. In [[The Battle Cats Unite!/Patch 1.0.6 Update|Patch 1.0.6]] of [[The Battle Cats Unite!]], Onmyoji Cat was given [[:Category:Zombie Enemies|Zombie]] target and [[Zombie Killer]] abilities.
 
 {{Cat Info
 |ID = 198
@@ -77,8 +77,6 @@ Thaumaturge does not need any orbs due to being a universal CC unit and having p
 {{Upgrade Cost|RR}}
 
 ==Stats==
-<tabber>
-Mobile Version=
 {{Cat Stats 1.2
 |Normal Name = Onmyoji Cat
 |Normal Base HP = 350
@@ -156,59 +154,6 @@ Mobile Version=
 |val-True-Attack Animation = 93f <sup>3.1s</sup><br>(38f <sup>1.27s</sup> backswing)
 |val-True-Recharge Time = 20.67 ~ 11.87 seconds
 }}
-|-|
-Nintendo Switch Version=
-{{Cat Stats 1.2
-|Normal Name = Onmyoji Cat
-|Normal Base HP = 350
-|Normal Base AP = 30
-|Normal Range = 310
-|Normal Foreswing = 93
-|Normal Attack Cooldown = 27
-|Normal Attack Length = 121
-|Normal Speed = 8
-|Normal KB = 3
-|Normal Cost = 340
-|Normal Recharge = 620
-|Normal Attack Type = Single
-|Normal Targets = Red,Floating,Dark,Traitless,Angel,Alien,Zombie,Relic,Aku
-|Normal Abilities = {{AbilityIcon|Weaken}} 50% chance to [[Weaken|weaken]] target traits to 50% for 200f <sub>6.67 seconds</sub><br>
-{{AbilityIcon|Zombie Killer}} [[Zombie Killer]] (stops [[:Category:Zombie Enemies|Zombies]] from reviving)
-|Evolved Name = Magica Cat
-|Evolved Base HP = 410
-|Evolved Base AP = 38
-|Evolved Range = 310
-|Evolved Foreswing = 93
-|Evolved Attack Cooldown = 27
-|Evolved Attack Length = 121
-|Evolved Speed = 8
-|Evolved KB = 3
-|Evolved Cost = 340
-|Evolved Recharge = 620
-|Evolved Attack Type = Single
-|Evolved Targets = Red,Floating,Dark,Traitless,Angel,Alien,Zombie,Relic,Aku
-|Evolved Abilities = {{AbilityIcon|Weaken}} 50% chance to [[Weaken|weaken]] target traits to 50% for 200f <sub>6.67 seconds</sub><br>
-{{AbilityIcon|Zombie Killer}} [[Zombie Killer]] (stops [[:Category:Zombie Enemies|Zombies]] from reviving)
-|True Name = Thaumaturge Cat
-|True Base HP = 530
-|True Base AP = 38
-|True Range = 310
-|True Foreswing = 93
-|True Attack Cooldown = 27
-|True Attack Length = 131
-|True Speed = 8
-|True KB = 3
-|True Cost = 340
-|True Recharge = 620
-|True Attack Type = Single
-|True Targets = Red,Floating,Dark,Traitless,Angel,Alien,Zombie,Relic,Aku
-|True Abilities = {{AbilityIcon|Weaken}} 100% chance to [[Weaken|weaken]] target traits to 50% for 200f <sub>6.67 seconds</sub><br>
-{{AbilityIcon|Zombie Killer}} [[Zombie Killer]] (stops [[:Category:Zombie Enemies|Zombies]] from reviving)
-|Lv.MAX = Lv.50+80<br>Lv.40+20<sup>BCU!</sup>
-|Scaling = 20x7,10x2,5x11
-|Orb = true
-}}
-</tabber>
 
 ==Catfruit Evolution==
 {{Catfruit Evolution
@@ -227,7 +172,8 @@ Nintendo Switch Version=
 |Quantity Catfruit3 = x2
 |Quantity Catfruit4 = x3
 |Quantity Catfruit5 = x2
-|Quantity XP = 200,000}}
+|Quantity XP = 200,000
+}}
 
 ==Talents==
 *'''[[Special Abilities#Resist|Resist Freeze]]''': Reduces freeze duration by 16%, improves by 6% per level up to 70% (Total Cost: 75 NP)
@@ -276,6 +222,9 @@ Onmyoji Cat and its evolutions appear in Nyanko Defence Force as a Rare team mem
 
 ==Trivia==
 *Prior to [[Version 4.7 Update|Version 4.7]], Onmyoji Cat was a part of three [[Cat Combo]]s: [[Five Hearts (Removed Combo)|Five Hearts]], [[Witch Please (Removed Combo)|Witch Please]] and [[Bustin' Ghosts (Removed Combo)|Bustin' Ghosts]].
+*Onmyoji Cat gained [[Zombie Killer]] in [[Version 5.8 Update|Version 5.8]].
+*[[Version 7.1 Update|Version 7.1]] increased Thaumaturge Cat's attack from 645 to 782.
+**In [[The Battle Cats Unite!]], it did not receive this buff.
 *Onmyoji Cat's Japanese description could be a reference to the ''Back to the Future'' series, which features a [[wikipedia:DMC DeLorean|DMC DeLorean]] sports car capable of time travelling.
 *Magica Cat's hairstyle and outfit are identical to Creamy Mami's from ''[[wikipedia:Creamy Mami, the Magic Angel|Creamy Mami, the Magic Angel]]''; albeit grayscale and cat-sized.
 **In fact, in [[Nyanko Defence Force]], her hair was the same exact color as Creamy Mami's.
@@ -284,7 +233,6 @@ Onmyoji Cat and its evolutions appear in Nyanko Defence Force as a Rare team mem
 *Thaumaturge Cat's design is a combination of the ''[[wikipedia:Dragon Quest|Dragon Quest]]'' characters [[wikia:dragonquest:Hargon|Hargon]] (same shroud and pose) and the [[wikia:dragonquest:Dragonlord|Dragonlord]] (same horns).
 **Thaumaturge Cat's design may also take inspiration from [[wikipedia:Maleficent|Maleficent]] from [[wikipedia:The Walt Disney Company|Disney]]'s ''[[wikipedia:Sleeping Beauty (1959 film)|Sleeping Beauty]]''.
 *Thaumaturge Cat's staff resembles Kukuri's from ''[[wikipedia:Magical Circle Guru Guru|Magical Circle Guru Guru]]'', as well as the "evil eye" associated with [[:Category:Aku Enemies|Aku]] enemies.
-*[[Version 7.1 Update|Version 7.1]] increased Thaumaturge Cat's attack power by about 21%.
 
 ==Reference==
 *https://battlecats-db.com/unit/199.html

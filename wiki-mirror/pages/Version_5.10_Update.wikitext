@@ -26,62 +26,70 @@ Added 8 new units, CRO ranges from 326~333:
 *Added 9 new [[True Form]]s:
 {{Update|mode=trueforms
 |Li'l Cat
-|'''HP:''' 680 → 2,720<br>
-'''ATT:''' 135 → 272<br>
-'''DPS:''' 109.46 → 220.54<br>
-'''Recharge:''' 2s → 2.87s
+|'''HP:''' 680 → 2,720 (+300%)<br>
+'''ATT:''' 135 → 272 (+101.48%)<br>
+'''DPS:''' 109.46 → 220.54 (+101.48%)<br>
+'''Recharge:''' 2s → 2.87s<br>
+'''Cost:''' 50¢/75¢/100¢ → 30¢/45¢/60¢
 |Li'l Tank Cat
-|'''HP:''' 2,720 → 8,160<br>
-'''ATT:''' 35 → 67<br>
-'''DPS:''' 15.67 → 30<br>
-[[File:Freeze Immunity.png]]
+|'''HP:''' 2,720 → 8,160 (+200%)<br>
+'''ATT:''' 35 → 67 (+91.43%)<br>
+'''DPS:''' 15.67 → 30 (+91.43%)<br>
+{{AbilityIcon|Immune to Freeze|size=40|nolink=on}}
 |Li'l Axe Cat
-|'''HP:''' 1,360 → 6,800<br>
-'''ATT:''' 425 → 850<br>
-'''DPS:''' 427.22 → 944.44<br>
+|'''HP:''' 1,360 → 6,800 (+400%)<br>
+'''ATT:''' 425 → 850 (+100%)<br>
+'''DPS:''' 472.22 → 944.44 (+100%)<br>
 '''Range:''' 140 → 150<br>
-[[File:Strong Against.png]] [[File:Angeltraiticon.png|40px]]
+[[File:Angeltraiticon.png|40px|link=|Target Angel]]<br>
+[[File:Redtraiticon.png|40px|link=|Target Red]] removed
 |Li'l Gross Cat
-|'''HP:''' 2,720 → 10,880<br>
-'''ATT:''' 1,700 → 3,400<br>
-'''DPS:''' 408 → 816<br>
+|'''HP:''' 2,720 → 10,880 (+300%)<br>
+'''ATT:''' 1,700 → 3,400 (+100%)<br>
+'''DPS:''' 408 → 816 (+100%)<br>
 '''Recharge:''' 2.2s → 7.53s<br>
-[[File:Knockback.png]] [[File:Alientraiticon.png|40px]] 0% → 30%
+[[File:Alientraiticon.png|40px|link=|Target Alien]]<br>
+{{AbilityIcon|Knockback|size=40|nolink=on}} 0% → 30%<br>
+{{AbilityIcon|Barrier Breaker|size=40|nolink=on}} 0% → 30%
 |Li'l Cow Cat
-|'''HP:''' 3,400 → 13,600<br>
-'''ATT:''' 220 → 442<br>
-'''DPS:''' 660 → 1,326<br>
+|'''HP:''' 3,400 → 13,600 (+300%)<br>
+'''ATT:''' 220 → 442 (+100.91%)<br>
+'''DPS:''' 660 → 1,326 (+100.91%)<br>
 '''Recharge:''' 2s → 4.2s<br>
-[[File:Immune to Waves.png]]
+{{AbilityIcon|Immune to Waves|size=40|nolink=on}}
 |Li'l Bird Cat
-|'''HP:''' 2,040 → 8,160<br>
-'''ATT:''' 2,805 → 5,610<br>
-'''DPS:''' 1,476.32 → 2,952.63<br>
+|'''HP:''' 2,040 → 8,160 (+300%)<br>
+'''ATT:''' 2,805 → 5,610 (+100%)<br>
+'''DPS:''' 1,476.32 → 2,952.63 (+100%)<br>
 '''Range:''' 160 → 170<br>
-'''Attack Animation:''' 0.3s → 0.53s<br>
-'''Recharge:''' 2s → 3.87s<br>
-[[File:Strong Against.png]] [[File:Zombietraiticon.png|40px]]<br>
-[[File:Zukan icon25.png|40px]]
+'''Backswing:''' 0.3s → 0.53s<br>
+'''Recharge:''' 2s → 3.53s<br>
+[[File:Zombietraiticon.png|40px|link=|Target Zombie]]<br>
+{{AbilityIcon|Strong Against|size=40|nolink=on}}<br>
+{{AbilityIcon|Zombie Killer|size=40|nolink=on}}
 |Li'l Fish Cat
-|'''HP:''' 4,760 → 19,040<br>
-'''ATT:''' 3,060 → 6,120<br>
-'''DPS:''' 1,732.08 → 3,464.15<br>
-'''Attack Animation:''' 0.27s → 0.63s<br>
+|'''HP:''' 4,760 → 19,040 (+300%)<br>
+'''ATT:''' 3,060 → 6,120 (+100%)<br>
+'''DPS:''' 1,732.08 → 3,464.15 (+100%)<br>
+'''Backswing:''' 0.27s → 0.63s<br>
 '''Recharge:''' 4.2s → 8.2s<br>
-[[File:Zukan icon07.png|40px|link=Critical Hit]] 0% → 5%
+{{AbilityIcon|Critical|size=40|nolink=on}} 0% → 5%
 |Li'l Lizard Cat
-|'''HP:''' 5,440 → 15,300<br>
-'''ATT:''' 5,950 → 6,800<br>
-'''DPS:''' 1,405.51 → 1,606.3<br>
+|'''HP:''' 5,440 → 15,300 (+181.25%)<br>
+'''ATT:''' 5,950 → 6,800 (+14.29%)<br>
+'''DPS:''' 1,405.51 → 1,606.3 (+14.29%)<br>
 '''Range:''' 320 → 400<br>
-'''Recharge:''' 10s → 16.87s
+'''Speed:''' 8 → 10<br>
+'''Recharge:''' 10.2s → 16.87s
 |Li'l Titan Cat
-|'''HP:''' 6,800 → 27,200<br>
-'''ATT:''' 4,760 → 7,820<br>
-'''DPS:''' 2,131.34 → 4,115.79<br>
-'''TBA:''' 2.23s → 1.9s<br>
+|'''HP:''' 6,800 → 27,200 (+300%)<br>
+'''ATT:''' 4,760 → 7,820 (+64.29%)<br>
+'''DPS:''' 2,131.34 → 4,115.79 (+93.11%)<br>
+'''Atk Freq:''' 2.23s → 1.9s<br>
+'''Atk Cooldown:''' 1.63s → 1.3s<br>
 '''Recharge:''' 18.2s → 22.2s<br>
-[[File:Knockback.png]] [[File:Traitlesstraiticon.png|40px]] [[File:Redtraiticon.png|40px]] [[File:Darktraiticon.png|40px]] [[File:Floatingtraiticon.png|40px]] [[File:Angeltraiticon.png|40px]] [[File:Alientraiticon.png|40px]][[File:Zombietraiticon.png|40px]] 0% → 20%
+[[File:Redtraiticon.png|40px|link=|Target Red]] [[File:Floatingtraiticon.png|40px|link=|Target Floating]] [[File:Darktraiticon.png|40px|link=|Target Dark]] [[File:Angeltraiticon.png|40px|link=|Target Angel]] [[File:Alientraiticon.png|40px|link=|Target Alien]] [[File:Zombietraiticon.png|40px|link=|Target Zombie]] [[File:Relictraiticon.png|40px|link=|Target Relic]] [[File:Akutraiticon.png|40px|link=|Target Aku]] [[File:Traitlesstraiticon.png|40px|link=|Target Traitless]]<br>
+{{AbilityIcon|Knockback|size=40|nolink=on}} 0% → 20%
 }}
 
 ==Enemies==
@@ -156,7 +164,7 @@ Added 8 new units, CRO ranges from 326~333:
 |}
 
 ==Miscellaneous==
-*New [[User Rank]] Rewards:
+*Added 9 new [[User Rank]] rewards:
 **4,750 grants 5 Green Catfruit.
 **4,800 grants 5 Purple Catfruit.
 **4,850 grants 5 Red Catfruit.
