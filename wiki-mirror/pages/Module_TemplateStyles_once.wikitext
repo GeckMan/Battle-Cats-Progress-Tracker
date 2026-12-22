@@ -11,7 +11,7 @@ function p.style(page_names)
 	for _, page_name in ipairs(page_names) do
 		if not static[page_name] then
 			static[page_name] = true
-			table.insert(pages, mw.getCurrentFrame():extensionTag('templatestyles', '', { src = page_name }))
+			table.insert(pages, mw.ext.TemplateStyles.link(page_name))
 		end
 	end
 	return table.concat(pages, '')
@@ -27,3 +27,7 @@ function p.main(frame)
 end
 
 return p
+
+--[=[
+print(p.style { 'Lineup/styles.css' })
+--]=]
