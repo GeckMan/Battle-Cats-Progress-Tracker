@@ -1,4 +1,4 @@
-The '''Figure Skating Cats''' are a [[:Category:Super Rare Cats|Super Rare Cat]] that were added in [[Version 3.0 Update|Version 3.0]] and can be obtained by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]]. [[True Form]] added in [[Version 7.1 Update|Version 7.1]] increases health and attack power and gains [[Strong Against|Strong]] against [[:Category:Relic Enemies|Relics]] and [[Immune to Curse|Curse Immunity]]. [[Talents]] were added in [[Version 10.2 Update|Version 10.2]].
+The '''Figure Skating Cats''' are a [[:Category:Super Rare Cats|Super Rare Cat]] that were added in [[Version 3.0 Update|Version 3.0]] and can be obtained by playing the [[Cat Capsule#Rare Capsule|Rare Capsule]]. [[True Form]] added in [[Version 7.1 Update|Version 7.1]] increases health and attack power and gains [[Strong]] against [[:Category:Relic Enemies|Relics]] and [[Immune to Curse|Curse Immunity]]. [[Talents]] were added in [[Version 10.2 Update|Version 10.2]].
 
 {{Cat Info
 |ID = 152
@@ -121,7 +121,7 @@ While Slapsticks would theoretically benefit from any Attack Up or Defense Up Or
 |True Recharge = 480
 |True Attack Type = Area
 |True Targets = Relic
-|True Abilities = {{AbilityIcon|Strong Against}} [[Strong Against|Strong]] against target traits (Deals 1.5x damage, only takes 1/2 damage)<br>
+|True Abilities = {{AbilityIcon|Strong Against}} [[Strong]] against target traits (Deals 1.5x damage, only takes 1/2 damage)<br>
 {{AbilityIcon|Immune to Curse}} [[Immune to Curse]]
 |Lv.MAX = Lv.50+70
 |Scaling = 20x6,10x2,5x12
