@@ -97,17 +97,4 @@ function p.image(row, o)
     end
 end
 
-function p.batch()
-    init()
-
-    local result = {}
-
-    for i = 1, 25 do
-        local row = rows[math.random(#rows)]
-        table.insert(result, p.image(row, 1))
-    end
-
-    return mw.text.jsonEncode(result)
-end
-
 return p
