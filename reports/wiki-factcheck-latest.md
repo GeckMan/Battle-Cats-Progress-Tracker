@@ -1,4 +1,4 @@
-# Wiki fact-check (2026-12-21)
+# Wiki fact-check (2026-12-28)
 
 Wiki unit pages: 894; DB units: 791. Best ID offset: wiki ID + 0 = unitNumber (768 names matched exactly).
 
@@ -35,17 +35,17 @@ None.
 - #109 Madam Bride: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''This article is about the Cat Unit. For the enemy, see [[Madam the Savannah (Enemy)]].'' '''Madam Bride''' is a [[:Category:Rare Cats|Rare Cat]] that can be 
 - #91 Crazed Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''For the enemies, see [[Crazed Cat (Enemy)]] or [[Manic Mohawk Cat (Enemy)]].'' '''Crazed Cat''' is a [[:Category:Super Rare Cats|Super Rare Cat]] that can be
 - #92 Crazed Tank Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''For the enemies, see [[Crazed Tank Cat (Enemy)]] or [[Manic Eraser Cat (Enemy)]].'' '''Crazed Tank Cat''' is a [[:Category:Super Rare Cats|Super Rare Cat]] u
-- #94 Crazed Gross Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''For the enemies, see [[Crazed Gross Cat (Enemy)]] or [[Manic Macho Legs (Enemy)]].'' '''Crazed Gross Cat''' is a [[:Category:Super Rare Cats|Super Rare Cat]]
 - #93 Crazed Axe Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''For the enemies, see [[Crazed Axe Cat (Enemy)]] or [[Manic Dark Cat (Enemy)]].'' '''Crazed Axe Cat''' is a [[:Category:Super Rare Cats|Super Rare Cat]] that 
+- #94 Crazed Gross Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''For the enemies, see [[Crazed Gross Cat (Enemy)]] or [[Manic Macho Legs (Enemy)]].'' '''Crazed Gross Cat''' is a [[:Category:Super Rare Cats|Super Rare Cat]]
 - #95 Crazed Cow Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''For the enemies, see [[Crazed Cow Cat (Enemy)]] or [[Manic Lion Cat (Enemy)]].'' '''Crazed Cow Cat''' is a [[:Category:Super Rare Cats|Super Rare Cat]] that 
-- #98 Crazed Lizard Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''For the enemies, see [[Crazed Lizard Cat (Enemy)]] or [[Manic King Dragon (Enemy)]].'' '''Crazed Lizard Cat''' is a [[:Category:Super Rare Cats|Super Rare Ca
 - #96 Crazed Bird Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''For the enemies, see [[Crazed Bird Cat (Enemy)]] or [[Manic Flying Cat (Enemy)]].'' '''Crazed Bird Cat''' is a [[:Category:Super Rare Cats|Super Rare Cat]] t
 - #97 Crazed Fish Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''For the enemies, see [[Crazed Fish Cat (Enemy)]] or [[Manic Island Cat (Enemy)]].'' '''Crazed Fish Cat''' is a [[:Category:Super Rare Cats|Super Rare Cat]] t
+- #98 Crazed Lizard Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''For the enemies, see [[Crazed Lizard Cat (Enemy)]] or [[Manic King Dragon (Enemy)]].'' '''Crazed Lizard Cat''' is a [[:Category:Super Rare Cats|Super Rare Ca
 - #99 Crazed Titan Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''For the enemies, see [[Crazed Titan Cat (Enemy)]] or [[Manic Jamiera Cat (Enemy)]].'' '''Crazed Titan Cat''' is a [[:Category:Super Rare Cats|Super Rare Cat]
 - #74 Reindeer Fish Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''This article is about the Cat Unit. For the enemy, see [[Xmas Pudding Cat (Enemy)]].'' '''Reindeer Fish Cat''' is a [[:Category:Rare Cats|Rare Cat]] that can
 - #70 Salaryman Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''This article is about the Cat Unit. For the enemy, see [[Ritual Cat (Enemy)]].'' '''Salaryman Cat''' is a [[:Category:Rare Cats|Rare Cat]] that can be unlock
-- #60 Bronze Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — '''Bronze Cat''' is a [[:Category:Rare Cats|Rare Cat]] that can be unlocked when beating [[Attack on D-Cyclone (Expert)|Heaven of Darkness]]. It was added in [[
 - #63 Sports Day Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''This article is about the Cat Unit. For the enemy, see [[Rampage Cats (Enemy)]].'' '''Sports Day Cat''' is a [[:Category:Rare Cats|Rare Cat]] that can be unl
+- #60 Bronze Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — '''Bronze Cat''' is a [[:Category:Rare Cats|Rare Cat]] that can be unlocked when beating [[Attack on D-Cyclone (Expert)|Heaven of Darkness]]. It was added in [[
 - #79 Adult Cat: DB source STAGE_DROP, wiki page reads RARE_CAPSULE — :''This article is about the Cat Unit. For the enemy, see [[Prisoner Cat (Enemy)]]. Not to be confused with [[Prisoner Cat (Special Cat)]].'' '''Adult Cat''' is
 
 
@@ -54,24 +54,24 @@ None.
 - #129 Gold Cat: DB set "Rare Cat Capsule", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
 - #283 Pai-Pai: DB set "Red Busters", but most units linking [[RED BUSTERS (Gacha Event)]] use "Lords of Destruction Dragon Emperors"
 - #787 Netherworld Nymph Lunacia: DB set "Epic Fest", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
-- #175 Meowla Meowla: no DB set; most units linking [[Survive! Mola Mola! Collaboration Event]] use "Survive! Mola Mola! Collaboration"
 - #859 Lone Moon Lunos: DB set "Epic Fest", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
+- #175 Meowla Meowla: no DB set; most units linking [[Survive! Mola Mola! Collaboration Event]] use "Survive! Mola Mola! Collaboration"
 - #144 Cat Base Mini: DB set "Rare Cat Capsule", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
 - #441 D'arktanyan: DB set "Epic Fest", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
 - #238 Rich Cat III: DB set "Rare Cat Capsule", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
 - #239 Sniper the Recruit: DB set "Rare Cat Capsule", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
 - #645 Brainwashed Axe Cat: DB set "Valentine Gals", but most units linking [[Easter Carnival (Gacha Event)]] use "Easter Carnival"
-- #662 Brainwashed Cow Cat: DB set "June Bride", but most units linking [[Halloween Capsules (Gacha Event)]] use "Halloween Capsules"
 - #694 Brainwashed Titan Cat: DB set "Valentine Gals", but most units linking [[Xmas Gals (Gacha Event)]] use "Xmas Gals"
+- #662 Brainwashed Cow Cat: DB set "June Bride", but most units linking [[Halloween Capsules (Gacha Event)]] use "Halloween Capsules"
 - #667 Brainwashed Bird Cat: DB set "Gals of Summer Sunshine", but most units linking [[Easter Carnival (Gacha Event)]] use "Easter Carnival"
-- #684 Brainwashed Fish Cat: DB set "Halloween Capsules", but most units linking [[Easter Carnival (Gacha Event)]] use "Easter Carnival"
 - #237 Freshman Cat Jobs: DB set "Rare Cat Capsule", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
+- #684 Brainwashed Fish Cat: DB set "Halloween Capsules", but most units linking [[Easter Carnival (Gacha Event)]] use "Easter Carnival"
 - #131 Neneko: DB set "Rare Cat Capsule", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
 - #200 Metal Cat: DB set "Rare Cat Capsule", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
 - #657 Iz the Dancer of Grief: DB set "Epic Fest", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
 - #378 Dark Mitama: DB set "Epic Fest", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
-- #543 Kasli the Bane: DB set "Epic Fest", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
 - #705 King of Doom Phono: DB set "Epic Fest", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
+- #543 Kasli the Bane: DB set "Epic Fest", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
 - #609 Dark Aegis Garu: DB set "Epic Fest", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
 - #286 Strike Unit R.E.I.: DB set "Air Busters", but most units linking [[AIR BUSTERS (Gacha Event)]] use "Cyber Academy Galaxy Gals"
 - #333 Shadow Gao: DB set "Epic Fest", but most units linking [[UBERFEST (Gacha Event)]] use "Uber Fest"
