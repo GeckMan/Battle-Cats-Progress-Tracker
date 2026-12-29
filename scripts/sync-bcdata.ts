@@ -1917,8 +1917,14 @@ async function checkRetiredSetNames(prisma: PrismaClient) {
 //     but carried home set "Epic Fest", which also pulled in "Super Fest"; the EPICFEST
 //     page doesn't list it (audit 2026-12-29). Clearing the setName here also keeps
 //     syncSetMembershipBanner("Super Fest") from re-adding it.
+//   - #229 Hallowindy / #230 Spooky Thundia carried "Xmas Gals" (from a BCData クリスマス
+//     gacha row). The Xmas Gals wiki page doesn't list them and both units' own pages say
+//     Halloween Capsules only (audit 2026-12-29; queued for Ryan's review because the
+//     game data and the wiki disagree).
 const BANNER_EXCLUSIONS: Record<number, string[]> = {
   7: ["Summer Break Cats", "Summer Break Capsules"],
+  229: ["Xmas Gals"],
+  230: ["Xmas Gals"],
   673: ["Epic Fest", "Super Fest"],
   834: ["9th Anniversary Special Capsules"],
   835: ["9th Anniversary Special Capsules"],
