@@ -1,0 +1,63 @@
+name: Claude Bug Sweep
+
+# Runs Claude (anthropics/claude-code-action) over the newest chat digest:
+# investigates player bug reports, auto-pushes confident fixes to main, opens
+# PRs for anything riskier, and writes reports/bug-sweep-<date>.md to the
+# bug-digests branch. Instructions live in .github/claude/bug-sweep.md.
+#
+# Needs repo secret ANTHROPIC_API_KEY, and Settings → Actions → General →
+# "Allow GitHub Actions to create and approve pull requests" switched on.
+
+on:
+  workflow_run:
+    workflows: ["Chat Digest"]
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: claude-bug-sweep
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  id-token: write
+
+jobs:
+  sweep:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm install
+      - name: Fetch data branches and set up the digest worktree
+        run: |
+          git config user.name "claude-bug-sweep[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git fetch origin bug-digests site-data wiki-data
+          git worktree add -B bug-digests digest-branch origin/bug-digests
+          git -C digest-branch config user.name "claude-bug-sweep[bot]"
+          git -C digest-branch config user.email "github-actions[bot]@users.noreply.github.com"
+      - uses: anthropics/claude-code-action@v1
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            REPO: ${{ github.repository }}
+            DATE: run `date -u +%F` for today's date.
+            Read .github/claude/bug-sweep.md and follow it exactly.
+          claude_args: |
+            --model claude-sonnet-5-6
+            --max-turns 60
+            --allowedTools "Bash,Read,Edit,Write,Glob,Grep,WebFetch,WebSearch"

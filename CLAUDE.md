@@ -105,6 +105,9 @@ Game data (units, legend stages, meow medals) is synced from [fieryhenry/BCData]
 
 To run manually: `npx tsx ./scripts/sync-bcdata.ts` (needs DATABASE_URL env var), then `npx tsx ./scripts/sync-medal-images.ts` to backfill any missing artwork.
 
+## Claude Bug Sweep (GitHub Action)
+`.github/workflows/claude-bug-sweep.yml` runs `anthropics/claude-code-action` right after every Chat Digest (and on manual dispatch). It follows `.github/claude/bug-sweep.md`: reads the newest digests, checks reports against `site-data` and `wiki-data`, auto-pushes confident fixes to main, opens PRs for risky ones, and writes `reports/bug-sweep-<date>.md` to `bug-digests`. Needs the `ANTHROPIC_API_KEY` repo secret. Before starting a fix in a Cowork session, read the latest bug-sweep report so you don't redo its work.
+
 ## Common Gotchas
 - Paths with parentheses need quoting in bash: `"src/app/(app)/layout.tsx"`
 - Neon cold starts can cause Prisma timeouts — retry usually works
