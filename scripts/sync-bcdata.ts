@@ -1910,7 +1910,16 @@ async function checkRetiredSetNames(prisma: PrismaClient) {
 //     Capsules". The wiki's Cat Release Order says they're 13th Anniversary
 //     rewards (Cat Guide / Event Poster), not the 9th anniversary gacha
 //     (reported by shroomp 2026-10-28; confirmed by Ryan 2026-11-17).
+//   - #7 Lizard Cat (Normal, Empire of Cats unlock) carried "Summer Break Cats" since
+//     the earliest family-clustering runs. Its wiki page and the Cat Release Order both
+//     say Empire of Cats; the Summer Break Cats gacha page doesn't list it (audit 2026-12-29).
+//   - #673 Cheetah Cat is unobtainable (wiki {{Unobtainable}}, Release Order "Unobtainable")
+//     but carried home set "Epic Fest", which also pulled in "Super Fest"; the EPICFEST
+//     page doesn't list it (audit 2026-12-29). Clearing the setName here also keeps
+//     syncSetMembershipBanner("Super Fest") from re-adding it.
 const BANNER_EXCLUSIONS: Record<number, string[]> = {
+  7: ["Summer Break Cats", "Summer Break Capsules"],
+  673: ["Epic Fest", "Super Fest"],
   834: ["9th Anniversary Special Capsules"],
   835: ["9th Anniversary Special Capsules"],
 };

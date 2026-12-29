@@ -149,6 +149,7 @@ export async function syncBannersFromPageRosterAgreement(prisma: any, mirrorDir:
   const units: any[] = await prisma.unit.findMany({
     select: { unitNumber: true, name: true, category: true, setName: true, banners: true, excludeFromCollection: true },
   });
+  const dedicatedCores = new Set([...DEDICATED_BANNERS].map(coreLabel));
   const labels = new Set<string>(units.flatMap((u) => u.banners ?? []));
   const labelByCore = new Map<string, string>([...labels].map((l) => [coreLabel(l), l]));
   const roster = new Map<string, Set<string>>();
@@ -169,7 +170,8 @@ export async function syncBannersFromPageRosterAgreement(prisma: any, mirrorDir:
       if (!roster.get(l)?.has(norm(u.name))) continue;
       const wikiName = l.replace(/\s*\((Event Gacha|Gacha Event)\)\s*$/i, "");
       const label = WIKI_LABEL_ALIASES[wikiName] ?? labelByCore.get(coreLabel(l)) ?? wikiName;
-      if (DEDICATED_BANNERS.has(label) || (u.banners ?? []).includes(label)) continue;
+      // Compare by core name too: the wiki's "UBERFEST" is our dedicated "Uber Fest".
+      if (DEDICATED_BANNERS.has(label) || dedicatedCores.has(coreLabel(label)) || (u.banners ?? []).includes(label)) continue;
       if (!pending.has(u.unitNumber)) pending.set(u.unitNumber, new Set());
       pending.get(u.unitNumber)!.add(label);
       log.push(`#${u.unitNumber} ${u.name} + "${label}" (its page links [[${l}]], which lists it)`);

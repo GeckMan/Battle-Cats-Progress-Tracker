@@ -167,6 +167,13 @@ export async function syncSetNamesFromWikiMirror(prisma: any, mirrorDir: string 
         rosterOf.set(norm(n), [...(rosterOf.get(norm(n)) ?? []), f.replace(/\.wikitext$/, "").replace(/_/g, " ")]);
   }
 
+  // The wiki spells some events differently from our labels ("UBERFEST" vs "Uber Fest").
+  // Reuse our existing label when the core name matches, so a unit never gets a second,
+  // differently-cased copy of a set (888_1 got "UBERFEST", then 10 Uber Fest units picked
+  // it up as a duplicate banner tag; audit 2026-12-29).
+  const labelByCore = new Map<string, string>();
+  for (const u of units) for (const l of [u.setName, ...(u.banners ?? [])]) if (l && !labelByCore.has(coreName(l))) labelByCore.set(coreName(l), l);
+
   // Per-unit agreed target.
   const target = new Map<number, string>();
   for (const { name, lines } of pairs) {
@@ -176,7 +183,8 @@ export async function syncSetNamesFromWikiMirror(prisma: any, mirrorDir: string 
     if (u.isCollab || SET_NAME_EXCEPTION_UNITS.has(u.unitNumber) || (u.setName && SET_NAME_EXCEPTION_SETS.has(u.setName))) continue;
     const kind = classify(lines[0]);
     if (kind !== "EVENT_CAPSULE" && kind !== "RARE_CAPSULE") continue;
-    const ev = lines[0].match(/^[^-–]+?\s[-–]\s(.+)$/)?.[1].replace(/\s*\(Removed\)\s*$/i, "").trim();
+    const evRaw = lines[0].match(/^[^-–]+?\s[-–]\s(.+)$/)?.[1].replace(/\s*\(Removed\)\s*$/i, "").trim();
+    const ev = evRaw ? labelByCore.get(coreName(evRaw)) ?? evRaw : evRaw;
     if (!ev || ev.includes("/") || /Seasonal Gacha Banners|gacha event/i.test(ev) || SET_NAME_EXCEPTION_SETS.has(ev)) continue;
     const second = [...(pageLinks.get(u.unitNumber) ?? []), ...(rosterOf.get(norm(u.name)) ?? [])];
     if (!second.some((l) => coreName(l) === coreName(ev))) continue; // only one wiki source names it
