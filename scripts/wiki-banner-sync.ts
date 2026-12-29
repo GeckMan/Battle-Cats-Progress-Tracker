@@ -187,3 +187,71 @@ export async function syncBannersFromPageRosterAgreement(prisma: any, mirrorDir:
   console.log(`  Page+roster banner agreement: ${pending.size} unit(s) updated`);
   return pending.size;
 }
+
+/* ── Rotating banners: exact membership from the wiki's current-lineup page ───────────────
+ * Best of the Best and NEO Best of the Best change lineup with game updates (16.0, EN
+ * 2026-12-08, swapped 12 units out and 12 in for each), and the wiki page for each shows
+ * the most recent lineup. Everything else in the sync only ADDS banner tags, so the
+ * rotation never removed anyone and the site kept showing the old lineups. For these two
+ * labels the wiki page is authoritative: units listed get the tag, units not listed lose
+ * it — except a unit whose HOME set (setName) is that banner (e.g. Eternis the Voyager,
+ * Good-Luck Ebisu), which keeps it so it isn't left with no banner at all.
+ * Only applied when the page parses cleanly (>= 8 names, >= 90% matched to units).
+ * Returns the labels it handled, so the GatyaDataSet drift report can skip them.
+ */
+export const ROTATING_BANNER_PAGES: Record<string, string> = {
+  "Best of the Best": "Best_of_the_Best_(Gacha_Event).wikitext",
+  "NEO Best of the Best": "NEO_Best_of_the_Best_(Gacha_Event).wikitext",
+};
+const MAX_ROTATION_CHANGES = 60;
+
+export async function syncRotatingBannersFromWiki(prisma: any, mirrorDir: string | undefined): Promise<Set<string>> {
+  const handled = new Set<string>();
+  const pagesDir = mirrorDir ? join(mirrorDir, "pages") : "";
+  if (!mirrorDir || !existsSync(pagesDir)) return handled;
+  const units: any[] = await prisma.unit.findMany({
+    select: { unitNumber: true, name: true, setName: true, banners: true, excludeFromCollection: true },
+  });
+  const byName = new Map<string, any[]>();
+  for (const u of units) byName.set(norm(u.name), [...(byName.get(norm(u.name)) ?? []), u]);
+  const byNum = new Map<number, any>(units.map((u) => [u.unitNumber, u]));
+  const banners = new Map<number, Set<string>>(units.map((u) => [u.unitNumber, new Set<string>(u.banners ?? [])]));
+  const changed = new Set<number>();
+  const log: string[] = [];
+
+  for (const [label, file] of Object.entries(ROTATING_BANNER_PAGES)) {
+    const f = join(pagesDir, file);
+    if (!existsSync(f)) { console.log(`  ℹ ${label}: wiki page not in mirror — leaving as is`); continue; }
+    const names = [...new Set(exclusiveNames(readFileSync(f, "utf8")))];
+    const resolved = names.map((n) => byName.get(norm(n))).filter((c) => c?.length === 1).map((c) => c![0]);
+    if (names.length < 8 || resolved.length / names.length < 0.9) {
+      console.log(`  ℹ ${label}: wiki lineup didn't parse cleanly (${resolved.length}/${names.length} names matched) — leaving as is`);
+      continue;
+    }
+    const wanted = new Set(resolved.filter((u) => !u.excludeFromCollection).map((u) => u.unitNumber));
+    const added: string[] = [];
+    const removed: string[] = [];
+    for (const u of units) {
+      const set = banners.get(u.unitNumber)!;
+      const has = set.has(label);
+      if (wanted.has(u.unitNumber) && !has) { set.add(label); changed.add(u.unitNumber); added.push(u.name); }
+      if (!wanted.has(u.unitNumber) && has && u.setName !== label) { set.delete(label); changed.add(u.unitNumber); removed.push(u.name); }
+    }
+    handled.add(label);
+    if (added.length || removed.length) {
+      log.push(`  ✓ ${label} now matches the wiki's current lineup (${wanted.size} units): +${added.length} [${added.join(", ")}] −${removed.length} [${removed.join(", ")}]`);
+    } else {
+      log.push(`  ${label}: matches the wiki's current lineup (${wanted.size} units)`);
+    }
+  }
+  if (changed.size > MAX_ROTATION_CHANGES) {
+    console.log(`  ⚠ ${changed.size} rotating-banner changes (> ${MAX_ROTATION_CHANGES}) — applying none; check the wiki pages/parser`);
+    return new Set();
+  }
+  for (const n of changed) {
+    await prisma.unit.update({ where: { unitNumber: n }, data: { banners: [...banners.get(n)!] } });
+  }
+  for (const l of log) console.log(l);
+  void byNum;
+  return handled;
+}

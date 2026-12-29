@@ -138,6 +138,67 @@ async function fetchDiscordMessages(since: Date): Promise<DigestMessage[]> {
   return collected;
 }
 
+/**
+ * Discord FORUM posts (2026-12-29). The bug tracker moved to a forum channel, whose
+ * posts are threads, so the channel-messages fetch above never saw them (Setredid's
+ * "Wrong ZL stages" post was missed). Finds every forum channel in the same server,
+ * then reads messages since `since` from each active or recently archived thread,
+ * prefixed with the post title. Best-effort: any permission error just skips.
+ */
+async function fetchDiscordForumPosts(since: Date): Promise<DigestMessage[]> {
+  const token = process.env.DISCORD_BOT_TOKEN;
+  const channelId = process.env.DISCORD_CHANNEL_ID;
+  if (!token || !channelId) return [];
+  const api = async (path: string) => {
+    const res = await fetch(`https://discord.com/api/v10${path}`, { headers: { Authorization: `Bot ${token}` } });
+    if (!res.ok) throw new Error(`${res.status} ${res.statusText} on ${path}`);
+    return res.json();
+  };
+  const out: DigestMessage[] = [];
+  try {
+    const channel = await api(`/channels/${channelId}`);
+    const guildId = channel.guild_id;
+    if (!guildId) return [];
+    const channels: any[] = await api(`/guilds/${guildId}/channels`);
+    const forumIds = new Set(channels.filter((c) => c.type === 15).map((c) => c.id)); // 15 = GUILD_FORUM
+    if (!forumIds.size) return [];
+
+    const threads = new Map<string, any>();
+    const active = await api(`/guilds/${guildId}/threads/active`).catch(() => ({ threads: [] }));
+    for (const t of active.threads ?? []) if (forumIds.has(t.parent_id)) threads.set(t.id, t);
+    for (const fid of forumIds) {
+      const archived = await api(`/channels/${fid}/threads/archived/public?limit=50`).catch(() => ({ threads: [] }));
+      for (const t of archived.threads ?? []) threads.set(t.id, t);
+    }
+
+    for (const t of [...threads.values()].slice(0, 60)) {
+      const lastActive = new Date(t.thread_metadata?.archive_timestamp ?? 0);
+      // skip threads with nothing recent (archive_timestamp ~ last activity for archived ones)
+      if (t.thread_metadata?.archived && lastActive < since) continue;
+      const msgs: any[] = await api(`/channels/${t.id}/messages?limit=100`).catch(() => []);
+      for (const m of msgs) {
+        const createdAt = new Date(m.timestamp);
+        if (createdAt < since || m.author?.bot) continue;
+        let content: string = m.content || "";
+        if (Array.isArray(m.attachments) && m.attachments.length > 0) {
+          content = `${content} [attachment: ${m.attachments.map((a: any) => a.filename).join(", ")}]`.trim();
+        }
+        if (!content) continue;
+        out.push({
+          source: "Discord",
+          author: m.author?.global_name || m.author?.username || "unknown",
+          createdAt,
+          content: `[Forum: ${t.name}] ${content}`,
+        });
+      }
+    }
+    console.log(`  Discord forums: ${forumIds.size} forum channel(s), ${threads.size} thread(s) checked, ${out.length} message(s) since cutoff`);
+  } catch (e) {
+    console.log(`  ⚠ Discord forum fetch skipped: ${(e as Error).message}`);
+  }
+  return out;
+}
+
 async function main() {
   const since = lastDigestCutoff();
 
@@ -155,7 +216,7 @@ async function main() {
   }));
 
   console.log("Fetching Discord channel history...");
-  const discordMessages = await fetchDiscordMessages(since);
+  const discordMessages = [...(await fetchDiscordMessages(since)), ...(await fetchDiscordForumPosts(since))];
   console.log(`  Got ${discordMessages.length} Discord message(s) since ${since.toISOString()}`);
 
   const messages = [...siteDigestMessages, ...discordMessages].sort(

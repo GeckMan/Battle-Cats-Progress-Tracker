@@ -51,7 +51,7 @@ import "dotenv/config";
 import { execSync } from "child_process";
 import { wikiFetch } from "./wiki-access.ts";
 import { syncUnitsFromWikiMirror, hideUnreleasedEventUnits } from "./wiki-unit-sync.ts";
-import { syncGachaBannersFromWikiMirror, syncBannersFromPageRosterAgreement } from "./wiki-banner-sync.ts";
+import { syncGachaBannersFromWikiMirror, syncBannersFromPageRosterAgreement, syncRotatingBannersFromWiki } from "./wiki-banner-sync.ts";
 import { syncFormNamesFromWikiMirror } from "./wiki-form-sync.ts";
 import { wikiReleasedZeroLegends } from "./wiki-legend-sync.ts";
 import { syncSourcesFromReleaseOrderMirror, syncSetNamesFromWikiMirror } from "./wiki-release-order-sync.ts";
@@ -294,17 +294,23 @@ async function main() {
     // Additive banner membership from the wiki's per-banner exclusive rosters
     // (see wiki-banner-sync.ts). Before backfill/enforce/prune so the existing
     // deterministic rules below still have the last word.
+    let wikiRotatingBanners = new Set<string>();
     console.log("\n── Wiki-driven banner membership ──");
     await syncGachaBannersFromWikiMirror(prisma, process.env.WIKI_MIRROR_DIR);
     await syncBannersFromPageRosterAgreement(prisma, process.env.WIKI_MIRROR_DIR);
     await backfillBannersFromSetName(prisma);
     await enforceBannerExclusions(prisma);
     await syncSetMembershipBanner(prisma, "Super Fest", SUPERFEST_INCLUDED_SETNAMES);
-    await syncNeoBestOfTheBestBanner(prisma);
+    // Best of the Best / NEO Best of the Best follow the wiki's current-lineup page
+    // exactly (adds AND removes) — 16.0's Dec 8 rotation went unnoticed because the
+    // old logic only ever added (see wiki-banner-sync.ts). Falls back to the old
+    // named-list NEO tagging if the mirror is unavailable.
+    wikiRotatingBanners = await syncRotatingBannersFromWiki(prisma, process.env.WIKI_MIRROR_DIR);
+    if (!wikiRotatingBanners.has("NEO Best of the Best")) await syncNeoBestOfTheBestBanner(prisma);
     await pruneBasePoolFromSpecialGachas(prisma);
     await checkRetiredSetNames(prisma);
     await checkSeasonalFestMembership(prisma);
-    await reportEvergreenBannerRosterDrift(prisma, dataLocal, bcuNames);
+    await reportEvergreenBannerRosterDrift(prisma, dataLocal, bcuNames, wikiRotatingBanners);
 
     // Backstop: catches units whose setName/banners already say "Collab"
     // (often via family-propagation from a sibling's row, not their own)
@@ -1985,7 +1991,7 @@ const EVERGREEN_ROSTER_BANNERS = new Set([
   "Best of the Best Milestone Edition",
 ]);
 
-async function reportEvergreenBannerRosterDrift(prisma: PrismaClient, dataLocal: string, bcuNames: BcuGachaNames | null) {
+async function reportEvergreenBannerRosterDrift(prisma: PrismaClient, dataLocal: string, bcuNames: BcuGachaNames | null, handledByWiki: Set<string> = new Set()) {
   // banner name -> unit ids from the newest matching row in each file
   const expected = new Map<string, Set<number>>();
   for (const file of GATYA_SET_FILES) {
@@ -2013,7 +2019,7 @@ async function reportEvergreenBannerRosterDrift(prisma: PrismaClient, dataLocal:
         console.log(`    [probe] ${file} row ${row.rawLineIndex}: ${row.unitIds.length} ids, label "${row.label}", name "${name ?? ""}"`);
       }
       if (/ALL/i.test(row.label)) continue;
-      if (!name || !EVERGREEN_ROSTER_BANNERS.has(name)) continue;
+      if (!name || !EVERGREEN_ROSTER_BANNERS.has(name) || handledByWiki.has(name)) continue;
       const prev = newestPerBanner.get(name);
       if (!prev || row.rawLineIndex > prev.rawLineIndex) {
         newestPerBanner.set(name, { unitIds: row.unitIds, rawLineIndex: row.rawLineIndex });
@@ -3105,9 +3111,19 @@ async function checkUnitNameSanity(prisma: PrismaClient) {
     orderBy: { unitNumber: "asc" },
   });
 
-  const suspicious = units.filter(
+  const flagged = units.filter(
     (u: any) => NON_ENGLISH_CHAR_RE.test(u.name) || RAW_ID_PLACEHOLDER_RE.test(u.name.trim())
   );
+  // BCData ships upcoming units with raw placeholder names ("888_1") before they're
+  // released; at the very top of the roster (every unit above is also a placeholder)
+  // that's expected, not a bug, and /api/units already hides such names. Log those
+  // as informational so they don't turn every sync red until the next update.
+  const maxNamed = Math.max(0, ...units.filter((u: any) => !flagged.includes(u)).map((u: any) => u.unitNumber));
+  const upcoming = flagged.filter((u: any) => RAW_ID_PLACEHOLDER_RE.test(u.name.trim()) && u.unitNumber > maxNamed);
+  if (upcoming.length) {
+    console.log(`  ℹ ${upcoming.length} upcoming unit(s) still have BCData placeholder names (not released yet; hidden on the Units page): ${upcoming.map((u: any) => `${u.name} (#${u.unitNumber})`).join(", ")}`);
+  }
+  const suspicious = flagged.filter((u: any) => !upcoming.includes(u));
 
   if (suspicious.length === 0) {
     console.log("  Unit name sanity: OK (no untranslated-looking or raw-placeholder names found)");
@@ -3997,6 +4013,14 @@ const ZL_KNOWN_NAMES: string[] = [
   "Bento Region",
   "Haute Horror",
   "Yandere Chemistry",
+  // 36-38: Version 15.7 (EN 2026-10-27) and 16.0 (EN 2026-12-08), confirmed by the
+  // wiki's Legend Stages page + their own pages, and present in BCData 16.0.0's
+  // Map_Name.csv. Players reported them missing 2026-12-18 (cliff, Setredid):
+  // they'd been live from the wiki step, then dropped once BCData had the names
+  // (see wiki-legend-sync / the forward scan comment).
+  "Six Flans",
+  "Noodle Nirvana",
+  "Boogie Boroughs",
 ];
 
 // Max ZL subchapters before we stop scanning for new ones
@@ -4355,7 +4379,10 @@ async function syncLegendStages(prisma: PrismaClient, dataLocal: string, resLoca
   // (BCData lags new versions — see wiki-legend-sync.ts). Same shape as known ones.
   for (const z of wikiReleasedZeroLegends(process.env.WIKI_MIRROR_DIR)) {
     if (z.n <= ZL_KNOWN_NAMES.length || zlNameSet.has(z.name)) continue;
-    if (allNames.includes(z.name)) continue; // BCData has it now; the forward scan/known list handles it
+    // (A previous version skipped chapters BCData's Map_Name.csv already listed,
+    // assuming the forward scan would take over — but that scan only LOGS
+    // candidates, so Six Flans / Noodle Nirvana dropped off the site in December.
+    // A wiki-confirmed, EN-released chapter is always included.)
     subchapters.push({ sortOrder: z.n - 1, name: z.name, sagaName: "Zero Legends", maxCrowns: getZlMaxCrowns(z.n, z.name, wikiCrownMap) });
     zlNameSet.add(z.name);
     zlFound++;
@@ -4521,13 +4548,26 @@ async function syncLegendStages(prisma: PrismaClient, dataLocal: string, resLoca
       }
     }
     if (toDelete.length > 0) {
-      console.log(`  Cleaning up ${toDelete.length} stale subchapters (keeping ${allExisting.length - toDelete.length})`);
-      await (prisma as any).userLegendProgress.deleteMany({
-        where: { subchapterId: { in: toDelete } },
+      // Never delete a subchapter players have progress on (2026-12-29): this used
+      // to wipe their crowns along with it, which is how progress on Zero Legends
+      // 36-37 was lost when those chapters briefly fell out of the list. Keep such
+      // rows and flag them; a confirmed removal can be done by migration.
+      const withProgress = await (prisma as any).userLegendProgress.findMany({
+        where: { subchapterId: { in: toDelete }, crownMax: { not: null } },
+        select: { subchapterId: true },
+        distinct: ["subchapterId"],
       });
-      await (prisma as any).legendSubchapter.deleteMany({
-        where: { id: { in: toDelete } },
-      });
+      const keep = new Set(withProgress.map((r: any) => r.subchapterId));
+      const safe = toDelete.filter((id) => !keep.has(id));
+      if (keep.size > 0) {
+        console.log(`  ⚠ ${keep.size} stale-looking subchapter(s) still have player progress — kept, not deleted (confirm and remove by migration if they're really gone)`);
+        reviewWarningCount += keep.size;
+      }
+      if (safe.length > 0) {
+        console.log(`  Cleaning up ${safe.length} stale subchapters with no player progress (keeping ${allExisting.length - safe.length})`);
+        await (prisma as any).userLegendProgress.deleteMany({ where: { subchapterId: { in: safe } } });
+        await (prisma as any).legendSubchapter.deleteMany({ where: { id: { in: safe } } });
+      }
     } else {
       console.log("  No stale subchapters to clean up");
     }
