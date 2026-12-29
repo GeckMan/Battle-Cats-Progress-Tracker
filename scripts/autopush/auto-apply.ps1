@@ -24,18 +24,51 @@ $Failed   = Join-Path $Repo '_failed'
 $Blocked  = Join-Path $Pending 'BLOCKED.txt'
 $LogFile  = Join-Path $PSScriptRoot 'auto-apply.log'
 $LockFile = Join-Path $PSScriptRoot 'auto-apply.running'
+$StateFile = Join-Path $PSScriptRoot 'auto-apply.state'
 
 function Log([string]$msg) {
   $line = '{0}  {1}' -f (Get-Date -Format 'yyyy-MM-dd HH:mm:ss'), $msg
   Add-Content -Path $LogFile -Value $line -Encoding UTF8
 }
 
+# Nothing a child process does may wait for input: no pager, no credential prompt,
+# no npm "ok to proceed?" question. Any of those would hang a hidden run forever.
+$env:GIT_PAGER = 'cat'
+$env:GIT_TERMINAL_PROMPT = '0'
+$env:CI = '1'
+$env:npm_config_yes = 'true'
+
+# Runs a program with stdin closed, output captured, and a time limit (the whole
+# process tree is killed if it runs over). The first version piped npx.cmd's output
+# through PowerShell and hung on the TypeScript check from a hidden window.
 $script:Out = ''
-function Run([string]$exe, [string[]]$argv) {
-  $lines = & $exe @argv 2>&1 | ForEach-Object { "$_" }
-  $script:Out = ($lines -join "`r`n")
-  return ($LASTEXITCODE -eq 0)
+function Run([string]$exe, [string[]]$argv, [int]$timeoutSec = 300) {
+  $psi = New-Object System.Diagnostics.ProcessStartInfo
+  $psi.FileName = $exe
+  $psi.Arguments = (($argv | ForEach-Object { if ($_ -match '[\s"]') { '"' + ($_ -replace '"', '\"') + '"' } else { $_ } }) -join ' ')
+  $psi.WorkingDirectory = $Repo
+  $psi.UseShellExecute = $false
+  $psi.CreateNoWindow = $true
+  $psi.RedirectStandardInput = $true
+  $psi.RedirectStandardOutput = $true
+  $psi.RedirectStandardError = $true
+  $p = [System.Diagnostics.Process]::Start($psi)
+  $p.StandardInput.Close()
+  $o = $p.StandardOutput.ReadToEndAsync()
+  $e = $p.StandardError.ReadToEndAsync()
+  if (-not $p.WaitForExit($timeoutSec * 1000)) {
+    & taskkill.exe /T /F /PID $p.Id 2>&1 | Out-Null
+    $script:Out = "$exe timed out after $timeoutSec s"
+    return $false
+  }
+  $p.WaitForExit()
+  # On success keep stdout only (callers parse it: branch name, commit counts);
+  # on failure include stderr too, since that's where the reason usually is.
+  if ($p.ExitCode -eq 0) { $script:Out = $o.Result.Trim(); return $true }
+  $script:Out = ($o.Result + "`r`n" + $e.Result).Trim()
+  return $false
 }
+
 # Named G, not Git: PowerShell names are case-insensitive and functions win over
 # programs, so a function called Git would call itself instead of git.exe.
 function G([string[]]$argv) { return (Run 'git.exe' $argv) }
@@ -78,6 +111,20 @@ try {
     Log 'aborted a leftover git am session'
   }
 
+  # A previous run died mid-way (killed, PC shut down)? It may have left patches applied
+  # locally but not pushed. Roll back to where it started so this run starts clean.
+  if (Test-Path $StateFile) {
+    $prev = (Get-Content $StateFile -Raw).Trim()
+    G @('fetch', 'origin', 'main') | Out-Null
+    G @('rev-parse', 'origin/main') | Out-Null
+    $remote = $script:Out.Trim()
+    if ($prev -and $remote -eq $prev -and (G @('merge-base', '--is-ancestor', $prev, 'HEAD'))) {
+      G @('reset', '--hard', $prev) | Out-Null
+      Log "recovered from an interrupted run: reset to $prev"
+    }
+    Remove-Item $StateFile -Force
+  }
+
   G @('rev-parse', '--abbrev-ref', 'HEAD') | Out-Null
   $branch = $script:Out.Trim()
   if ($branch -ne 'main') { Block "you're on branch '$branch', not main"; exit 0 }
@@ -93,11 +140,12 @@ try {
   if (Test-Path $Blocked) { Remove-Item $Blocked -Force }
   if (-not (Test-Path (Join-Path $Repo 'node_modules'))) {
     Log 'node_modules missing, running npm install'
-    if (-not (Run 'npm.cmd' @('install'))) { Block "npm install failed: $($script:Out)"; exit 0 }
+    if (-not (Run 'cmd.exe' @('/c', 'npm', 'install') 900)) { Block "npm install failed: $($script:Out)"; exit 0 }
   }
 
   G @('rev-parse', 'HEAD') | Out-Null
   $start = $script:Out.Trim()
+  Set-Content -Path $StateFile -Value $start -Encoding ASCII
   $ok = @()
 
   foreach ($p in $patches) {
@@ -121,9 +169,9 @@ try {
     }
 
     G @('diff', '--name-only', $before, 'HEAD') | Out-Null
-    if ($script:Out -match '(^|\n)package(-lock)?\.json') { Run 'npm.cmd' @('install') | Out-Null }
+    if ($script:Out -match '(^|\n)package(-lock)?\.json') { Run 'cmd.exe' @('/c', 'npm', 'install') 900 | Out-Null }
 
-    if (-not (Run 'npx.cmd' @('tsc', '--noEmit'))) {
+    if (-not (Run 'node.exe' @('node_modules\typescript\bin\tsc', '--noEmit') 600)) {
       $why = $script:Out
       G @('reset', '--hard', $before) | Out-Null
       MoveTo $p $Failed "npx tsc --noEmit failed:`r`n$why"
@@ -158,5 +206,6 @@ catch {
   Log "ERROR: $($_.Exception.Message)"
 }
 finally {
+  Remove-Item $StateFile -Force -ErrorAction SilentlyContinue
   Remove-Item $LockFile -Force -ErrorAction SilentlyContinue
 }
