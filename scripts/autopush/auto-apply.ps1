@@ -36,7 +36,9 @@ function Run([string]$exe, [string[]]$argv) {
   $script:Out = ($lines -join "`r`n")
   return ($LASTEXITCODE -eq 0)
 }
-function Git([string[]]$argv) { return (Run 'git' $argv) }
+# Named G, not Git: PowerShell names are case-insensitive and functions win over
+# programs, so a function called Git would call itself instead of git.exe.
+function G([string[]]$argv) { return (Run 'git.exe' $argv) }
 
 function Block([string]$why) {
   Log "BLOCKED: $why"
@@ -72,75 +74,82 @@ try {
       ForEach-Object { Remove-Item $_.FullName -Force; Log "removed stale $($_.Name)" }
   }
   if (Test-Path (Join-Path $Repo '.git\rebase-apply')) {
-    Git @('am', '--abort') | Out-Null
+    G @('am', '--abort') | Out-Null
     Log 'aborted a leftover git am session'
   }
 
-  Git @('rev-parse', '--abbrev-ref', 'HEAD') | Out-Null
+  G @('rev-parse', '--abbrev-ref', 'HEAD') | Out-Null
   $branch = $script:Out.Trim()
   if ($branch -ne 'main') { Block "you're on branch '$branch', not main"; exit 0 }
 
-  Git @('status', '--porcelain', '--untracked-files=no') | Out-Null
+  G @('status', '--porcelain', '--untracked-files=no') | Out-Null
   if ($script:Out.Trim()) { Block "uncommitted changes to tracked files:`r`n$($script:Out)"; exit 0 }
 
-  if (-not (Git @('fetch', 'origin', 'main'))) { Log "fetch failed, will retry: $($script:Out)"; exit 0 }
-  Git @('rev-list', '--count', 'origin/main..HEAD') | Out-Null
+  if (-not (G @('fetch', 'origin', 'main'))) { Log "fetch failed, will retry: $($script:Out)"; exit 0 }
+  G @('rev-list', '--count', 'origin/main..HEAD') | Out-Null
   if ([int]$script:Out.Trim() -gt 0) { Block "you have $($script:Out.Trim()) local commit(s) not on GitHub yet; push or drop them"; exit 0 }
-  if (-not (Git @('merge', '--ff-only', 'origin/main'))) { Block "couldn't fast-forward to origin/main: $($script:Out)"; exit 0 }
+  if (-not (G @('merge', '--ff-only', 'origin/main'))) { Block "couldn't fast-forward to origin/main: $($script:Out)"; exit 0 }
 
   if (Test-Path $Blocked) { Remove-Item $Blocked -Force }
   if (-not (Test-Path (Join-Path $Repo 'node_modules'))) {
     Log 'node_modules missing, running npm install'
-    if (-not (Run 'npm' @('install'))) { Block "npm install failed: $($script:Out)"; exit 0 }
+    if (-not (Run 'npm.cmd' @('install'))) { Block "npm install failed: $($script:Out)"; exit 0 }
   }
 
-  Git @('rev-parse', 'HEAD') | Out-Null
+  G @('rev-parse', 'HEAD') | Out-Null
   $start = $script:Out.Trim()
   $ok = @()
 
   foreach ($p in $patches) {
-    Git @('rev-parse', 'HEAD') | Out-Null
+    G @('rev-parse', 'HEAD') | Out-Null
     $before = $script:Out.Trim()
 
-    if (-not (Git @('am', '--keep-cr', '--3way', $p.FullName))) {
+    # Already on main (e.g. applied by hand)? File it as applied, don't fail it.
+    if (G @('apply', '--check', '--reverse', $p.FullName)) {
+      MoveTo $p (Join-Path $Applied (Get-Date -Format 'yyyy-MM-dd')) 'already on main when auto-apply saw it'
+      Log "already applied, filed: $($p.Name)"
+      continue
+    }
+
+    if (-not (G @('am', '--keep-cr', '--3way', $p.FullName))) {
       $why = $script:Out
-      Git @('am', '--abort') | Out-Null
-      Git @('reset', '--hard', $before) | Out-Null
+      G @('am', '--abort') | Out-Null
+      G @('reset', '--hard', $before) | Out-Null
       MoveTo $p $Failed "git am failed:`r`n$why"
       Log "FAILED (doesn't apply): $($p.Name)"
       continue
     }
 
-    Git @('diff', '--name-only', $before, 'HEAD') | Out-Null
-    if ($script:Out -match '(^|\n)package(-lock)?\.json') { Run 'npm' @('install') | Out-Null }
+    G @('diff', '--name-only', $before, 'HEAD') | Out-Null
+    if ($script:Out -match '(^|\n)package(-lock)?\.json') { Run 'npm.cmd' @('install') | Out-Null }
 
-    if (-not (Run 'npx' @('tsc', '--noEmit'))) {
+    if (-not (Run 'npx.cmd' @('tsc', '--noEmit'))) {
       $why = $script:Out
-      Git @('reset', '--hard', $before) | Out-Null
+      G @('reset', '--hard', $before) | Out-Null
       MoveTo $p $Failed "npx tsc --noEmit failed:`r`n$why"
       Log "FAILED (TypeScript errors): $($p.Name)"
       continue
     }
 
-    Git @('log', '-1', '--format=%h %s') | Out-Null
+    G @('log', '-1', '--format=%h %s') | Out-Null
     Log "applied: $($p.Name) -> $($script:Out.Trim())"
     $ok += $p
   }
 
   if ($ok.Count -eq 0) { Log 'nothing passed, nothing pushed'; exit 0 }
 
-  if (-not (Git @('push', 'origin', 'main'))) {
+  if (-not (G @('push', 'origin', 'main'))) {
     $why = $script:Out
-    Git @('reset', '--hard', $start) | Out-Null
+    G @('reset', '--hard', $start) | Out-Null
     Log "PUSH FAILED, rolled back; patches stay in _pending for the next run: $why"
     exit 0
   }
   Log "pushed $($ok.Count) patch(es)"
 
   # Neon cold-start retry (see CLAUDE.md).
-  Git @('commit', '--allow-empty', '-m', 'chore: retrigger deploy (Neon cold start)') | Out-Null
-  if (Git @('push', 'origin', 'main')) { Log 'pushed Neon retry commit' }
-  else { Git @('reset', '--hard', 'HEAD~1') | Out-Null; Log "retry commit push failed (harmless): $($script:Out)" }
+  G @('commit', '--allow-empty', '-m', 'chore: retrigger deploy (Neon cold start)') | Out-Null
+  if (G @('push', 'origin', 'main')) { Log 'pushed Neon retry commit' }
+  else { G @('reset', '--hard', 'HEAD~1') | Out-Null; Log "retry commit push failed (harmless): $($script:Out)" }
 
   $day = Join-Path $Applied (Get-Date -Format 'yyyy-MM-dd')
   foreach ($p in $ok) { MoveTo $p $day $null }
