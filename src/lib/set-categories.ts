@@ -63,6 +63,9 @@ const TICKET_GACHA_SETS = new Set<string>([
   "The Almighties",
   "Frontline Assault Iron Legion",
   "Nature's Guardians Elemental Pixies",
+  // Permanent named Uber set like the ones above (not a collab); shroomp asked
+  // for it to sit with them instead of under "Other" (2026-12-02).
+  "Girls & Monsters: Angels of Terror",
 ]);
 
 const ANNIVERSARY_SETS = new Set<string>([

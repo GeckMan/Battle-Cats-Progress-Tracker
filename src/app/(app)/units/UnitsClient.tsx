@@ -128,6 +128,11 @@ const SOURCE_LABELS: Record<string, string> = {
 };
 
 
+/** Banners a unit appears in besides its home set (base pool left out: it says nothing extra). */
+function otherBanners(unit: { setName: string | null; banners?: string[] }): string[] {
+  return (unit.banners ?? []).filter((b) => b !== unit.setName && b !== "Rare Cat Capsule");
+}
+
 /* ── Form badge colors ─────────────────────────────────────────────────── */
 
 // NF white / EF yellow / TF red / UF purple — this map used to lag behind
@@ -262,13 +267,18 @@ function UnitDetailPanel({
         <PretextAccordion
           title="How to Obtain"
           defaultOpen
-          textContent={`${SOURCE_LABELS[unit.source ?? ""] ?? unit.source ?? "Unknown"}${unit.setName ? " " + unit.setName : ""}`}
+          textContent={`${SOURCE_LABELS[unit.source ?? ""] ?? unit.source ?? "Unknown"}${unit.setName ? " " + unit.setName : ""}${otherBanners(unit).length ? " Also in: " + otherBanners(unit).join(", ") : ""}`}
           lineHeight={21}
           extraHeight={4}
         >
           <div className="pt-1">
             <p className="text-sm text-gray-300">{SOURCE_LABELS[unit.source ?? ""] ?? unit.source ?? "Unknown"}</p>
             {unit.setName && <p className="text-xs text-gray-500 mt-0.5">{unit.setName}</p>}
+            {/* Every other banner it can be pulled from (shroomp, 2026-12-02: units in
+                several banners, like the Brainwashed cats, only showed one). */}
+            {otherBanners(unit).length > 0 && (
+              <p className="text-xs text-gray-500 mt-1">Also in: {otherBanners(unit).join(", ")}</p>
+            )}
           </div>
         </PretextAccordion>
 
