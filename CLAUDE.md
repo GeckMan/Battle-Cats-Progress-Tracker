@@ -10,19 +10,22 @@ A Battle Cats game progress tracker built with Next.js 16, React 19, TypeScript,
 2. Run `npx tsc --noEmit` to verify TypeScript compiles
 3. `git add` the relevant files (quote paths with parentheses like `"src/app/(app)/..."`)
 4. `git commit` with conventional commit style (`feat:`, `fix:`, `refactor:`, etc.)
-5. `sh scripts/safe-push.sh` — Vercel auto-deploys from GitHub on push. **Use this script, not bare `git push origin main`, from the sandbox.** Plain pushes fail there with "remote end hung up unexpectedly / unexpected disconnect while reading sideband packet": GitHub redirects the repo URL, git 2.34 drops the token embedded in the remote URL across the redirect, and the receive-pack POST gets HTTP 401 (reads still work since the repo is public). The script sends the token as an explicit Authorization header instead (read from the origin URL, never printed) and then verifies via `git ls-remote` that origin/main equals local HEAD. (An earlier note here claimed those errors were harmless false alarms — wrong; they were real failures, and the commits that "landed" were pushed by Ryan from his own machine.)
+5. Hand the commit off as a patch (the sandbox can't push: Cowork policy allows only clone/fetch from GitHub):
+   - Work in a fresh clone at origin/main in the sandbox (e.g. `git clone https://github.com/GeckMan/Battle-Cats-Progress-Tracker work`), NOT in the mounted repo — Ryan's PC script runs git there.
+   - `git format-patch -1 -o <mounted repo>/_pending/` (or `-N` for N commits), then rename each file with a timestamp prefix, e.g. `20261229-1530-0001-fix-....patch`, so patches from different sessions apply in order.
+   - Test it: `git am --keep-cr` onto another fresh clone at origin/main must apply cleanly. Preserve CRLF in files that have it.
+   - **`_pending/`** = auto-push. Ryan's PC runs `scripts/autopush/auto-apply.ps1` every 5 minutes (Task Scheduler): `git am` → `npx tsc --noEmit` → `git push` → Neon retry commit → moves the patch to `_applied/<date>/`. Failures go to `_failed/` with a `.log` saying why.
+   - **`_review/`** = waits for Ryan. Use it for anything that deletes rows, touches player progress (crowns, medals earned, `User*Progress`), changes how a sync step decides things for many units, adds a new collab franchise, or where sources disagree. Tell Ryan what's there; he approves by moving the file into `_pending/`.
+   - Check the result next session: `scripts/autopush/auto-apply.log`, `_failed/`, and `_pending/BLOCKED.txt` (written when Ryan's repo isn't on a clean, up-to-date main).
+   - `scripts/safe-push.sh` is from when sandbox pushes worked; it no longer applies.
 
 The build script (`package.json`) runs: `prisma generate && prisma migrate deploy && next build`
 
 **Network limitations:** This sandbox cannot make outbound internet requests. That means `prisma generate`, `prisma migrate`, `npm install`, `vercel` CLI, and GitHub API calls do NOT work here. But `git push` does work, and Vercel runs the full build remotely. So the workflow is: write code → push → Vercel builds.
 
-**After every push, ALWAYS do this:**
-1. Push the code
-2. Immediately push a SECOND empty commit to handle Neon cold starts:
-   `git commit --allow-empty -m "chore: retrigger deploy (Neon cold start)" && git push origin main`
-   The Neon serverless database sleeps after inactivity. The first deploy wakes it, the second succeeds.
-3. Tell the user: "Pushed (with automatic retry for Neon cold starts). Vercel is building — check your dashboard or site in ~90s."
-4. This sandbox CANNOT reach battlecatsprogress.app or any Vercel/GitHub API to check build status. Do NOT try WebFetch, curl, or any HTTP client — they will all fail. Only `git push` works through the proxy.
+**Neon cold starts:** after every push, a SECOND empty commit is pushed (`chore: retrigger deploy (Neon cold start)`): the first deploy wakes the sleeping Neon DB, the second succeeds. The auto-apply script does this itself; don't put retry commits in patches.
+
+After handing off a patch, tell Ryan: "Queued in _pending — your PC will push it within ~5 minutes, then Vercel builds (~90s)." This sandbox can't reach battlecatsprogress.app or the Vercel/GitHub APIs to check build status; the `screenshots` and `site-data` branches show the result after deploy.
 
 ## Git Remote
 - GitHub: `GeckMan/Battle-Cats-Progress-Tracker`
@@ -104,9 +107,6 @@ Game data (units, legend stages, meow medals) is synced from [fieryhenry/BCData]
 - **Wiki mirror + wiki-driven sync (2026-11-17):** Miraheze allowlisted our GitHub runners (Phorge task, Jenny_on_Wiki). `Mirror wiki` (`scripts/pull-wiki-local.ts`) runs every other day and mirrors wikitext to the `wiki-data` branch — incremental via `list=recentchanges` (a few requests), full rescan monthly or with `FULL=1`. A successful mirror triggers `Sync BCData`, which then follows the wiki where it agrees with itself: adds EN-released units BCData lacks and hides early-shipped unreleased collab units (`wiki-unit-sync.ts`), form names (`wiki-form-sync.ts`), banner tags (`wiki-banner-sync.ts`), sources from the Cat Release Order and set names where 2+ wiki places agree, with exception lists (`wiki-release-order-sync.ts`), Zero Legends chapters (`wiki-legend-sync.ts`). `Site data export` then snapshots the game tables (no player data) to the `site-data` branch so the sandbox can read what the live site holds: `git fetch origin site-data`.
 
 To run manually: `npx tsx ./scripts/sync-bcdata.ts` (needs DATABASE_URL env var), then `npx tsx ./scripts/sync-medal-images.ts` to backfill any missing artwork.
-
-## Claude Bug Sweep (GitHub Action)
-`.github/workflows/claude-bug-sweep.yml` runs `anthropics/claude-code-action` right after every Chat Digest (and on manual dispatch). It follows `.github/claude/bug-sweep.md`: reads the newest digests, checks reports against `site-data` and `wiki-data`, auto-pushes confident fixes to main, opens PRs for risky ones, and writes `reports/bug-sweep-<date>.md` to `bug-digests`. Needs the `ANTHROPIC_API_KEY` repo secret. Before starting a fix in a Cowork session, read the latest bug-sweep report so you don't redo its work.
 
 ## Common Gotchas
 - Paths with parentheses need quoting in bash: `"src/app/(app)/layout.tsx"`

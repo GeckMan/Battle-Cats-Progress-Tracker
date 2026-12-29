@@ -30,3 +30,11 @@ Thumbs.db
 .env*.local
 
 wiki-data-local/
+
+# Claude patch hand-off (scripts/autopush)
+/_pending/
+/_review/
+/_applied/
+/_failed/
+scripts/autopush/auto-apply.log
+scripts/autopush/auto-apply.running
