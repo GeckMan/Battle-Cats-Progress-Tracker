@@ -3,32 +3,30 @@
  * wiki (the `wiki-data` branch), additively.
  *
  * Each wiki gacha page ("X (Gacha Event)", "... Capsules ...", "<Event>/Event Gacha")
- * lists the units EXCLUSIVE to that banner in {{GachaDescription|A|B|...}} and the
- * shared base filler pool in {{GachaList|...}}. Only the exclusive list is used here,
- * matching the rule that base Rare/Super Rare units are not tagged into special gachas.
+ * lists the units it features in {{GachaDescription|A|B|...}} and its shared pool in
+ * {{GachaList|...}}. Ryan's rule (2026-12-30): a unit a gacha's page lists is in that
+ * banner. Pool units count too, except base filler (in the pool of many pages) and
+ * base Rare/Super Rare units, which are never tagged into special gachas.
  *
- * The wiki's banner NAMES don't match our banner labels one-to-one (e.g. the River City
- * Ransom event is "Kunio-kun Collaboration" here), so instead of a hand-kept name map the
- * label is learned from our own data: if at least two-thirds (min 3) of a page's resolved units
- * already carry a banner label L (and L isn't the base "Rare Cat Capsule"), then L is that
- * page's label, and any listed unit missing L is given it.
+ * Page -> label: PAGE_LABELS for names that differ, else our existing label with the
+ * same core name, else the home set two-thirds of the listed units share.
  *
- * Deliberately ADDITIVE ONLY: the wiki shows a banner's CURRENT lineup (RoyalFest lesson,
- * 2026-10-20), so a unit absent from the page may simply have rotated out — those are
- * logged, never removed. Base-pool Rare/Super Rare units are skipped (the sync's own
- * pruneBasePoolFromSpecialGachas would just undo them). Capped per run.
+ * ADDITIVE: the wiki shows a banner's CURRENT lineup (RoyalFest lesson, 2026-10-20), so a
+ * unit absent from the page may simply have rotated out. Its tag is kept and recorded in
+ * pastBanners ("Previously in" on the site). Best of the Best / NEO are the exception:
+ * exact membership (syncRotatingBannersFromWiki). Capped per run.
  */
 import { existsSync, readdirSync, readFileSync } from "fs";
 import { join } from "path";
 import { norm, readUnitPages } from "./wiki-unit-sync.ts";
 
-const MAX_ADDS = 80;
+const MAX_ADDS = Number(process.env.WIKI_BANNER_MAX_ADDS ?? 80); // raised only for one-off backfills
 const BASE_POOL = "Rare Cat Capsule";
 // Cross-cutting seasonal/compilation banners with their OWN dedicated, allowlist-based rules in
 // sync-bcdata.ts. They must never be learned as a page's label: units already carrying one of
 // these tags made "Super Fest" win the vote for Best of the Best / Good Riddance / BusterFest
 // pages and the first run tagged 38 units wrongly (2026-11-17).
-const DEDICATED_BANNERS = new Set([BASE_POOL, "Super Fest", "Uber Fest", "Epic Fest", "RoyalFest", "NEO Best of the Best", "Best of the Best", "Superfest"]);
+const DEDICATED_BANNERS = new Set([BASE_POOL, "Super Fest", "Uber Fest", "Epic Fest", "RoyalFest", "Dynasty Fest", "NEO Best of the Best", "Best of the Best", "Superfest"]);
 
 /**
  * A gacha page describing a CURRENT banner lineup. Excludes the wiki's sub-pages:
@@ -47,8 +45,12 @@ export function isCurrentGachaPage(f: string): boolean {
 }
 
 function exclusiveNames(text: string): string[] {
+  return templateNames(text, "GachaDescription");
+}
+
+function templateNames(text: string, template: string): string[] {
   const out: string[] = [];
-  for (const m of text.matchAll(/\{\{GachaDescription\|([^}]*)\}\}/g)) {
+  for (const m of text.matchAll(new RegExp(`\\{\\{${template}\\|([^}]*)\\}\\}`, "g"))) {
     for (const part of m[1].split("|")) {
       const n = part.trim();
       if (n && !n.includes("=")) out.push(n);
@@ -56,6 +58,84 @@ function exclusiveNames(text: string): string[] {
   }
   return out;
 }
+
+/*
+ * Ryan's rule (2026-12-30): if a gacha's wiki page lists a unit, the unit is in that
+ * banner. The page is the source of truth for ADDING a tag; a tag the page no longer
+ * lists is kept (the unit was in an earlier run) and recorded in pastBanners so How to
+ * Obtain can say "Previously in" (see syncPastBannersFromWiki below).
+ *
+ * Pages whose name differs from our label, or several pages feeding one label. Dynasty
+ * Fest (Emperor Cat + seasonal units) and RoyalFest (Princess Cat + rotating selection +
+ * Legend Rares) are separate gachas; until 2026-12-30 we filed both under "RoyalFest".
+ */
+export const PAGE_LABELS: Record<string, string> = {
+  "SUPERFEST_(Gacha_Event)": "Super Fest",
+  "UBERFEST_(Gacha_Event)": "Uber Fest",
+  "EPICFEST_(Gacha_Event)": "Epic Fest",
+  "Dynasty_Fest_(Gacha_Event)": "Dynasty Fest",
+  "RoyalFest_(Gacha_Event)": "RoyalFest",
+  "The_Almighties_The_Majestic_Zeus_(Gacha_Event)": "The Almighties",
+  "BUSTERFEST_(Gacha_Event)": "Buster Fest",
+  "River_City_Clash_Capsules": "River City Clash Capsules",
+  "River_City_Clash_Capsules_Red_Team": "River City Clash Capsules",
+  "River_City_Clash_Capsules_White_Team": "River City Clash Capsules",
+  "River_City_Clash_Capsules_Dark_Team": "River City Clash Capsules",
+};
+// A unit in the {{GachaList}} (shared pool) of more pages than this is base filler (the
+// Ototo Corps engineers are in 11), not something that banner features.
+const LIST_FILLER_PAGES = 6;
+
+type ResolvedPage = { file: string; label: string; rotating: boolean; desc: any[]; list: any[]; names: Set<string> };
+
+/**
+ * Every current gacha page whose exclusive list resolves to our units, with the label it
+ * maps to: PAGE_LABELS, the rotating Best of the Best pages, an existing label with the
+ * same core name (ignoring "Capsules"/"Gacha"/"Event"/case), or else the home set that
+ * two-thirds of its listed units share. Pages that resolve to none of those (one-off New
+ * Year / Selection / Clearance events) are skipped on purpose (Ryan, 2026-12-30).
+ */
+export function resolveGachaPages(pagesDir: string, units: any[]): ResolvedPage[] {
+  const byName = new Map<string, any[]>();
+  for (const u of units) byName.set(norm(u.name), [...(byName.get(norm(u.name)) ?? []), u]);
+  const resolve = (names: string[]) => names.map((n) => byName.get(norm(n))).filter((c) => c?.length === 1).map((c) => c![0]);
+  const labelByCore = new Map<string, string>();
+  for (const l of [...Object.values(PAGE_LABELS), ...units.flatMap((u) => [u.setName, ...(u.banners ?? [])])]) {
+    if (l && !labelByCore.has(coreLabel(l))) labelByCore.set(coreLabel(l), l);
+  }
+  const rotatingByFile = new Map(Object.entries(ROTATING_BANNER_PAGES).map(([l, f]) => [f.replace(/\.wikitext$/, ""), l]));
+  const out: ResolvedPage[] = [];
+  // Collab rare-capsule lineups live on "<Collab> Collaboration Event/Gacha Drop" pages
+  // (the "/Event Gacha" page is only the event-capsule half), so read those too here.
+  const isPage = (f: string) => isCurrentGachaPage(f) || /Collaboration_Event(_[A-Za-z0-9]+)*_Gacha_Drop\.wikitext$/.test(f);
+  for (const f of readdirSync(pagesDir).filter(isPage).sort()) {
+    const text = readFileSync(join(pagesDir, f), "utf8");
+    const desc = resolve(exclusiveNames(text));
+    if (!desc.length) continue;
+    const listNames = templateNames(text, "GachaList");
+    const list = resolve(listNames);
+    const page = f.replace(/\.wikitext$/, "");
+    const rot = rotatingByFile.get(page);
+    let label = rot ?? PAGE_LABELS[page] ?? labelByCore.get(coreLabel(page.replace(/_/g, " "))) ?? null;
+    if (!label) {
+      // Vote on each unit's HOME set (setName) only, never on banners[] — banners[] is full
+      // of cross-cutting tags that say nothing about which event this page is. Two-thirds,
+      // not half, so a compilation page can't lend one set's label to unrelated units.
+      const votes = new Map<string, number>();
+      for (const u of desc) if (u.setName && !DEDICATED_BANNERS.has(u.setName)) votes.set(u.setName, (votes.get(u.setName) ?? 0) + 1);
+      const ranked = [...votes.entries()].sort((a, b) => b[1] - a[1]);
+      if (ranked.length && ranked[0][1] >= Math.max(3, Math.ceil((desc.length * 2) / 3)) && !(ranked[1] && ranked[1][1] === ranked[0][1])) label = ranked[0][0];
+    }
+    if (!label) continue;
+    // Every name the page lists, normalized: membership checks by name stay right even when
+    // two of our units share a normalized name ("Shinji Cat" / "Shinji & Cat").
+    const names = new Set([...exclusiveNames(text), ...listNames].map(norm));
+    out.push({ file: page, label, rotating: !!rot, desc, list, names });
+  }
+  return out;
+}
+
+const isBasePool = (u: any) => (u.category === "RARE" || u.category === "SUPER_RARE") && (u.setName == null || u.setName === BASE_POOL);
 
 export async function syncGachaBannersFromWikiMirror(prisma: any, mirrorDir: string | undefined): Promise<number> {
   const pagesDir = mirrorDir ? join(mirrorDir, "pages") : "";
@@ -66,49 +146,24 @@ export async function syncGachaBannersFromWikiMirror(prisma: any, mirrorDir: str
   const units: any[] = await prisma.unit.findMany({
     select: { unitNumber: true, name: true, category: true, setName: true, banners: true, excludeFromCollection: true },
   });
-  const byName = new Map<string, any[]>();
-  for (const u of units) byName.set(norm(u.name), [...(byName.get(norm(u.name)) ?? []), u]);
+  const pages = resolveGachaPages(pagesDir, units);
+  const listCount = new Map<number, number>();
+  for (const p of pages) for (const n of new Set(p.list.map((u) => u.unitNumber))) listCount.set(n, (listCount.get(n) ?? 0) + 1);
 
-  const gachaPages = readdirSync(pagesDir).filter(isCurrentGachaPage);
   const pending = new Map<number, Set<string>>(); // unitNumber -> labels to add
   const detail: string[] = [];
-  let pagesUsed = 0;
-
-  for (const f of gachaPages) {
-    const text = readFileSync(join(pagesDir, f), "utf8");
-    const names = exclusiveNames(text);
-    const members: any[] = [];
-    for (const n of names) {
-      const cand = byName.get(norm(n));
-      if (cand?.length === 1) members.push(cand[0]); // skip unresolved / ambiguous names
-    }
-    if (members.length < 3) continue;
-
-    // Vote on each unit's HOME set (setName) only, never on banners[] — banners[] is full of
-    // cross-cutting tags that say nothing about which event this page is.
-    const votes = new Map<string, number>();
-    for (const u of members) {
-      if (u.setName && !DEDICATED_BANNERS.has(u.setName)) votes.set(u.setName, (votes.get(u.setName) ?? 0) + 1);
-    }
-    const ranked = [...votes.entries()].sort((a, b) => b[1] - a[1]);
-    if (!ranked.length) continue;
-    const [label, count] = ranked[0];
-    // Two-thirds, not half: compilation pages (e.g. "Capsule Clearance", 3/5 "Xmas Gals")
-    // would otherwise lend one set's label to unrelated units on the same page.
-    if (count < Math.max(3, Math.ceil((members.length * 2) / 3))) continue;
-    if (ranked[1] && ranked[1][1] === count) continue; // tie: ambiguous label, skip
-    pagesUsed++;
-    console.log(`  · ${f.replace(/\.wikitext$/, "")} → label "${label}" (${count}/${members.length} units' home set)`);
-
-    for (const u of members) {
-      if (u.excludeFromCollection) continue;
-      if ((u.category === "RARE" || u.category === "SUPER_RARE") && u.setName === BASE_POOL) continue;
-      if ((u.banners ?? []).includes(label)) continue;
+  for (const p of pages) {
+    if (p.rotating) continue; // exact membership, handled by syncRotatingBannersFromWiki
+    const featured = p.list.filter((u) => (listCount.get(u.unitNumber) ?? 0) <= LIST_FILLER_PAGES);
+    for (const u of new Set([...p.desc, ...featured])) {
+      if (u.excludeFromCollection || isBasePool(u)) continue;
+      if ((u.banners ?? []).includes(p.label) || pending.get(u.unitNumber)?.has(p.label)) continue;
       if (!pending.has(u.unitNumber)) pending.set(u.unitNumber, new Set());
-      pending.get(u.unitNumber)!.add(label);
-      detail.push(`#${u.unitNumber} ${u.name} + "${label}" (${f.replace(/\.wikitext$/, "")})`);
+      pending.get(u.unitNumber)!.add(p.label);
+      detail.push(`#${u.unitNumber} ${u.name} + "${p.label}" (${p.file})`);
     }
   }
+  console.log(`  Wiki gacha pages matched to a banner: ${pages.length}`);
 
   if (pending.size > MAX_ADDS) {
     console.log(`  ⚠ ${pending.size} wiki-driven banner additions (> ${MAX_ADDS}) — applying none; inspect the wiki mirror/parser`);
@@ -122,9 +177,62 @@ export async function syncGachaBannersFromWikiMirror(prisma: any, mirrorDir: str
       data: { banners: [...new Set([...(u.banners ?? []), ...labels])], ...(u.setName ? {} : { setName: [...labels][0] }) },
     });
   }
-  for (const d of detail.slice(0, 60)) console.log(`  ✓ Banner added from wiki roster: ${d}`);
-  console.log(`  Wiki-driven banner membership: ${pending.size} unit(s) updated using ${pagesUsed} gacha page(s)`);
+  for (const d of detail.slice(0, 60)) console.log(`  ✓ Banner added (its wiki gacha page lists it): ${d}`);
+  console.log(`  Wiki-driven banner membership: ${pending.size} unit(s) updated`);
   return pending.size;
+}
+
+/** Unit numbers a label's current wiki gacha page(s) list (exclusive list + shared pool). */
+export function wikiBannerRoster(mirrorDir: string | undefined, units: any[], label: string): Set<number> | null {
+  const pagesDir = mirrorDir ? join(mirrorDir, "pages") : "";
+  if (!mirrorDir || !existsSync(pagesDir)) return null;
+  const pages = resolveGachaPages(pagesDir, units).filter((p) => p.label === label);
+  if (!pages.length) return null;
+  return new Set(pages.flatMap((p) => [...p.desc, ...p.list].map((u) => u.unitNumber)));
+}
+
+/**
+ * pastBanners: the banner tags a unit keeps from an earlier run that the banner's current
+ * wiki page no longer lists (Coin Cat: Nyanko Rangers). Shown as "Previously in" under
+ * How to Obtain. Only for gacha-obtained units (Rare/Event Capsule) and labels with a
+ * current page that resolves to 3+ units. Super Fest is skipped: its page lists the
+ * regular sets through templates this parser doesn't expand. Recomputed every sync.
+ */
+export async function syncPastBannersFromWiki(prisma: any, mirrorDir: string | undefined): Promise<number> {
+  const pagesDir = mirrorDir ? join(mirrorDir, "pages") : "";
+  if (!mirrorDir || !existsSync(pagesDir)) return 0;
+  const units: any[] = await prisma.unit.findMany({
+    select: { unitNumber: true, name: true, category: true, source: true, setName: true, banners: true, pastBanners: true, excludeFromCollection: true },
+  });
+  const roster = new Map<string, Set<string>>(); // label -> normalized names its pages list
+  for (const p of resolveGachaPages(pagesDir, units)) {
+    const s = roster.get(p.label) ?? new Set<string>();
+    for (const n of p.names) s.add(n);
+    roster.set(p.label, s);
+  }
+  roster.delete("Super Fest");
+  roster.delete(BASE_POOL);
+  for (const [l, s] of roster) if (s.size < 3) roster.delete(l);
+
+  const changes: Array<[any, string[]]> = [];
+  for (const u of units) {
+    const eligible = !u.excludeFromCollection && (u.source === "RARE_CAPSULE" || u.source === "EVENT_CAPSULE");
+    const past = eligible ? (u.banners ?? []).filter((b: string) => roster.has(b) && !roster.get(b)!.has(norm(u.name))) : [];
+    const cur: string[] = u.pastBanners ?? [];
+    if (past.length !== cur.length || past.some((b: string) => !cur.includes(b))) changes.push([u, past]);
+  }
+  if (changes.length > 150) {
+    console.log(`  ⚠ ${changes.length} past-lineup changes (> 150) — applying none; check the wiki mirror/parser`);
+    return 0;
+  }
+  for (const [u, past] of changes) {
+    await prisma.unit.update({ where: { unitNumber: u.unitNumber }, data: { pastBanners: past } });
+    console.log(`  ✓ #${u.unitNumber} ${u.name}: past lineups = [${past.join(", ")}]`);
+  }
+  const total = units.filter((u) => (u.pastBanners ?? []).length).length;
+  console.log(`  Past-lineup tags: ${changes.length} unit(s) changed (wiki pages for ${roster.size} banners)`);
+  void total;
+  return changes.length;
 }
 
 /* ── Pass 2: a unit's own page and a gacha's roster agree ──────────────────────────────
@@ -138,7 +246,6 @@ export async function syncGachaBannersFromWikiMirror(prisma: any, mirrorDir: str
  */
 const WIKI_LABEL_ALIASES: Record<string, string> = {
   "The Almighties The Majestic Zeus": "The Almighties",
-  "Dynasty Fest": "RoyalFest",
 };
 const coreLabel = (x: string) =>
   norm(x.replace(/\((Event Gacha|Gacha Event|Removed Gacha Event)\)/gi, "").replace(/\b(Capsules?|Gacha|Event|The)\b/gi, ""));

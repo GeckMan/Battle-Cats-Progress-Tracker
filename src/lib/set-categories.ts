@@ -45,6 +45,7 @@ const TICKET_GACHA_SETS = new Set<string>([
   "Super Fest",
   "RoyalFest",
   "Dynasty Fest",
+  "Buster Fest",
   "Best of the Best",
   "Best of the Best Milestone Edition",
   "NEO Best of the Best",

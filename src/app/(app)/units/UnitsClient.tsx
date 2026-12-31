@@ -30,6 +30,7 @@ type UnitRow = {
   source: string | null;
   setName: string | null;
   banners?: string[];
+  pastBanners?: string[]; // tags from an earlier run the banner's wiki page no longer lists
   evolutionData: EvolutionData;
   formLevel: number; // 0–4
 };
@@ -128,10 +129,20 @@ const SOURCE_LABELS: Record<string, string> = {
 };
 
 
-/** Banners a unit appears in besides its home set (base pool left out: it says nothing extra). */
-function otherBanners(unit: { setName: string | null; banners?: string[] }): string[] {
-  return (unit.banners ?? []).filter((b) => b !== unit.setName && b !== "Rare Cat Capsule");
+type BannerInfo = { setName: string | null; banners?: string[]; pastBanners?: string[] };
+
+/** Banners a unit appears in now besides its home set (base pool left out: it says nothing extra). */
+function otherBanners(unit: BannerInfo): string[] {
+  const past = new Set(unit.pastBanners ?? []);
+  return (unit.banners ?? []).filter((b) => b !== unit.setName && b !== "Rare Cat Capsule" && !past.has(b));
 }
+
+/** Banners it was in during an earlier run that the banner's current lineup no longer has (Ryan, 2026-12-30). */
+function previousBanners(unit: BannerInfo): string[] {
+  return (unit.pastBanners ?? []).filter((b) => b !== unit.setName);
+}
+
+const homeSetIsPast = (unit: BannerInfo) => !!unit.setName && (unit.pastBanners ?? []).includes(unit.setName);
 
 /* ── Form badge colors ─────────────────────────────────────────────────── */
 
@@ -267,17 +278,26 @@ function UnitDetailPanel({
         <PretextAccordion
           title="How to Obtain"
           defaultOpen
-          textContent={`${SOURCE_LABELS[unit.source ?? ""] ?? unit.source ?? "Unknown"}${unit.setName ? " " + unit.setName : ""}${otherBanners(unit).length ? " Also in: " + otherBanners(unit).join(", ") : ""}`}
+          textContent={`${SOURCE_LABELS[unit.source ?? ""] ?? unit.source ?? "Unknown"}${unit.setName ? " " + unit.setName + (homeSetIsPast(unit) ? " (earlier lineup)" : "") : ""}${otherBanners(unit).length ? " Also in: " + otherBanners(unit).join(", ") : ""}${previousBanners(unit).length ? " Previously in: " + previousBanners(unit).join(", ") : ""}`}
           lineHeight={21}
           extraHeight={4}
         >
           <div className="pt-1">
             <p className="text-sm text-gray-300">{SOURCE_LABELS[unit.source ?? ""] ?? unit.source ?? "Unknown"}</p>
-            {unit.setName && <p className="text-xs text-gray-500 mt-0.5">{unit.setName}</p>}
+            {unit.setName && (
+              <p className="text-xs text-gray-500 mt-0.5">
+                {unit.setName}
+                {homeSetIsPast(unit) && <span className="text-gray-600"> (earlier lineup, not in the current one)</span>}
+              </p>
+            )}
             {/* Every other banner it can be pulled from (shroomp, 2026-12-02: units in
                 several banners, like the Brainwashed cats, only showed one). */}
             {otherBanners(unit).length > 0 && (
               <p className="text-xs text-gray-500 mt-1">Also in: {otherBanners(unit).join(", ")}</p>
+            )}
+            {/* Kept tags the banner's current wiki lineup no longer lists: how it USED to be obtained. */}
+            {previousBanners(unit).length > 0 && (
+              <p className="text-xs text-gray-600 mt-1">Previously in: {previousBanners(unit).join(", ")}</p>
             )}
           </div>
         </PretextAccordion>

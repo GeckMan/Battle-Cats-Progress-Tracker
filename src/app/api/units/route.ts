@@ -101,6 +101,7 @@ export async function GET(req: Request) {
       source: true,
       setName: true,
       banners: true,
+      pastBanners: true,
       evolutionData: true,
     };
 
@@ -187,6 +188,7 @@ export async function GET(req: Request) {
       source: u.source,
       setName: u.setName,
       banners: u.banners ?? [],
+      pastBanners: u.pastBanners ?? [],
       evolutionData: u.evolutionData ?? null,
       formLevel: progressMap.get(u.id) ?? 0,
     }));

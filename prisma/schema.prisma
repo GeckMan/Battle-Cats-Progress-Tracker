@@ -315,6 +315,7 @@ model Unit {
   source      String?                // unlock method: RARE_CAPSULE, STAGE_DROP, EVENT_CAPSULE, etc.
   setName     String?                // gacha set: "Tales of the Nekoluga", "Ultra Souls", etc.
   banners       String[]  @default([]) // all banners this unit can be pulled from (for multi-banner filtering)
+  pastBanners   String[]  @default([]) // banner tags from an earlier run that the banner's current wiki page no longer lists ("Previously in")
   evolutionData Json?                  // { tf?: { xp, items: [{id,name,count}] }, uf?: { xp, items } }
   // Position in the real in-game "Cat Guide" (図鑑) screen, scraped from the
   // wiki's Cat_Guide page (see scripts/sync-bcdata.ts's syncCatGuideOrder()).

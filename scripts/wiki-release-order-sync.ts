@@ -39,7 +39,7 @@ const PREFIX: Array<[string, string]> = [
 export const PROTECTED_SOURCE = new Set<number>([504, 77, 202, 673]);
 const MAX_CHANGES = 40;
 // Release Order set wording reviewed 2026-11-17 and deliberately NOT followed (so they
-// don't re-log every week): generic/typo/combined labels, RoyalFest ("Dynasty Fest"),
+// don't re-log every week): generic/typo/combined labels, Dynasty Fest (its own banner label since 2026-12-30),
 // The Almighties, and the Gals of Summer Sunshine/Blue Ocean split verified live by bvg_tbc.
 const IGNORED_SET_WORDING = /Seasonal Gacha Banners|Gaals of|\/|Dynasty Fest|gacha event|The Majestic Zeus|NEO Best of the Best/i;
 const GALS_OF_SUMMER_VERIFIED = new Set<number>([563, 564, 666, 714]);
@@ -130,11 +130,11 @@ export async function syncSourcesFromReleaseOrderMirror(prisma: any, mirrorDir: 
 //  - Brainwashed Cats: home set = their seasonal gacha, plus a "Brainwashed Cats" banner tag and
 //    their other seasonal banners (the Release Order lumps them under "Seasonal Gacha Banners").
 //  - Gals of Summer Sunshine/Blue Ocean units verified against the live rerun by bvg_tbc.
-//  - Set names other rules key on: RoyalFest (wiki: "Dynasty Fest"), The Almighties, the
+//  - Set names other rules key on: RoyalFest, Dynasty Fest, Buster Fest, River City Clash, The Almighties, the
 //    Superfest allowlist sets, Uber/Epic Fest, base Rare Cat Capsule.
 export const SET_NAME_EXCEPTION_UNITS = new Set<number>([629, 636, 645, 654, 662, 667, 684, 688, 694, 563, 564, 666, 714]);
 export const SET_NAME_EXCEPTION_SETS = new Set<string>([
-  "RoyalFest", "The Almighties", "Rare Cat Capsule", "Uber Fest", "Epic Fest", "Super Fest", "NEO Best of the Best",
+  "RoyalFest", "Dynasty Fest", "Buster Fest", "River City Clash Capsules", "The Almighties", "Rare Cat Capsule", "Uber Fest", "Epic Fest", "Super Fest", "NEO Best of the Best",
   "Brainwashed Cats", "Tales of the Nekoluga", "The Dynamites", "Sengoku Wargods Vajiras", "Cyber Academy Galaxy Gals",
   "Lords of Destruction Dragon Emperors", "Ancient Heroes Ultra Souls", "Justice Strikes Back! Dark Heroes",
   "Frontline Assault Iron Legion", "Nature's Guardians Elemental Pixies",

@@ -51,7 +51,7 @@ import "dotenv/config";
 import { execSync } from "child_process";
 import { wikiFetch } from "./wiki-access.ts";
 import { syncUnitsFromWikiMirror, hideUnreleasedEventUnits } from "./wiki-unit-sync.ts";
-import { syncGachaBannersFromWikiMirror, syncBannersFromPageRosterAgreement, syncRotatingBannersFromWiki } from "./wiki-banner-sync.ts";
+import { syncGachaBannersFromWikiMirror, syncBannersFromPageRosterAgreement, syncRotatingBannersFromWiki, syncPastBannersFromWiki, wikiBannerRoster } from "./wiki-banner-sync.ts";
 import { syncFormNamesFromWikiMirror } from "./wiki-form-sync.ts";
 import { wikiReleasedZeroLegends } from "./wiki-legend-sync.ts";
 import { syncSourcesFromReleaseOrderMirror, syncSetNamesFromWikiMirror } from "./wiki-release-order-sync.ts";
@@ -311,6 +311,8 @@ async function main() {
     await checkRetiredSetNames(prisma);
     await checkSeasonalFestMembership(prisma);
     await reportEvergreenBannerRosterDrift(prisma, dataLocal, bcuNames, wikiRotatingBanners);
+    // Last banner step: which kept tags are from a past lineup (shown as "Previously in").
+    await syncPastBannersFromWiki(prisma, process.env.WIKI_MIRROR_DIR);
 
     // Backstop: catches units whose setName/banners already say "Collab"
     // (often via family-propagation from a sibling's row, not their own)
@@ -2094,7 +2096,11 @@ async function checkSeasonalFestMembership(prisma: PrismaClient) {
     where: { banners: { has: "Super Fest" }, setName: { not: null } },
     select: { unitNumber: true, name: true, setName: true },
   });
-  const staleBad = stale.filter((u: any) => !SUPERFEST_INCLUDED_SETNAMES.has(u.setName));
+  // Units the SUPERFEST wiki page itself lists (Li'l Valkyrie, Trixi, Eternis, ...) belong
+  // there whatever their home set (Ryan's rule, 2026-12-30: the gacha page is the truth).
+  const allUnits: any[] = await (prisma as any).unit.findMany({ select: { unitNumber: true, name: true, setName: true, banners: true } });
+  const listed = wikiBannerRoster(process.env.WIKI_MIRROR_DIR, allUnits, "Super Fest") ?? new Set<number>();
+  const staleBad = stale.filter((u: any) => !SUPERFEST_INCLUDED_SETNAMES.has(u.setName) && !listed.has(u.unitNumber));
   if (staleBad.length > 0) {
     // The allowlist is CLOSED and taken from the wiki's own Superfest page, so a
     // tag outside it is wrong by definition — remove it (2026-11-17: the first
