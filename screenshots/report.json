@@ -1,0 +1,358 @@
+{
+  "base": "https://battlecatsprogress.app",
+  "takenAt": "2027-01-01T19:08:50.692Z",
+  "pages": [
+    {
+      "file": "mobile-default__public_login.png",
+      "url": "/login",
+      "status": 200,
+      "loadMs": 3786,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-default__public_signup.png",
+      "url": "/signup",
+      "status": 200,
+      "loadMs": 2662,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-default__public_about.png",
+      "url": "/about",
+      "status": 200,
+      "loadMs": 2977,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-default__dashboard.png",
+      "url": "/dashboard",
+      "status": 200,
+      "loadMs": 3116,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-default__units.png",
+      "url": "/units",
+      "status": 200,
+      "loadMs": 2916,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-default__story.png",
+      "url": "/story",
+      "status": 200,
+      "loadMs": 2859,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-default__legend.png",
+      "url": "/legend",
+      "status": 200,
+      "loadMs": 2856,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-default__medals.png",
+      "url": "/medals",
+      "status": 200,
+      "loadMs": 2710,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-default__milestones.png",
+      "url": "/milestones",
+      "status": 200,
+      "loadMs": 2725,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-default__social.png",
+      "url": "/social",
+      "status": 200,
+      "loadMs": 2691,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-default__settings.png",
+      "url": "/settings",
+      "status": 200,
+      "loadMs": 2677,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-nerv__public_login.png",
+      "url": "/login",
+      "status": 200,
+      "loadMs": 2780,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-nerv__public_signup.png",
+      "url": "/signup",
+      "status": 200,
+      "loadMs": 2607,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-nerv__public_about.png",
+      "url": "/about",
+      "status": 200,
+      "loadMs": 2637,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-nerv__dashboard.png",
+      "url": "/dashboard",
+      "status": 200,
+      "loadMs": 2671,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-nerv__units.png",
+      "url": "/units",
+      "status": 200,
+      "loadMs": 2673,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-nerv__story.png",
+      "url": "/story",
+      "status": 200,
+      "loadMs": 2728,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-nerv__legend.png",
+      "url": "/legend",
+      "status": 200,
+      "loadMs": 3136,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-nerv__medals.png",
+      "url": "/medals",
+      "status": 200,
+      "loadMs": 2814,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-nerv__milestones.png",
+      "url": "/milestones",
+      "status": 200,
+      "loadMs": 2687,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-nerv__social.png",
+      "url": "/social",
+      "status": 200,
+      "loadMs": 2697,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "mobile-nerv__settings.png",
+      "url": "/settings",
+      "status": 200,
+      "loadMs": 2639,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-default__public_login.png",
+      "url": "/login",
+      "status": 200,
+      "loadMs": 2791,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-default__public_signup.png",
+      "url": "/signup",
+      "status": 200,
+      "loadMs": 2613,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-default__public_about.png",
+      "url": "/about",
+      "status": 200,
+      "loadMs": 2632,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-default__dashboard.png",
+      "url": "/dashboard",
+      "status": 200,
+      "loadMs": 2684,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-default__units.png",
+      "url": "/units",
+      "status": 200,
+      "loadMs": 2639,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-default__story.png",
+      "url": "/story",
+      "status": 200,
+      "loadMs": 2659,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-default__legend.png",
+      "url": "/legend",
+      "status": 200,
+      "loadMs": 2716,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-default__medals.png",
+      "url": "/medals",
+      "status": 200,
+      "loadMs": 2701,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-default__milestones.png",
+      "url": "/milestones",
+      "status": 200,
+      "loadMs": 2695,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-default__social.png",
+      "url": "/social",
+      "status": 200,
+      "loadMs": 2723,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-default__settings.png",
+      "url": "/settings",
+      "status": 200,
+      "loadMs": 2630,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-nerv__public_login.png",
+      "url": "/login",
+      "status": 200,
+      "loadMs": 2819,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-nerv__public_signup.png",
+      "url": "/signup",
+      "status": 200,
+      "loadMs": 2604,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-nerv__public_about.png",
+      "url": "/about",
+      "status": 200,
+      "loadMs": 2637,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-nerv__dashboard.png",
+      "url": "/dashboard",
+      "status": 200,
+      "loadMs": 2682,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-nerv__units.png",
+      "url": "/units",
+      "status": 200,
+      "loadMs": 2637,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-nerv__story.png",
+      "url": "/story",
+      "status": 200,
+      "loadMs": 2651,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-nerv__legend.png",
+      "url": "/legend",
+      "status": 200,
+      "loadMs": 2760,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-nerv__medals.png",
+      "url": "/medals",
+      "status": 200,
+      "loadMs": 2782,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-nerv__milestones.png",
+      "url": "/milestones",
+      "status": 200,
+      "loadMs": 2760,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-nerv__social.png",
+      "url": "/social",
+      "status": 200,
+      "loadMs": 2649,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "file": "desktop-nerv__settings.png",
+      "url": "/settings",
+      "status": 200,
+      "loadMs": 2629,
+      "consoleErrors": [],
+      "failedRequests": []
+    }
+  ]
+}
