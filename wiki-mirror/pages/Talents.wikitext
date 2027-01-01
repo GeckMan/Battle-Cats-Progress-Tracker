@@ -96,12 +96,16 @@ Theoretically, any target trait or [[Special Abilities|effect/ability]] in the g
 
 ===Buffs===
 *'''HP Buff:''' Increases the unit's health by 2L%. '''Purchasable Special Cats''' and so far, all [[Mythic Cat|Mythic Cats]] with this talent have different growth: their health increase is 8L%.
+*'''HP Buff +:''' Increases the unit's health by 10L%. This Talent for some units only goes up to level 5 instead of 10 like other Buff Talents. ''Currently exclusive to Ultra Talents.'' 
 *'''Attack Buff:''' Increases the unit's attack power by 2L%. '''Purchasable Special Cats''' and so far, all Mythic Cats with this talent have different growth: their attack power increase is 8L%.
 *'''Move Speed Up:''' Increases the unit's movement speed by L. '''Only 1 unit''' has different growth: [[Crazed Yuki (Uber Rare Cat)|Crazed Catgirl Yuki]]'s movement speed increase is 2L.
 *'''Improved Knockback:''' ''Currently unused'', presumably increases the unit's number and/or push distance of knockbacks from damage.
 *'''Cost Down:''' Reduces the unit's cost by XL. The value fluctuates with [[Empire of Cats]] Chapters (''Chapter 2 as default:'' Reduced by 1/3rd in Chapter 1, Increased by 1/3rd in Chapter 3).
 *'''Recover Speed Up:''' Reduces the unit's recharge time by XLf. '''Only 3 units''' have different growth: [[Zombie Cat (Special Cat)|Skelecat]] and [[Archer Cat (Rare Cat)|Cataur]]'s recharge time reduction is (X2+XL)f, while [[PPT48 (Uber Rare Cat)|PPT46]]'s recharge time reduction is (X2.5+XL)f.
 *'''Attack Frequency Up:''' Reduces the unit's time between attacks by XLf. Does not affect the length of the unit's attack animation or backswing. ''Currently exclusive to Ultra Talents.''
+
+===Other===
+*'''Cat Combo:''' Unlocks a Cat Combo. Currently, all Cat Combo Talents are 1-slot Cat Combos that involve the unit that has the Talent in question. ''Currently exclusive to Ultra Talents.''
 
 ==Upgrading Costs==
 Upgrade costs for all Talents are broken down into four cost brackets. The first encompasses Talent-exclusive status effect resistances and stat buffs, in addition to upgrading effects or abilities that the unit in question already has. The second encompasses new effects/abilities which can then be upgraded for greater effect. The third (currently only used for Special and Uber Rare Cats) encompasses new and upgradable effects which also unlock a new target trait. Lastly, the fourth encompasses new target traits, as well as effects and abilities that can't be upgraded. A few special exceptions exist, and are listed underneath the following table.
@@ -362,7 +366,7 @@ Special Cats=
 |-
 ! scope="col" style="text-align:center;"|Resistance/Buff, Preexisting Effect/Ability Upgrade
 ! scope="col" style="text-align:center;"|New Effect/Ability (Upgradable)
-! scope="col" style="text-align:center;"|New Target/<br>Effect/Ability (No Upgrade)
+! scope="col" style="text-align:center;"|New Target/<br>Effect/Ability/Cat Combo (No Upgrade)
 |-
 |Unlock
 | style="text-align:center;"|20
@@ -410,14 +414,15 @@ Special Cats=
 | style="text-align:center;"| -
 |-
 |'''Total'''
-| style="text-align:center;"|'''225'''
+| style="text-align:center;"|'''225 (100)<sup>4</sup>'''
 | style="text-align:center;"|'''285'''
 | style="text-align:center;"|'''150'''
 |}
 </tabber>
-<sup>1 Only applies to Catasaurus' Critical Talent, which caps at Level 5. Number in parenthesis shows total cost of a five Level Talent.<br>
+<sup>1 Only applies to Catasaurus' Critical Talent, which caps at Level 5. Number in parenthesis shows total cost of a five-level Talent.<br>
 2 Also applies to The Kitty of Liberty's Knockback (Alien) Talent.<br>
-3 Does not apply to Paladin Cat's Freeze (Metal) Talent, which is priced the same as an upgradable new ability with no new target.</sup>
+3 Does not apply to Paladin Cat's Freeze (Metal) Talent, which is priced the same as an upgradable new ability with no new target.<br>
+4 Only applies to units with the HP Buff+ Talent that caps at Level 5. Number in parenthesis shows total cost of a five-level Talent.</sup>
 
 ==List of Units with Talents and Ultra Talents==
 :''See each unit's article for more information.''
@@ -509,6 +514,8 @@ For a list of all units with Ultra Talents, click [[:Category:Cats with Ultra Ta
 *[[Nymph Cat (Super Rare Cat)|Fiend Cat]]: Tough Vs, Target Angel, Resist Slow, HP Buff, Attack Buff
 <u>Merc Storia</u>
 *[[Orthos (Super Rare Cat)|Artist Orthos CC]]: Knockback, Immune to Slow, Mini-Surge, HP Buff, Attack Buff
+<u>Survive! Mola Mola!</u>
+*[[Baby Mola (Super Rare Cat)|Citizen Mola]]: Weaken (All), Freeze (All), Slow (All), Knockback (All), Curse (All)
 </div>
 
 ===Uber Rare===
@@ -517,32 +524,35 @@ For a list of all units with Ultra Talents, click [[:Category:Cats with Ultra Ta
 *[[Ice Cat (Uber Rare Cat)|Ice Crystal Cat]]: Survives, Resist Slow, Curse Immunity, HP Buff, Attack Buff, '''Attack Up''', '''Dodge Attack''', '''Target Metal'''
 *[[Cat Machine (Uber Rare Cat)|Cat Machine Mk 3]]: Freeze, Immune to Knockback, Move Speed Up, HP Buff, Attack Buff, '''Attack Frequency Up''', '''Curse Immunity''', '''Barrier Breaker'''
 *[[Lesser Demon Cat (Uber Rare Cat)|Greater Balrog Cat]]: Attack Up, Resist Wave, HP Buff, Attack Buff, Cost Down
-*[[Marauder Cat (Uber Rare Cat)|Paladin Cat]]: Freeze Metal, Zombie Killer, Immune to Slow, HP Buff, Attack Buff
+*[[Marauder Cat (Uber Rare Cat)|Paladin Cat]]: Freeze Metal, Zombie Killer, Immune to Slow, HP Buff, Attack Buff, '''Critical, Dodge Attack, Extra Bounties'''
 *[[Baby Cat (Uber Rare Cat)|Cats in the Cradle/Cats in the Stroller]]: Slow, Resist Slow, Curse Immunity, HP Buff, Attack Buff
 *[[Nurse Cat (Uber Rare Cat)|Joyful Nurse Cat]]: Slow, Knockback, Curse Immunity, HP Buff, Attack Buff, '''Sage Slayer''', '''Mini-Surge''', '''Cost Down'''
-*[[Cat Clan Heroes (Uber Rare Cat)|Cat Quest Heroes]]: Dodge Attack, Immune to Toxic, Resist Weaken, HP Buff, Attack Buff
+*[[Cat Clan Heroes (Uber Rare Cat)|Cat Quest Heroes/Heavenly Cat Heroes]]: Dodge Attack, Immune to Toxic, Resist Weaken, HP Buff, Attack Buff
 *[[Lasvoss (Uber Rare Cat)|Lasvoss Reborn]]: Recover Speed Up, Colossus Slayer, Move Speed Up, HP Buff, Attack Buff
-*[[Summoner Satoru (Uber Rare Cat)|Devil Hunter Satoru]]: Survives, Curse Immunity, Knockback Immunity, HP Buff, Attack Buff
+*[[Summoner Satoru (Uber Rare Cat)|Devil Hunter Satoru]]: Survives, Curse Immunity, Immune to Knockback, HP Buff, Attack Buff
+*[[Cat Tengu (Uber Rare Cat)|Immortal Master Tengu]]: Mini-Surge, Resist Slow, Survives, HP Buff, Attack Buff
 <u>Sengoku Wargods Vajiras</u>
 *[[Sanada Yukimura (Uber Rare Cat)|Immortal Yukimura]]: Attack Up, Resist Freeze, Resist Slow, HP Buff, Attack Buff
-*[[Maeda Keiji (Uber Rare Cat)|Immortal Keiji]]: Attack Up, Resist Weaken, Cost Down, HP Buff, Attack Buff, '''Target Floating''', '''Wave Attack''', '''Freeze Immunity'''
+*[[Maeda Keiji (Uber Rare Cat)|Immortal Keiji]]: Attack Up, Resist Weaken, Cost Down, HP Buff, Attack Buff, '''Target Floating''', '''Wave Attack''', '''Immune to Freeze'''
 *[[Oda Nobunaga (Uber Rare Cat)|Immortal Nobunaga/Phantasmal Nobunaga]]: Survives, Resist Wave, Curse Immunity, HP Buff, Move Speed Up
 *[[Date Masamune (Uber Rare Cat)|Immortal Masamune]]: Knockback, Resist Wave, Immune to Slow, HP Buff, Attack Buff, '''Mini-Wave''', '''Savage Blow''', '''HP Buff +''', '''Sage Slayer'''
 *[[Takeda Shingen (Uber Rare Cat)|Immortal Shingen]]: Barrier Breaker, Target Angel, HP Buff, Attack Buff, Cost Down, '''Target Red''', '''Target Zombie''', '''Target Aku'''
 *[[Uesugi Kenshin (Uber Rare Cat)|Immortal Kenshin/Hellrider Kenshin]]: Target Relic, Curse Immunity, Resist Weaken, HP Buff, Attack Buff
-*[[Imagawa Yoshimoto (Uber Rare Cat)|Immortal Yoshimoto]]: Target Aku, Survives, Resist Freeze, HP Buff, Attack Buff
-*[[Narita Kaihime (Uber Rare Cat)|Immortal Kaihime]]: Weaken, Curse Immunity, Cost Down, HP Buff, Attack Buff
-*[[Amakusa Shiro (Uber Rare Cat)|Immortal Amukasa]]: Dodge Attack, Freeze Immunity, HP Buff, Attack Buff, Recover Speed Up
+*[[Imagawa Yoshimoto (Uber Rare Cat)|Immortal Yoshimoto]]: Target Aku, Survives, Resist Freeze, HP Buff, Attack Buff, '''Counter-Surge, Resist Surge, Cost Down'''
+*[[Narita Kaihime (Uber Rare Cat)|Immortal Kaihime/Cleansing Flame Kaihime]]: Weaken, Curse Immunity, Cost Down, HP Buff, Attack Buff
+*[[Amakusa Shiro (Uber Rare Cat)|Immortal Amukasa]]: Dodge Attack, Immune to Freeze, HP Buff, Attack Buff, Recover Speed Up
+*[[Hattori Hanzo (Uber Rare Cat)|Immortal Hanzo]]: Mini-Wave, Immune to Weaken, Resist Curse, HP Buff, Attack Buff
 <u>Cyber Academy Galaxy Gals</u>
 *[[Windy (Uber Rare Cat)|Divine Windy α/Ultimate Windy α]]: Freeze, Attack Up, Curse Immunity, HP Buff, Attack Buff
 *[[Thundia (Uber Rare Cat)|Divine Thundia β/Ultimate Thundia β]]: Attack Up, Resist Wave, Curse Immunity, HP Buff, Attack Buff
 *[[Kuu (Uber Rare Cat)|Divine Kuu γ]]: Weaken, Resist Wave, Curse Immunity, HP Buff, Attack Buff, '''Attack Frequency Up''', '''Target Relic''', '''Immune to Surge'''
 *[[Kai (Uber Rare Cat)|Divine Kai μ]]: Shield Piercing, Resist Wave, Resist Weaken, Resist Slow, Attack Buff, '''Target Aku''', '''Curse Immunity''', '''HP Buff'''
 *[[Coppermine (Uber Rare Cat)|Divine Coppermine κ]]: Resist Wave, Resist Slow, Cost Down, HP Buff, Attack Buff, '''Attack Frequency Up''', '''Target Zombie''', '''Mini-Surge''', '''HP Buff +''', '''Strong Against''', '''Zombie Killer'''
-*[[Kalisa (Uber Rare Cat)|Divine Kalisa]]: Slow, Curse Immunity, HP Buff, Attack Buff, Move Speed Up
-*[[Twinstars (Uber Rare Cat)|Divine Twinstars Φ]]: Curse Immunity, Slow, Resist Wave, HP Buff, Attack Buff
+*[[Kalisa (Uber Rare Cat)|Divine Kalisa χ/Ultimate Kalisa χ]]: Slow, Curse Immunity, HP Buff, Attack Buff, Move Speed Up
+*[[Twinstars (Uber Rare Cat)|Divine Twinstars Φ]]: Curse Immunity, Slow, Resist Wave, HP Buff, Attack Buff, '''Savage Blow, Immune to Slow, Cost Down'''
 *[[Myrcia (Uber Rare Cat)|Divine Myrcia ξ]]: Dodge Attack, Curse Immunity, Immune to Surge, HP Buff, Attack Buff
-*[[Lilin (Uber Rare Cat)|Divine Lilin π]]: Freeze, Weaken Immunity, Resist Slow, HP Buff, Attack Buff
+*[[Lilin (Uber Rare Cat)|Divine Lilin π]]: Freeze, Immune to Weaken, Resist Slow, HP Buff, Attack Buff
+*[[Terun (Uber Rare Cat)|Divine Terun ζ]]: Barrier Breaker, Immune to Waves, Savage Blow, HP Buff, Attack Buff
 <u>Lords of Destruction Dragon Emperors</u>
 *[[Megidora (Uber Rare Cat)|God-Emperor Megidora]]: Knockback, Wave Attack, Curse Immunity, HP Buff, Attack Buff, '''Cost Down''', '''Target Metal''', '''Target Relic'''
 *[[Sodom (Uber Rare Cat)|God-Emperor Sodom]]: Weaken, Curse Immunity, Target Relic, HP Buff, Attack Buff, '''Behemoth Slayer''', '''Sage Slayer''', '''Immune to Weaken'''
@@ -552,7 +562,8 @@ For a list of all units with Ultra Talents, click [[:Category:Cats with Ultra Ta
 *[[Dioramos (Uber Rare Cat)|God-Emperor Dioramos/Ascendant Dioramos]]: Attack Up, Resist Freeze, Resist Weaken, HP Buff, Attack Buff
 *[[Ganglion (Uber Rare Cat)|Ganglion the Unleashed]]: Weaken, Immune to Weaken, Resist Slow, HP Buff, Attack Buff
 *[[Relentless Gladios (Uber Rare Cat)|God-Emperor Gladios]]: Mini-Wave, Survives, Cost Down, HP Buff, Attack Buff
-*[[Hevijak the Wicked (Uber Rare Cat)|God-Emperor Hevijak]]: Attack Up, Wave Immunity, Knockback Immunity, HP Buff, Attack Buff
+*[[Hevijak the Wicked (Uber Rare Cat)|God-Emperor Hevijak]]: Attack Up, Immune to Waves, Immune to Knockback, HP Buff, Attack Buff
+*[[Sea Serpent Daliasan (Uber Rare Cat)|God-Emperor Daliasan]]: Immune to Waves, Survives, Immune to Weaken, HP Buff, Attack Buff
 <u>Ancient Heroes Ultra Souls</u>
 *[[Momotaro (Uber Rare Cat)|The Peach Devils]]: Weaken, Freeze, Resist Slow, HP Buff, Attack Buff, '''Mini-Wave''', '''Immune to Waves''', '''Knockback'''
 *[[Kasa Jizo (Uber Rare Cat)|Jizo's Mega Castle/Ultra Kasa Jizo]]: Curse Immunity, Immune to Toxic, Resist Surge, HP Buff, Attack Buff
@@ -565,8 +576,8 @@ For a list of all units with Ultra Talents, click [[:Category:Cats with Ultra Ta
 *[[Shitakiri Sparrow (Uber Rare Cat)|Grand Chunchun Haunters]]: Curse, Resist Wave, Cost Down, HP Buff, Attack Buff
 <u>Dark Heroes</u>
 *[[Akira (Uber Rare Cat)|Inferno Akira]]: Freeze, Attack Up, Survives, HP Buff, Attack Buff, '''Target Aku''', '''Surge Attack'''
-*[[Mekako Saionji (Uber Rare Cat)|Mission Control Mekako]]: Weaken, Knockback, Survives, HP Buff, Attack Buff, '''Dodge''', '''Target Angel'''
-*[[Catman (Uber Rare Cat)|Ultimate Catman]]: Dodge Attack, Immune to Warp, Immune to Freeze, HP Buff, Attack Buff
+*[[Mekako Saionji (Uber Rare Cat)|Mission Control Mekako]]: Weaken, Knockback, Survives, HP Buff, Attack Buff, '''Dodge Attack''', '''Target Angel'''
+*[[Catman (Uber Rare Cat)|Ultimate Catman/Catman Forever]]: Dodge Attack, Immune to Warp, Immune to Freeze, HP Buff, Attack Buff
 *[[The White Rabbit (Uber Rare Cat)|The Grey Fox/The Spectral Cat]]: Immune to Warp, Curse Immunity, Cost Down, HP Buff, Attack Buff
 *[[Warlock and Pierre (Uber Rare Cat)|Mad Doctor Klay]]: Curse Immunity, Immune to Waves, Immune to Warp, HP Buff, Attack Buff, '''Target Traitless''', '''Immune to Surge''', '''Colossus Slayer'''
 *[[Hayabusa (Uber Rare Cat)|Akuma Hayabusa]]: Target Aku, Shield Piercing, Resist Curse, HP Buff, Attack Buff, '''Strong Against''', '''Attack Frequency Up''', '''Immune to Surge'''
@@ -574,14 +585,15 @@ For a list of all units with Ultra Talents, click [[:Category:Cats with Ultra Ta
 *[[Sharpshooter Saki (Uber Rare Cat)|Bad Blaster Saki]]: Strong, Survives, Resist Freeze, HP Buff, Attack Buff, '''Target Dark''', '''Strengthen''', '''Immune to Explosion'''
 *[[White Knight Cyclops (Uber Rare Cat)|Demon Knight Kyklops]]: Attack Up, Cost Down, Immune to Waves, HP Buff, Attack Buff
 <u>The Almighties The Majestic Zeus</u>
-*[[Thunder God Zeus (Uber Rare Cat)|Almighty Zeus]]: Resist Wave, Resist Weaken, Target Zombie, HP Buff, Attack Buff, '''Behemoth Slayer''', '''Slow''', '''生産時間短縮''', '''Immune to Explosion''', '''Zombie Killer'''
+*[[Thunder God Zeus (Uber Rare Cat)|Almighty Zeus]]: Resist Wave, Resist Weaken, Target Zombie, HP Buff, Attack Buff, '''Behemoth Slayer''', '''Slow''', '''Shortened Cooldown''', '''Immune to Explosions''', '''Zombie Killer'''
 *[[Anubis the Protector (Uber Rare Cat)|Almighty Anubis]]: Surge Attack, Immune to Surge, Barrier Breaker, HP Buff, Attack Buff, '''Attack Frequency Up''', '''Cost Down''', '''Shield Piercing'''
 *[[Radiant Aphrodite (Uber Rare Cat)|Almighty Aphrodite]]: Slow, Resist Curse, Resist Wave, Resist Freeze, Resist Weaken, '''Attack Buff''', '''Attack Frequency Up'''
 *[[Shining Amaterasu (Uber Rare Cat)|Almighty Amaterasu]]: Zombie Killer, Barrier Breaker, Survives, HP Buff, Attack Buff, '''Dodge Attack''', '''Attack Up'''
 *[[Splendid Ganesha (Uber Rare Cat)|Almighty Ganesha]]: Attack Up, Resist Weaken, Immune to Knockback, HP Buff, Attack Buff, '''Attack Frequency Up''', '''Immune to Waves''', '''Immune to Freeze'''
-*[[Wrathful Poseidon (Uber Rare Cat)|Almighty Poseidon]]: Dodge Attack, Resist Freeze, Savage Blow, HP Buff, Attack Buff
-*[[Empress Chronos (Uber Rare Cat)|Almighty Chronos]]: Resist Curse, Resist Slow, Move Speed Up, HP Buff, Attack Buff
-*[[Hades the Punisher (Uber Rare Cat)|Almighty Hades]]: Curse Immunity, Slow Relic, Weaken Relic, HP Buff, Attack Buff
+*[[Wrathful Poseidon (Uber Rare Cat)|Almighty Poseidon]]: Dodge Attack, Resist Freeze, Savage Blow, HP Buff, Attack Buff, '''Target Angel, Immune to Toxic, HP Buff+'''
+*[[Empress Chronos (Uber Rare Cat)|Almighty Chronos]]: Resist Curse, Resist Slow, Move Speed Up, HP Buff, Attack Buff, '''Surge Attack, Immune to Surge, Colossus Slayer'''
+*[[Hades the Punisher (Uber Rare Cat)|Almighty Hades]]: Curse Immunity, Slow Relic, Weaken Relic, HP Buff, Attack Buff, '''Immune to Surge, Cost Down'''
+*[[Lucifer the Fallen (Uber Rare Cat)|Almighty Lucifer]]: Target Angel, Survives, Resist Freeze, HP Buff, Attack Buff
 <u>Frontline Assault Iron Legion</u>
 *[[Mighty Kat-A-Pult (Uber Rare Cat)|CAT-8 Behemoth/CAT-10 Gigapult]]: Slow, Wave Attack, Resist Freeze, HP Buff, Attack Buff
 *[[Mighty Drednot (Uber Rare Cat)|B.C.S. Tigerclaw/B.C.S. Beartooth]]: Dodge Attack, Resist Weaken, Resist Freeze, Soulstrike, HP Buff, Attack Buff
@@ -589,20 +601,24 @@ For a list of all units with Ultra Talents, click [[:Category:Cats with Ultra Ta
 *[[Mighty Rekon Korps (Uber Rare Cat)|Orbital Annihilator Ragnarok]]: Survives, Curse Immunity, Recovery Speed Up, HP Buff, Attack Buff
 *[[Mighty Thermae D-Lux (Uber Rare Cat)|Subterra Sentinels/Subterra Saviors]]: Attack Up, Curse Immunity, Resist Freeze, Soulstrike, HP Buff, Attack Buff
 *[[Mighty Aethur Ltd. (Uber Rare Cat)|Ultra Atlantis Logistix]]: Soulstrike, Slow, Immune to Weaken, Resist Freeze, HP Buff, Attack Buff
-*[[Mighty Deth-Troy-R (Uber Rare Cat)|Obliterator Diabolosa]]: Colossus Slayer, Surge Immunity, Knockback Immunity, Soulstrike, HP Buff, Attack Buff
+*[[Mighty Deth-Troy-R (Uber Rare Cat)|Obliterator Diabolosa]]: Colossus Slayer, Surge Immunity, Immune to Knockback, Soulstrike, HP Buff, Attack Buff
+*[[Mighty Carrowsell (Uber Rare Cat)|Extradimensional Envanz]]: Slow, Move Speed Up, Resist Freeze, Soulstrike, HP Buff, Attack Buff
 <u>Nature's Guardians Elemental Pixies</u>
 *[[Bora (Uber Rare Cat)|Bazibastra/Bazifenix]]: Attack Up, Resist Weaken, Resist Slow, HP Buff, Attack Buff
 *[[Mizli (Uber Rare Cat)|Mizuririn/Mizunade]]: Slow, Survives, Resist Slow, HP Buff, Attack Buff
 *[[Aer (Uber Rare Cat)|Aervanta/Aervantex]]: Weaken, Dodge Attack, Resist Curse, HP Buff, Attack Buff
-*[[Voli (Uber Rare Cat)|Gigavolta]]: Curse Immunity, Immune to Slow, Immune to Freeze, HP Buff, Attack Buff
+*[[Voli (Uber Rare Cat)|Gigavolta/Teravolta]]: Curse Immunity, Immune to Slow, Immune to Freeze, HP Buff, Attack Buff
 *[[Gravi (Uber Rare Cat)|Gravolodon]]: Target Relic, Curse Immunity, Immune to Knockback, HP Buff, Attack Buff
+*[[Yamii (Uber Rare Cat)|Yaminoira]]: Shield Piercing, Curse Immunity, Resist Slow, HP Buff, Attack Buff
+*[[Bliza (Uber Rare Cat)|Blizarena]]: Slow, Resist Freeze, Cost Down, HP Buff, Attack Buff
 <u>Girls & Monsters: Angels of Terror</u>
 *[[Trickster Himeyuri (Uber Rare Cat)|Fox Queen Himeyuri]]: Target Relic, Curse Immunity, Resist Freeze, HP Buff, Attack Buff, '''Mini-Surge''', '''Cost Down'''
 *[[Sea Maiden Ruri (Uber Rare Cat)|Mer-Queen Ruri]]: Target Relic, Curse Immunity, Resist Slow, HP Buff, Attack Buff, '''Dodge Attack''', '''Move Speed Up''', '''Immune to Freeze'''
 *[[Queen Reika (Uber Rare Cat)|Eternal Reika]]: Target Relic, Curse Immunity, Resist Slow, HP Buff, Attack Buff, '''Sage Slayer''', '''Attack Frequency Up''', '''Slow'''
 *[[Wolfchild Deale (Uber Rare Cat)|Jester Queen Deale]]: Knockback, Immune to Waves, Immune to Weaken, HP Buff, Attack Buff, '''Mini-Wave''', '''Colossus Slayer''', '''Curse Immunity'''
-*[[Graveflower Verbena (Uber Rare Cat)|Opulent Verbena]]: Critical, Survive, Resist Freeze, HP Buff, Attack Buff
+*[[Graveflower Verbena (Uber Rare Cat)|Opulent Verbena]]: Critical, Survive, Resist Freeze, HP Buff, Attack Buff, '''Cat Combo, Surge Attack, HP Buff+'''
 *[[Adventurer Kanna (Uber Rare Cat)|Fabled Adventure Girl Kanna]]: Move Speed Up, Survives, Immune to Slow, HP Buff, Attack Buff
+*[[Spectral Goth Vega (Uber Rare Cat)|Lady of Deception Vega]]: Weaken, Immune to Waves, Immune to Curse, HP Buff, Attack Buff
 <u>Tales of the Nekoluga</u>
 *[[Nekoluga (Uber Rare Cat)|Ultralan Pasalan]]: Freeze, Resist Wave, HP Buff, Attack Buff, Cost Down, '''Immune to Surge''', '''Survives''', '''Dodge Attack'''
 *[[Asiluga (Uber Rare Cat)|Assassinlan Pasalan]]: Slow, Survives, Dodge Attack, HP Buff, Cost Down
@@ -618,7 +634,12 @@ For a list of all units with Ultra Talents, click [[:Category:Cats with Ultra Ta
 *[[Strike Unit R.E.I. (Uber Rare Cat)|Flight Unit R.E.I.]]: Freeze, Survives, Immune to Toxic, HP Buff, Attack Buff
 *[[Sakura Sonic (Uber Rare Cat)|Sacred Blade Sakura/Sacred Blade Sakura Z]]: Immune to Waves, Immune to Surge, Survives, HP Buff, Attack Buff
 *[[Hell Warden Emma (Uber Rare Cat)|Hell Commissioner Emma]]: Wave Attack, Weaken, Curse Immunity, HP Buff, Attack Buff
+<u>Easter Carnival</u>
+*[[Springtime Kenshin (Uber Rare Cat)|Spring Breeze Kenshin]]: Target Traitless, Immune to Waves, Resist Curse, HP Buff, Attack Buff
+<u>Halloween Capsules</u>
+*[[Lilith Cat (Uber Rare Cat)|Queen Succubus Cat]]: Mini-Wave, Immune to Surge, Immune to Freeze, HP Buff, Attack Buff
 <u>Xmas Gals</u>
+*[[Frosty Kai (Uber Rare Cat)|Frostspirit Kai, type μ]]: Freeze, Barrier Breaker, Immune to Warp, HP Buff, Attack Buff
 *[[Yuletide Nurse (Uber Rare Cat)|Xmas Spirit Nurse]]: Slow, Immune to Warp, Surge Immunity, HP Buff, Attack Buff
 *[[Keiji Claus (Uber Rare Cat)|Maeda Christmas DX]]: Attack Up, Immune to Surge, Resist Freeze, HP Buff, Attack Buff
 <u>Princess Punt Sweets</u>
@@ -629,7 +650,7 @@ For a list of all units with Ultra Talents, click [[:Category:Cats with Ultra Ta
 *[[Hearscht (Uber Rare Cat)|Revolutionary Hearscht CC]]: Freeze, Immune to Knockback, Attack Up, HP Buff, Attack Buff
 *[[Mystica (Uber Rare Cat)|Savior Mystica CC]]: Survives, Surge Immunity, Cost Down, HP Buff, Attack Buff
 *[[Michelia (Uber Rare Cat)|Naptime Michelia CC]]: Target Relic, Curse Immunity, Cost Down, HP Buff, Attack Buff
-*[[Eyewaltz (Uber Rare Cat)|Nameless Eyewaltz CC]]: Savage Blow, Weaken Immunity, Knockback Immunity, Resist Slow, HP Buff
+*[[Eyewaltz (Uber Rare Cat)|Nameless Eyewaltz CC]]: Savage Blow, Immune to Weaken, Immune to Knockback, Resist Slow, HP Buff
 <u>Survive! Mola Mola!</u>
 *[[Mola King (Uber Rare Cat)|Master of the Pacific]]: Dodge Attack (All), Mini-Surge, Attack Buff
 <u>Shoumetsu Toshi</u>
@@ -639,20 +660,25 @@ For a list of all units with Ultra Talents, click [[:Category:Cats with Ultra Ta
 *[[Benevolent Souma (Uber Rare Cat)|Cat-Eared Souma]]: Curse, Dodge Attack, Curse Immunity, HP Buff, Attack Buff
 <u>Fate/Stay Night: Heaven's Feel</u>
 *[[Saber (Uber Rare Cat)|Saber Alter CC]]: Target Relic, Curse Immunity, Wave Attack, HP Buff, Attack Buff
+*[[Sakura Matou (Uber Rare Cat)|Dark Sakura CC]]: Weaken, Immune to Toxic, Resist Curse, HP Buff, Attack Buff
+<u>Bikkuriman</u>
+*[[Super Zeus (Uber Rare Cat)|Super S-Zeus]]: Zombie Killer, Immune to Warp, Cost Down, HP Buff, Attack Buff
+*[[Holy Phoenix (Uber Rare Cat)|Head Rococo]]: Colossus Slayer, Knockback, Immune to Slow, HP Buff, Attack Buff
+*[[Super Devil (Uber Rare Cat)|Super D-Devil]]: Target Relic, Weaken, Curse Immunity, HP Buff, Attack Buff
 </div>
 
 ==Tips==
 *'''Talents only take effect for a unit's True/Ultra Forms.''' Ergo, if you unlock [[Oda Nobunaga (Uber Rare Cat)|Immortal Nobunaga]]'s Survives Talent then switch his form to Oda Nobunaga or Wargod Nobunaga, he will not survive lethal strikes, while as Phantasmal Nobunaga he still can.
 *Talents and their levels are not capped or disabled by the [[Aku Altar (Enemy Base)|Aku Altar]], so their boosts and effects still apply.
 *Talents which add a new target trait do not overwrite a unit's existing target trait(s) - i.e., a [[Cat Toaster (Super Rare Cat)|Catophone]] with Target [[:Category:Alien Enemies|Alien]] unlocked can still use its [[Slow]] ability on [[:Category:Angel Enemies|Angels]].
-*The best units to exchange for NP are those who are only used for debuffing, like [[Bishop Cat (Rare Cat)|Bishop Cat]], [[Shaman Cat (Rare Cat)|Shaman Cat]] and [[Psychocat (Rare Cat)|Psychocat]], as their base stats are generally too low for them to benefit much from + levels. Keep in mind however that this comes at the cost of not raising [[User Rank]].
-*One of the more efficient methods of accumulating NP is to exchange duplicate [[:Category:Li'l Cats|Li'l Cats]] obtained from Lucky Ticket events, which can be farmed rather quickly and easily by the time you start considering Talents.
-*As of [[Version 11.1 Update|Version 11.1]]'s introduction of Cat Capsules+ unlocked after [[Cats of the Cosmos]] Chapter 3, farming regular Ticket events becomes more viable as each [[:Category:Normal Cats|Normal Cat]] can now sell for 2 NP instead of just 1 NP. In fact, saving duplicate Normal Cats for this doubled NP gain is a good idea, even with how late in the game Cat Capsules+ is available.
+*The best units to exchange for NP are those who are only used for debuffing or units who have very low stats, like [[Pogo Cat (Rare Cat)|Pogo Cat]], [Bishop Cat (Rare Cat)|Bishop Cat]], [[Shaman Cat (Rare Cat)|Shaman Cat]] and [[Psychocat (Rare Cat)|Psychocat]], as their base stats are generally too low for them to benefit much from + levels. Keep in mind however that this comes at the cost of not raising [[User Rank]]. 
+*One of the more efficient methods of accumulating NP is to exchange duplicate [[:Category:Li'l Cats|Li'l Cats]] obtained from Lucky Ticket events, which can be farmed rather quickly and easily by the time you start considering Talents. After clearing [[Cats of the Cosmos]] Chapter 3, due to the unlock of the Cat Capsules+ which allows duplicate [[:Category:Normal Cats|Normal Cat]] to be sold for 2 NP, you can also farm Cat Ticket stages such as [[Siege of Hippoe!|Siege of Hippoe]] for NP.
 *All Resist Talents stack with Resist [[Talent Orbs|Ability Orbs]], resulting in full immunity with both an A-Rank (Slow, Curse) or S-Rank (Wave, Knockback, Toxic) Resist Orb and a level 10 Resist Talent.
-*While HP Buffs and Attack Buffs are no doubt useful to have, their impact is not worth the NP invested in most cases. Prioritize upgrading your units to the highest level possible and unlocking useful new abilities or buffs such as Move/Recover Speed Up before spending NP on Defense/Attack Buffs. An exception to this are the purchasable Special Cats, as not only do their Talents improve health/attack by 80% instead of 20%, but the stat-oriented ones practically require investment in their Defense and/or Attack Buffs before their other Talents.
-**Similarly, one should seriously consider whether upgrading Resistances is worth doing, as it costs as much or more NP to raise a Resistance to Level 10 than it does to unlock an Immunity for a unit of the same rarity or one rarity higher. Notably, Resist Weaken Level 10 does not prevent being perma-weakened by [[Winged Pigge]], Resist Slow Level 10 does not prevent being perma-slowed by [[Croakley]], Resist Curse Level 10 does not prevent being perma-cursed by a plurality of [[Relic Enemies|Relic]] enemies (not to mention most units with Resist Curse would die in one or two hits to a Relic enemy anyways,) and Resist Wave/Surge/Toxic Level 10 are nigh-universally insufficient at making units viable against enemies with these capabilities. Combining these Talents with the matching [[Ototo Corps|Style]] customization is recommended, though even with the maximum 85% effect reduction (excluding Toxic) many enemies will still have 100% or higher effect uptime.
-*Talents that give units a chance to knockback enemies range from double-edged swords, providing a form of crowd control that can get your units killed in stages with strong backliners, to downright counterproductive, most notably in [[Wheel Cat (Rare Cat)|Chill Cat]]'s case. Likewise, upgrading Move Speed Up on already fast units allows for easier rushing and more lenient timings, but also carries the risk of making them clip right into dangerous enemies' attacks.
-**This is similarly true of Talents that grant units immunity to knockback and warp, as they have the potential to help against certain enemies with these abilities, but will make the unit more vulnerable against other such enemies. If the cat unit in question has low health or many knockbacks (such as [[Mr. (Special Cat)|Hyper Mr.]]), then unlocking these immunities is unlikely to positively affect their performance.
+*While HP Buff and Attack Buff Talents are no doubt useful to have, their impact is not worth the NP invested in most cases. Prioritize upgrading your units to the highest level possible and unlocking useful new abilities or buffs such as Move/Recover Speed Up before spending NP on Defense/Attack Buffs. An exception to this are the purchasable Special Cats, as not only do their Talents improve health/attack by 80% instead of 20%, but the stat-oriented ones practically require investment in their Defense and/or Attack Buffs before their other Talents.
+*In most cases, purchasing Resist Talents is not worth spending NP, as it costs as much or more NP to raise a Resistance to Level 10 than it does to unlock an Immunity for a unit of the same rarity or one rarity higher. Notably, Resist Weaken Level 10 does not prevent being perma-weakened by [[Winged Pigge]], Resist Slow Level 10 does not prevent being perma-slowed by [[Croakley]], Resist Curse Level 10 does not prevent being perma-cursed by a plurality of [[Relic Enemies|Relic]] enemies (not to mention most units with Resist Curse would die in one or two hits to a Relic enemy anyways,) and Resist Wave/Surge/Toxic Level 10 are nigh-universally insufficient at making units viable against enemies with these capabilities. Combining these Talents with the matching [[Ototo Corps|Style]] customization is recommended, though even with the maximum 85% effect reduction (excluding Toxic) many enemies will still have 100% or higher effect uptime. This is also a lot of investment and is only achiveable very late into the game. 
+*Talents that give units a chance to Knockback enemies range from double-edged swords, providing a form of crowd control that can get your units killed in stages with strong backliners, to downright counterproductive, most notably in [[Wheel Cat (Rare Cat)|Chill Cat]]'s case. Likewise, upgrading Move Speed Up on already fast units allows for easier rushing and more lenient timings, but also carries the risk of making them clip right into dangerous enemies' attacks.
+**This is similarly true of Talents that grant units Immunity to Knockback and Warp, as they have the potential to help against certain enemies with these abilities, but will make the unit more vulnerable against other such enemies. For example, while [[Frosty Kai (Uber Rare Cat)|Frostspirit Kai, type μ]] might appreciate being Immune to Warp to prevent her from being Warped by Starred Aliens, [[Fencer Cat (Super Rare Cat)|The Kitty of Liberty]] wants to be Warped to allow it to not have to take high-damaging attacks from enemies like Star Peng head on, so getting The Kitty of Liberty's Immune to Warp Talent would hurt its performance. If the cat unit in question has low health or many knockbacks (such as [[Mr. (Special Cat)|Hyper Mr.]]), then unlocking these immunities is unlikely to positively affect their performance.
+**Soulstrike Talents are also rarely, if ever, advised to be purchased. Even on units like the IRON LEGION Ubers, in many cases you want your Zombie Killer units to be attacking threatening enemies in the frontline instead of staying back and cleaning up corpses. 
 
 ==Gallery==
 <gallery hideaddbutton="true" bordercolor="transparent">
@@ -679,14 +705,10 @@ img045 07 ja.png|Unused NP stamp reward (JP)
 **While most non-buff, non-upgrade Talents are described as "Gain the "X" ability." (including effects), the following Talents are described as "Unlocks the "X" ability.": Dodge Attack, Shield Piercing, Savage Blow, Mini-Wave, Mini-Surge, Surge Attack, Resist Surge, and Resist Toxic. Curse, Colossus Slayer and Behemoth Slayer Talents are similarly described with 'Unlocks', but have no quotation marks around the ability name. Lastly, 'Unlocks' with quotation marks is used for all Effect + Target Talents.
 **While most buff Talents are described as "Unit's X will increase/decrease. Level up to further increase/decrease X!", Recover Speed Up is described as "Unit's recovery time will [sic] shortened. Level up for even faster recovery!" and Attack Frequency Up is described as "Unit's attack frequency is increased. After lvl. up, attacks become even more frequent."
 **The following Talents are named and/or described differently to the effect/ability they unlock:
-<!--NOTE TO FUTURE EDITORS: If possible, please confirm how the "Strong" Talent is described, whether correctly, incorrectly as per the name, or incorrectly in a different way from the name.-->
 {| class="article-table" border="1" cellpadding="1" cellspacing="1" {|
 |-
 ! scope="col" |Talent Name/Desc.
 ! scope="col" |Actual Name
-|-
-|Strong <!--Verify-->
-|Strong Against
 |-
 |Tough Vs
 |Resistant
@@ -719,7 +741,7 @@ img045 07 ja.png|Unused NP stamp reward (JP)
 2 Talent is named correctly but described incorrectly in this way only for Li'l Eraser Cat.<br>
 3 Talent is named and described correctly only for Master of the Pacific.<br>
 4 Talent is named incorrectly but described correctly.</sup>
-*Prior to an unknown version, the Extra Bounties Talent was named Money Up.
+*Prior to [[Version 15.0 Update|Version 15.0]], the Extra Bounties Talent was named Money Up.
 *Prior to [[Version 15.7 Update|Version 15.7]], HP Buff was named Defense Buff.
 
 ==See Also==
