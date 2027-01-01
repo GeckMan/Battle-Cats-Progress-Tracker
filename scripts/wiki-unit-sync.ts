@@ -138,11 +138,29 @@ export function eventReleaseStatus(link: string, pagesDir: string, redirects: Re
   return { status: "unknown", reason: `event "${title}" has no EN schedule info` };
 }
 
+/**
+ * How to obtain, from the ONE sentence of a unit page's intro that says how it's obtained.
+ * Reading the whole intro gave false matches (wiki fact-check, 2027-01-01): hatnotes name
+ * enemies, and later sentences describe other games ("In The Battle Cats POP!, it becomes
+ * unlockable in the Rare Cat Capsule"), which made the Crazed cats and other stage drops
+ * look like Rare Capsule units.
+ */
 export function deriveSource(head: string): string | null {
-  if (/Catnip Challenges/i.test(head)) return "CATNIP_CHALLENGES";
-  if (/special sale/i.test(head)) return "SPECIAL_SALE";
-  if (/Rare (Cat )?Capsule/i.test(head)) return "RARE_CAPSULE";
-  if (/Event Gacha|Event (Cat )?Capsule|Gacha Event/i.test(head)) return "EVENT_CAPSULE";
+  const text = head
+    .replace(/:''.*?''/g, " ") // hatnotes (":''For the enemy, see ...''")
+    .replace(/\{\{[^{}]*\}\}/g, " ") // templates
+    .replace(/\[\[([^\]|]*)\|([^\]]*)\]\]/g, "$2 ($1)") // piped links keep their target: "Greece (Greece (Empire of Cats))"
+    .replace(/\[\[([^\]]*)\]\]/g, "$1")
+    .replace(/'{2,3}/g, "");
+  const sentences = text.split(/(?<=[.!?])\s+(?=[A-Z])/);
+  const otherGame = /Battle Cats (Unite|POP)|Unite!|POP!|Nintendo Switch|3DS|Japanese version|BCJP/i;
+  const s = sentences.find((x) => !otherGame.test(x) && /\b(obtain|obtained|obtainable|unlock|unlocked|unlockable|purchas\w*|playing|rolling)\b/i.test(x));
+  if (!s) return null;
+  if (/Catnip Challenges/i.test(s)) return "CATNIP_CHALLENGES";
+  if (/special sale/i.test(s)) return "SPECIAL_SALE";
+  if (/Rare (Cat )?Capsule/i.test(s)) return "RARE_CAPSULE";
+  if (/Event Gacha|Event (Cat )?Capsule|Gacha Event/i.test(s)) return "EVENT_CAPSULE";
+  if (/\b(clearing|beating|clear|cleared|defeating)\b/i.test(s) && !/Empire of Cats|Into the Future|Cats of the Cosmos|Chapter \d/i.test(s)) return "STAGE_DROP";
   return null;
 }
 

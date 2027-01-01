@@ -22,6 +22,10 @@ import { readdirSync, readFileSync, existsSync, writeFileSync, appendFileSync } 
 import { join } from "path";
 import { seedPrisma as prisma, seedDisconnect } from "../prisma/seed-client.ts";
 import { readUnitPages, deriveSource, norm as normName } from "./wiki-unit-sync.ts";
+import { readReleaseOrderPairs, classify, PROTECTED_SOURCE, SET_NAME_EXCEPTION_SETS, SET_NAME_EXCEPTION_UNITS } from "./wiki-release-order-sync.ts";
+
+// "RED BUSTERS (Gacha Event)" and "Red Busters" are the same event.
+const coreEvent = (x: string) => norm(x.replace(/\((Event Gacha|Gacha Event|Removed Gacha Event)\)/gi, "").replace(/\b(Capsules?|Gacha|Event)\b/gi, ""));
 
 const DIR = process.env.WIKI_MIRROR_DIR ?? "wiki-branch/wiki-mirror";
 const RARITY: Record<string, string> = { N: "NORMAL", EX: "SPECIAL", RR: "RARE", SR: "SUPER_RARE", UR: "UBER_RARE", LR: "LEGEND_RARE" };
@@ -122,7 +126,14 @@ async function main() {
   }
 
   // --- obtain method / set disagreements (report-only; overwriting hand-corrected values is not automatic) ---
-  const sourceBad: string[] = [], setBad: string[] = [], collabBad: string[] = [];
+  const sourceBad: string[] = [], sourceWikiSplit: string[] = [], setBad: string[] = [], collabBad: string[] = [];
+  // What the Cat Release Order says per unit, so a unit whose own page disagrees with the
+  // Release Order (while the DB follows the Release Order) is reported as the wiki
+  // disagreeing with itself, not as a DB error.
+  const croByName = new Map<string, Set<string>>();
+  for (const { name, lines } of readReleaseOrderPairs(join(DIR, "pages"))) {
+    croByName.set(norm(name), new Set(lines.map(classify).filter((c): c is string => !!c)));
+  }
   const full = readUnitPages(join(DIR, "pages")).filter((p) => !p.regional && !p.unobtainable);
   const fullById = new Map<number, typeof full>();
   for (const p of full) fullById.set(p.id, [...(fullById.get(p.id) ?? []), p]);
@@ -142,10 +153,20 @@ async function main() {
     const p = pageFor(u.unitNumber - best.off, u);
     if (!p) continue;
     const ws = deriveSource(p.head);
-    if (ws && u.source && ws !== u.source && u.source !== "UNOBTAINABLE") sourceBad.push(`- #${u.unitNumber} ${u.name}: DB source ${u.source}, wiki page reads ${ws} — ${p.head.slice(0, 160)}`);
+    if (ws && u.source && ws !== u.source && u.source !== "UNOBTAINABLE" && !PROTECTED_SOURCE.has(u.unitNumber)) {
+      const cro = croByName.get(norm(u.name));
+      if (cro?.has(u.source)) sourceWikiSplit.push(`- #${u.unitNumber} ${u.name}: its page reads ${ws}, the Release Order says ${u.source} (DB follows the Release Order)`);
+      else sourceBad.push(`- #${u.unitNumber} ${u.name}: DB source ${u.source}, wiki page reads ${ws}${cro?.size ? ` (Release Order: ${[...cro].join("/")})` : ""} — ${p.head.slice(0, 160)}`);
+    }
     const l = p.eventLinks[0];
     const top = l ? [...(linkVotes.get(l)?.entries() ?? [])].sort((a, b) => b[1] - a[1]) : [];
-    if (top[0] && top[0][1] >= 3 && u.setName && u.setName !== top[0][0]) setBad.push(`- #${u.unitNumber} ${u.name}: DB set "${u.setName}", but most units linking [[${l}]] use "${top[0][0]}"`);
+    // Not a lead when: the unit already carries that set as a banner (the home set is a
+    // choice between real banners, e.g. the Brainwashed cats); its set is one of the
+    // deliberate exceptions or the base pool; or its page also links its own set's event
+    // (Pai-Pai links RED BUSTERS, which most of its other linkers file as Dragon Emperors).
+    const setIsLead = !!top[0] && !!u.setName && !(u.banners ?? []).includes(top[0][0]) && !SET_NAME_EXCEPTION_SETS.has(u.setName) &&
+      !SET_NAME_EXCEPTION_UNITS.has(u.unitNumber) && !p.eventLinks.some((x) => coreEvent(x) === coreEvent(u.setName));
+    if (setIsLead && top[0][1] >= 3 && u.setName !== top[0][0]) setBad.push(`- #${u.unitNumber} ${u.name}: DB set "${u.setName}", but most units linking [[${l}]] use "${top[0][0]}"`);
     if (top[0] && top[0][1] >= 3 && !u.setName) setBad.push(`- #${u.unitNumber} ${u.name}: no DB set; most units linking [[${l}]] use "${top[0][0]}"`);
     const wikiCollab = p.eventLinks.some((x) => /Collaboration Event$/.test(x));
     if (wikiCollab && !u.isCollab) collabBad.push(`- #${u.unitNumber} ${u.name}: wiki page links a Collaboration Event (${p.eventLinks.find((x) => /Collaboration Event$/.test(x))}) but DB isCollab=false`);
@@ -156,6 +177,7 @@ async function main() {
   section("Name disagreements", nameBad);
   section("Japanese-exclusive on wiki but obtainable in DB", jpBad);
   section("Obtain method: DB source vs the unit's own wiki page", sourceBad);
+  section("Obtain method: the unit's page and the Cat Release Order disagree (no DB change needed)", sourceWikiSplit);
   section("Set name: DB vs the set other units from the same event use", setBad);
   section("Collab flag: wiki links a Collaboration Event but DB isCollab=false", collabBad);
   section("On the wiki, no regional flag, not in our DB (likely real EN units we are missing)", wikiOnly);
