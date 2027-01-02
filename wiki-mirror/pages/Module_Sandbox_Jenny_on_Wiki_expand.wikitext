@@ -1,0 +1,4 @@
+return function(input)
+	local page = mw.title.new('Special:ExpandTemplates')
+	return page:fullUrl({ wpInput = input }, 'https')
+end
